@@ -159,7 +159,8 @@ const HomeMarketing = () => {
             color: "transparent",
           }}
         >
-          Production Company in a Box
+          Production Company{" "}
+          <span className="block min-[640px]:inline">in a Box</span>
         </h1>
         <p
           className="text-center"
