@@ -8,7 +8,19 @@ const SERVER = resolve("dist-server");
 const BASE_URL = "https://filmmakergenius.com";
 
 const template = readFileSync(resolve(DIST, "index.html"), "utf-8");
-const { render } = await import(pathToFileURL(resolve(SERVER, "entry-server.js")).href);
+const { render, loadBlogPosts, blogPostPaths } = await import(
+  pathToFileURL(resolve(SERVER, "entry-server.js")).href
+);
+
+// Blog posts live in the database, so add each published post to the pages we pre-render.
+let blogRoutes = [];
+try {
+  blogRoutes = blogPostPaths(await loadBlogPosts());
+  console.log(`[prerender] blog posts: ${blogRoutes.length}`);
+} catch (err) {
+  console.warn("[prerender] could not load blog posts:", err?.message || err);
+}
+const allRoutes = [...new Set([...routes, ...blogRoutes])];
 
 function helmetToHead(helmet) {
   if (!helmet) return "";
@@ -43,7 +55,7 @@ let ok = 0;
 let fallback = 0;
 const failed = [];
 
-for (const route of routes) {
+for (const route of allRoutes) {
   try {
     const { html, helmet } = await render(route);
     const headExtra = helmetToHead(helmet);
@@ -67,7 +79,7 @@ for (const route of routes) {
 
 // sitemap
 const today = new Date().toISOString().slice(0, 10);
-const urls = routes
+const urls = allRoutes
   .map(
     (r) =>
       `  <url>\n    <loc>${BASE_URL}${r}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`
@@ -76,5 +88,5 @@ const urls = routes
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 writeFileSync(resolve(DIST, "sitemap.xml"), sitemap);
 
-console.log(`[prerender] done: ${ok} ok, ${fallback} fallback, ${routes.length} total`);
+console.log(`[prerender] done: ${ok} ok, ${fallback} fallback, ${allRoutes.length} total`);
 if (failed.length) console.log("[prerender] fallback routes:", failed);

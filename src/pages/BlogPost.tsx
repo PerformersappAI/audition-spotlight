@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
+import { getPrerenderBlogPost } from "@/lib/blogPrerender";
 
 interface BlogPost {
   id: string;
@@ -19,8 +20,9 @@ interface BlogPost {
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
-  const [post, setPost] = useState<BlogPost | null>(null);
-  const [loading, setLoading] = useState(true);
+  const prerendered = getPrerenderBlogPost(slug);
+  const [post, setPost] = useState<BlogPost | null>(prerendered);
+  const [loading, setLoading] = useState(!prerendered);
 
   useEffect(() => {
     if (!slug) return;

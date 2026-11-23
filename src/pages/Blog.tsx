@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { supabase } from "@/integrations/supabase/client";
+import { getPrerenderBlogPosts } from "@/lib/blogPrerender";
 
 interface BlogPost {
   id: string;
@@ -23,8 +24,9 @@ const formatDate = (iso: string | null) =>
     : "";
 
 const Blog = () => {
-  const [posts, setPosts] = useState<BlogPost[]>([]);
-  const [loading, setLoading] = useState(true);
+  const prerendered = getPrerenderBlogPosts();
+  const [posts, setPosts] = useState<BlogPost[]>(prerendered ?? []);
+  const [loading, setLoading] = useState(prerendered === null);
 
   useEffect(() => {
     (async () => {

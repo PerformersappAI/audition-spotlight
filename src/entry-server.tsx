@@ -6,6 +6,23 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/hooks/useAuth";
 import { AppRoutes } from "./AppRoutes.eager";
 import { loadCourse, courseSlugs } from "@/data/courses/loader";
+import { supabase } from "@/integrations/supabase/client";
+import { setPrerenderBlogPosts, type PrerenderBlogPost } from "@/lib/blogPrerender";
+
+export { blogPostPaths } from "@/lib/blogPrerender";
+
+// Loads published blog posts once per build so each post is pre-rendered with its own head.
+export async function loadBlogPosts(): Promise<PrerenderBlogPost[]> {
+  const { data, error } = await supabase
+    .from("blog_posts")
+    .select("id, title, slug, excerpt, cover_image, body, author_name, published_at")
+    .eq("published", true)
+    .order("published_at", { ascending: false });
+  if (error) throw new Error(error.message);
+  const posts = (data ?? []) as PrerenderBlogPost[];
+  setPrerenderBlogPosts(posts);
+  return posts;
+}
 
 export type RenderResult = { html: string; helmet: HelmetServerState | undefined };
 

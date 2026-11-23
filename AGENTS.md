@@ -1,3 +1,3 @@
 # Project rules
 
-- Academy video slots use the exact-path allowlist in `src/lib/academyVideoVisibility.ts` and conditional rendering in the three Academy page templates; keep slot markup and written content intact so videos can return one page at a time without changing routes or rebuilding layouts.
+- Academy video slots use the exact-path allowlist in `src/lib/academyVideoVisibility.ts` and conditional rendering in the three Academy page templates; keep slot markup and written content intact so videos can return one page at a time without changing routes or rebuilding layouts.- Published blog posts are loaded from the database during prerender (`loadBlogPosts` in `src/entry-server.tsx`, cache in `src/lib/blogPrerender.ts`) and added to the prerendered pages and sitemap; static routes stay in `scripts/routes.mjs` — so crawlers get each post's own head and text without hand-maintained slugs.
