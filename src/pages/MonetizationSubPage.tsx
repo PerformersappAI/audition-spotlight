@@ -14,6 +14,81 @@ const groupHub: Record<string, { title: string; path: string }> = {
   vod: { title: "VOD Platforms", path: "/academy/vod" },
 };
 
+const WRITTEN_SEO: Record<string, { title: string; description: string }> = {
+  "aggregators/fee-based": {
+    title: "Fee-Based Film Aggregators: What They Cost",
+    description: "Pay a flat fee per platform and keep your revenue after the store's cut. Who the fee-based aggregators are, what they charge, and who they suit.",
+  },
+  "aggregators/revenue-share": {
+    title: "Revenue Share Film Aggregators Explained",
+    description: "No upfront fee, a percentage of what your film earns. Which aggregators work this way, what they take, and what you give up for the lower barrier.",
+  },
+  "aggregators/hybrid": {
+    title: "Hybrid Film Aggregators: Fee Plus Percentage",
+    description: "A smaller upfront fee and a smaller cut of revenue. The aggregators that split the difference, and when that split works in your favour.",
+  },
+  "distributors/full-service": {
+    title: "Full-Service Film Distributors for Indie Features",
+    description: "Distributors who handle theatrical, physical and digital release together. Who they are, what they take on, and what they expect from a film.",
+  },
+  "distributors/arthouse": {
+    title: "Arthouse and Prestige Film Distributors",
+    description: "The distributors who release festival and awards cinema. Who they are, what kind of film they acquire, and how a title reaches them.",
+  },
+  "distributors/genre": {
+    title: "Genre Film Distributors: Horror, Cult and Sci-Fi",
+    description: "Distributors built around genre audiences. Who specialises in what, and why a genre film often does better here than with a generalist.",
+  },
+  "distributors/documentary": {
+    title: "Documentary Film Distributors and What They Want",
+    description: "The distributors who release nonfiction. What subjects and formats they take, and what a documentary needs before approaching one.",
+  },
+  "distributors/international": {
+    title: "International Film Sales Agents and Distributors",
+    description: "Sales agents and distributors who handle cross-border licensing and represent films at Cannes, AFM and Berlin. Who they are and what they do.",
+  },
+  "distributors/digital-first": {
+    title: "Digital-First Film Distributors for VOD Release",
+    description: "Revenue-share distributors focused on VOD rather than theatrical. Wide digital reach, lower barriers, and what the trade-off actually is.",
+  },
+  "vod/major-platforms": {
+    title: "Major VOD Platforms and How Indie Films Get On",
+    description: "Netflix, Prime Video, Apple TV, Hulu, Tubi and the rest. What each one accepts, and whether you need an aggregator or a distributor to reach it.",
+  },
+  "vod/arthouse": {
+    title: "Arthouse Streaming Platforms for Indie Films",
+    description: "MUBI, Criterion Channel, OVID, Film Movement Plus and more. Which arthouse platforms take films directly and which need a distributor.",
+  },
+  "vod/genre": {
+    title: "Genre Streaming Platforms: Horror, Cult and Anime",
+    description: "Shudder, Screambox, Arrow, Hi-YAH! and the rest. The platforms with dedicated genre audiences, and how a film gets in front of them.",
+  },
+  "vod/documentary": {
+    title: "Documentary Streaming Platforms for Filmmakers",
+    description: "CuriosityStream, MagellanTV, DAFilms and others. Where documentaries find an audience, and what each platform requires to take one on.",
+  },
+  "vod/lgbtq": {
+    title: "LGBTQ+ Streaming Platforms for Indie Films",
+    description: "Revry, OUTtv, Dekkoo, Lesflicks and more. Which queer film platforms accept submissions straight from filmmakers, and which need a distributor.",
+  },
+  "vod/black-cinema": {
+    title: "Black Cinema Streaming Platforms for Filmmakers",
+    description: "KweliTV, ALLBLK, AfroLandTV and others. Platforms built around Black independent film and African diaspora stories, and how to reach them.",
+  },
+  "vod/international": {
+    title: "International Streaming Platforms for Indie Films",
+    description: "Region-specific and diaspora platforms from Bengali SVOD to Ukrainian cinema and Southeast Asian shorts. Where a film travels and how to get there.",
+  },
+  "vod/shorts": {
+    title: "Where to Stream Your Short Film",
+    description: "Omeleto, Short of the Week, Viddsee, ShortVerse and more. The platforms that programme short films, and which of them take direct submissions.",
+  },
+  "vod/fast-channels": {
+    title: "FAST Channels for Indie Films: How to Get On",
+    description: "Free channels built into smart TVs — Samsung TV Plus, LG Channels, Xumo and more. Large reach, small revenue per viewer, and aggregator access.",
+  },
+};
+
 function Card({ card, variant, statLayout, currentPageKey }: { card: SubCard; variant: SubPage["variant"]; statLayout?: "grid" | "column"; currentPageKey: string }) {
   const modelPath = card.model ? getMonetizationCardPath(card.model, currentPageKey) : undefined;
 
@@ -79,17 +154,20 @@ export default function MonetizationSubPage({ group }: Props) {
 
   const ac = entry.accent;
   const ar = entry.accentRgb;
+  const generatedDescription = `${entry.groupTitle} for indie film: ${entry.title.toLowerCase()}. ${entry.intro}`.slice(0, 300);
+  const seoTitle = WRITTEN_SEO[pageKey]?.title ?? `${entry.title} — ${entry.groupTitle} | Filmmaker Genius Academy`;
+  const seoDescription = WRITTEN_SEO[pageKey]?.description ?? generatedDescription;
 
   return (
     <div className="msub-root" style={{ ["--ac" as any]: ac, ["--ar" as any]: ar, background: "#0a0a12", color: "#fff", minHeight: "100vh", fontFamily: "'Inter Tight', system-ui, sans-serif" }}>
       <Seo
-        title={`${entry.title} — ${entry.groupTitle} | Filmmaker Genius Academy`}
-        description={`${entry.groupTitle} for indie film: ${entry.title.toLowerCase()}. ${entry.intro}`.slice(0, 300)}
+        title={seoTitle}
+        description={seoDescription}
         canonical={canonical}
         jsonLd={academyJsonLd({
           type: "Article",
           headline: entry.title,
-          description: `${entry.groupTitle} for indie film: ${entry.title.toLowerCase()}. ${entry.intro}`.slice(0, 300),
+          description: seoDescription,
           url: canonical,
           isPartOf: {
             type: "Article",
