@@ -174,7 +174,7 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
     title: "VOD Platforms",
     sub: "The consumer-facing streaming services where audiences find and watch your film. Most require an aggregator or distributor to access — but some accept indie submissions directly.",
     stats: [
-      { hi: "70", text: "platforms" },
+      { hi: "84", text: "platforms" },
       { hi: "9", text: "categories" },
       { text: "SVOD · TVOD · AVOD · FAST" },
       { text: "Global reach" },
@@ -206,8 +206,8 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
         cat: "Category",
         title: "Arthouse & Prestige",
         desc: "Curated platforms for festival-caliber and critically recognized cinema. Highly selective — distributor relationships are usually required.",
-        count: "6 platforms",
-        tags: ["Criterion Channel", "MUBI", "BFI Player", "Sundance Now", "Fandor"],
+        count: "14 platforms",
+        tags: ["Criterion Channel", "MUBI", "OVID.tv", "Film Movement Plus", "Le Cinéma Club", "DAFilms"],
         to: "/academy/vod/arthouse",
       },
       {
@@ -233,8 +233,8 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
         cat: "Category",
         title: "LGBTQ+",
         desc: "Streaming platforms dedicated to queer stories — from global FAST networks to niche SVODs focused on gay, lesbian, bisexual, trans, and nonbinary narratives.",
-        count: "6 platforms",
-        tags: ["Revry", "OUTtv", "Dekkoo", "GagaOOLala", "TelloFilms"],
+        count: "10 platforms",
+        tags: ["Revry", "OUTtv", "Lesflicks", "Here TV", "Wolfe Video / The Wolfe Pack", "Peccadillo Pictures"],
         to: "/academy/vod/lgbtq",
       },
       {
@@ -251,8 +251,8 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
         cat: "Category",
         title: "International",
         desc: "Region-specific and diaspora platforms serving global audiences — from Ukrainian cinema to Cambodian OTT, Bengali SVOD, and Southeast Asian streaming.",
-        count: "6 platforms",
-        tags: ["FilmDoo", "AsianCrush", "Hoichoi", "Klassiki", "Takflix"],
+        count: "8 platforms",
+        tags: ["FilmDoo", "AsianCrush", "Viddsee", "Festival Scope", "Hoichoi", "Klassiki"],
         to: "/academy/vod/international",
       },
       {
