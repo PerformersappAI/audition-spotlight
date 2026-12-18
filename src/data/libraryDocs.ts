@@ -91,9 +91,126 @@ Producers optioning a book or an article. Authors and their agents. Publishers, 
 
 This is a template, not legal advice. Rights in published work are frequently more tangled than either side assumes. Establish who actually controls them before money moves, and have a lawyer review the chain.`,
   },
-  { path: "/library/writer-agreement-work-for-hire", title: "Writer Agreement (Work-for-Hire)", description: "Hire a writer to create original material for the project" },
-  { path: "/library/life-rights-agreement", title: "Life Rights Agreement", description: "Secure permission to portray a person's life story" },
-  { path: "/library/collaboration-agreement", title: "Collaboration Agreement", description: "Define ownership and duties between creative partners" },
+  {
+    path: "/library/writer-agreement-work-for-hire",
+    title: "Writer Agreement (Work-for-Hire)",
+    description: "Hire a writer to create original material for the project",
+    content: `### What a writer agreement is
+
+A writer agreement engages someone to write or rewrite material for the production and establishes that the production owns what they write.
+
+Without it, the writer may own the screenplay regardless of who paid for it.
+
+### Who uses it
+
+Producers engaging a writer, including for a short rewrite or a polish. Writers being engaged. Lawyers assembling chain of title.
+
+### What it covers
+
+**The services.** Which draft or drafts. A first draft, a set of revisions, a polish. Define each step and what triggers it.
+
+**The schedule.** Delivery dates for each step, and the producer's reading period between them.
+
+**Fee.** Per step, with payment on commencement and on delivery of each.
+
+**Ownership.** That the work is a work made for hire, or an express assignment of all rights. This is the clause the whole document exists for.
+
+**Credit.** Subject to the relevant guild's determination if the production is signatory; otherwise agreed here.
+
+**Participation.** Any share of revenue.
+
+**Rights the writer retains.** Sometimes separated rights — stage, publication, sequels. Rare on a low-budget film but worth addressing.
+
+**Warranties.** That the work is original and does not infringe anything.
+
+### Why it matters even among friends
+
+Most independent films have had someone contribute writing without a contract. Every one of those is a gap in chain of title, and a distributor's lawyer will find it.
+
+Paper it at the time, including with a friend, including for two weeks of unpaid work. It costs a signature and it prevents the worst phone call of the delivery process.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/life-rights-agreement",
+    title: "Life Rights Agreement",
+    description: "Secure permission to portray a person's life story",
+    content: `### What a life rights agreement is
+
+A life rights agreement is a person's written permission for their life story to be portrayed in a film, together with their agreement not to sue over how it is done.
+
+The term is slightly misleading. Facts cannot be owned and anyone may tell a true story. What the agreement really buys is cooperation, access, and protection from claims.
+
+### Who uses it
+
+Producers making a film based on real events. The subject, or their family where the subject has died.
+
+### What it covers
+
+**The grant.** Permission to depict the person, use their name and likeness, and dramatise events from their life.
+
+**Access.** Interviews, personal papers, letters, photographs, home video. Often the most valuable part of the deal.
+
+**Consultation or approval.** Whether they see the script, and whether they can object. Approval rights are frequently requested and rarely granted; consultation is the usual compromise.
+
+**A release from claims.** Defamation, invasion of privacy, false light, right of publicity. This is the legal core of the agreement.
+
+**Dramatic licence.** Express acknowledgement that events may be compressed, characters merged, and dialogue invented.
+
+**Fee and participation.**
+
+**Exclusivity and term.**
+
+### What to know before you start
+
+If the person is alive, you need this or you accept real legal exposure. If they have died, the position varies considerably by jurisdiction and you should take advice rather than assume the risk has gone.
+
+Other living people will also appear in the story. Consider them too.
+
+This is a template, not legal advice. Life rights is one of the areas where a lawyer is not optional.`,
+  },
+  {
+    path: "/library/collaboration-agreement",
+    title: "Collaboration Agreement",
+    description: "Define ownership and duties between creative partners",
+    content: `### What a collaboration agreement is
+
+A collaboration agreement sets the terms between two or more people creating something together before there is any company, money or production.
+
+Two writers on a script. A director and a writer developing a project. Three friends who have started making something and have not discussed what happens if it works.
+
+### Who uses it
+
+Anyone beginning creative work with someone else. The best time to sign it is the week you start, when nobody has anything to lose by being fair.
+
+### What it covers
+
+**Who is involved, and what each contributes.** Writing, directing, producing, money, or time.
+
+**Ownership split.** The percentage each person holds in the resulting work.
+
+**Credit.** Order, wording, and whether it is fixed.
+
+**Decision-making.** What requires everyone's agreement and what does not.
+
+**What happens if someone leaves.** Mid-project, by choice or otherwise. Do they keep their share, a reduced share, or nothing? This is the clause the whole agreement exists for.
+
+**What happens if you disagree.** A mechanism, so a deadlock is not permanent.
+
+**Exclusivity.** Whether anyone may take the material elsewhere alone.
+
+**Revenue.** How anything earned is divided.
+
+### Why it is worth the awkward hour
+
+The conversation is uncomfortable because nothing has happened yet and asking for terms feels like distrust.
+
+But collaborations that fail do so after something has gone well, not before. By then the money is real, the memories differ, and there is nothing in writing.
+
+Have the awkward hour. It is the cheapest hour of the project.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/certificate-of-authorship",
     title: "Certificate of Authorship",
@@ -143,7 +260,44 @@ did a polish for nothing. Get it at the time. It costs one signature.
 This is a template, not legal advice. Have a lawyer check it alongside your writer
 agreements.`,
   },
-  { path: "/library/rights-assignment-agreement", title: "Rights Assignment Agreement", description: "Transfer intellectual property rights to the production entity" },
+  {
+    path: "/library/rights-assignment-agreement",
+    title: "Rights Assignment Agreement",
+    description: "Transfer intellectual property rights to the production entity",
+    content: `### What a rights assignment is
+
+A rights assignment transfers ownership of intellectual property from one party to another — typically from an individual to the production company set up to make the film.
+
+Assignment is a transfer, not a licence. After it, the rights belong to the company.
+
+### Who uses it
+
+Producers consolidating rights into the production entity. Writers, directors and designers assigning what they created. Lawyers building chain of title.
+
+### What it covers
+
+**The property.** Exactly what is being transferred — a screenplay, artwork, a design, music, footage.
+
+**The parties.** Who is assigning, who is receiving.
+
+**The grant.** All right, title and interest, in all media, worldwide, in perpetuity.
+
+**Consideration.** What is given in return. Something must pass.
+
+**Warranties.** That the assignor actually owns it and has not already assigned it elsewhere.
+
+**Moral rights.** A waiver where the jurisdiction permits one. In some countries moral rights cannot be assigned at all, only waived, and in a few not even that — this is one of the clauses that genuinely differs by country.
+
+**Further assurances.** An undertaking to sign anything else needed later to perfect the transfer. Small clause, saves enormous trouble.
+
+### Chain of title, in one line
+
+Chain of title is the unbroken written record showing the production owns everything in the film. Assignments are the links.
+
+An errors and omissions insurer will examine it. A distributor will not close without it. Every uncontracted contributor is a missing link, and they are far cheaper to fix now than during delivery.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/shopping-agreement", title: "Shopping Agreement", description: "Allow a producer to shop a project to financiers or studios" },
   {
     path: "/library/non-disclosure-agreement",
@@ -184,9 +338,128 @@ And it is only as good as your willingness to enforce it, which in practice is l
 This is a template, not legal advice.`,
   },
   { path: "/library/llc-operating-agreement", title: "LLC Operating Agreement", description: "Govern the production company's ownership and operations" },
-  { path: "/library/investor-agreement", title: "Investor Agreement (template)", description: "Outline investment terms, equity, and repayment expectations" },
-  { path: "/library/financing-term-sheet", title: "Financing Term Sheet", description: "Summarize key investment terms before drafting final documents" },
-  { path: "/library/recoupment-waterfall-schedule", title: "Recoupment / Waterfall Schedule", description: "Map the order and priority of revenue distribution" },
+  {
+    path: "/library/investor-agreement",
+    title: "Investor Agreement (template)",
+    description: "Outline investment terms, equity, and repayment expectations",
+    content: `### What an investor agreement is
+
+An investor agreement sets out what an investor puts in, what they get back, when, and what rights come with it.
+
+### Who uses it
+
+Producers raising money. Investors. And their lawyers, who will look at the recoupment position before anything else.
+
+### What it covers
+
+**The investment.** Amount, and when it is paid in — usually in tranches against production milestones.
+
+**What they receive.** Equity in the production company, a share of revenue, or both. These are different things and the document must be clear which.
+
+**Recoupment.** Where they sit in the queue, and whether they receive a premium before profit sharing begins. Commonly investors recoup their capital plus a premium — often 10 to 20% — before anyone shares in profit.
+
+**The waterfall.** Point at the recoupment schedule rather than restating it. The two documents must agree exactly.
+
+**Reporting.** How often they receive accounts, and what those accounts contain.
+
+**Control.** What, if anything, they approve. Most passive investors get none; larger investors often get budget and cast approval.
+
+**Credit.** Usually an executive producer credit. Define it.
+
+**Risk.** A plain acknowledgement that the investment may be lost entirely. Say it clearly. It protects both sides.
+
+### The part that is not negotiable
+
+Raising money from investors is regulated almost everywhere, and the rules on who may be approached, what must be disclosed, and how the offer may be made are strict. Getting this wrong is not a contract problem, it is a securities problem.
+
+This is a template, not legal advice, and this is an area where you must take advice before approaching anyone.`,
+  },
+  {
+    path: "/library/financing-term-sheet",
+    title: "Financing Term Sheet",
+    description: "Summarize key investment terms before drafting final documents",
+    content: `### What a term sheet is
+
+A term sheet summarises the main commercial terms of a financing deal on a page or two, before anyone spends money on long-form documents.
+
+It is normally not binding, except for a few clauses that are — confidentiality and exclusivity usually.
+
+### Who uses it
+
+Producers and financiers at the point where a conversation becomes a deal. Sales agents and gap lenders.
+
+### What it covers
+
+**The parties and the project.**
+
+**The amount**, and what form it takes — equity, loan, pre-sale advance, gap finance, or a tax credit facility.
+
+**Conditions precedent.** What must be true before the money moves. A completed budget, a bonded schedule, key cast attached, chain of title clean.
+
+**Recoupment position.** Where this money sits in the waterfall, and any premium.
+
+**Security.** What the financier holds against the money. Often a charge over the film itself.
+
+**Fees and interest**, where it is a loan.
+
+**Credit.**
+
+**Approvals.** Budget, cast, director, final cut.
+
+**Exclusivity.** How long the producer agrees not to shop the project elsewhere.
+
+**Expiry.** When the offer lapses.
+
+### Why to use one
+
+Long-form financing documents are expensive to draft. A term sheet establishes whether the two sides actually agree before either pays a lawyer to find out they do not.
+
+It is also the document that reveals the real shape of a deal. A financier who will not put the recoupment position on a page is telling you something.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/recoupment-waterfall-schedule",
+    title: "Recoupment / Waterfall Schedule",
+    description: "Map the order and priority of revenue distribution",
+    content: `### What a recoupment schedule is
+
+A recoupment schedule — the waterfall — is the order in which money coming back from the film is paid out.
+
+Revenue arrives at the top and flows down. Each tier is paid in full before the next receives anything. If the money stops, everyone below gets nothing.
+
+### Who uses it
+
+Producers, investors, deferred cast and crew, profit participants, and the collection agent who actually distributes the money.
+
+### A typical order
+
+**1. Collection agent and distribution fees.** Taken off the top.
+
+**2. Distribution and sales expenses.** Marketing, delivery, festival costs, legal.
+
+**3. Senior debt.** Any loan, with interest.
+
+**4. Investor capital.** The money in, returned.
+
+**5. Investor premium.** The agreed uplift — frequently 10 to 20%.
+
+**6. Deferments.** Cast and crew who worked for less. Usually pro rata unless priority was agreed.
+
+**7. Net profit.** Split between investors and producers, commonly 50/50, with the producer's half carved up among profit participants.
+
+### Why it must be one document
+
+Every other agreement should point at this schedule rather than restating the position. The moment the investor agreement and the deferment agreements describe the waterfall in their own words, they will eventually disagree — and sorting that out afterwards is expensive and bitter.
+
+One schedule. Everything else references it.
+
+### The honest part
+
+Most independent films never reach tier six. Anyone deferring should be told that plainly rather than encouraged to expect otherwise.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/deferred-compensation-agreement",
     title: "Deferred Compensation Agreement",
@@ -743,12 +1016,236 @@ And the rates are optimistic. Price the crew you can actually get on the dates y
 
 Build this first. The top sheet is a summary of it, not a substitute for it.`,
   },
-  { path: "/library/crew-contact-list", title: "Crew List / Contact Sheet", description: "Contact information and roles for all crew members" },
-  { path: "/library/cast-deal-memo", title: "Cast Deal Memo", description: "Summarize terms for a cast member's engagement" },
-  { path: "/library/crew-deal-memo", title: "Crew Deal Memo", description: "Summarize terms for a crew member's engagement" },
-  { path: "/library/director-agreement", title: "Director Agreement", description: "Define the director's services, compensation, and final cut" },
-  { path: "/library/producer-agreement", title: "Producer Agreement", description: "Define the producer's duties, fees, and credit" },
-  { path: "/library/cinematographer-agreement", title: "Cinematographer (DP) Agreement", description: "Engage the director of photography and specify camera package" },
+  {
+    path: "/library/crew-contact-list",
+    title: "Crew List / Contact Sheet",
+    description: "Contact information and roles for all crew members",
+    content: `### What a crew list is
+
+A crew list is everyone working on the film, with their department, role, phone and email. One sheet, kept current, distributed to the people who need it.
+
+### Who uses it
+
+The production coordinator maintains it. Every department uses it. It also forms the basis of the contact block on the call sheet.
+
+### What goes on it
+
+**Department**, grouped and in the conventional order: production, direction, camera, sound, grip and electric, art, wardrobe, hair and makeup, locations, post.
+
+**Role**, using the standard title.
+
+**Name**, spelled as it will appear in the credits. This list is where credit spellings should be settled.
+
+**Mobile number.**
+
+**Email.**
+
+**Emergency contact**, where the production holds one.
+
+### How to keep it useful
+
+Date and version it. A crew list without a date is dangerous, because people will call the number on the version they happen to have.
+
+Hold it in one place and distribute from there. Several circulating versions is how somebody gets missed on a weather call.
+
+Treat it as personal data. It is a list of names, phone numbers and emergency contacts — do not post it publicly, do not attach it to a general email chain, and collect it back or delete it when the production wraps.
+
+And use it for the credits. Settling the spelling of every name while people are still around is far easier than chasing it during delivery.`,
+  },
+  {
+    path: "/library/cast-deal-memo",
+    title: "Cast Deal Memo",
+    description: "Summarize terms for a cast member's engagement",
+    content: `### What a cast deal memo is
+
+A cast deal memo is the short-form agreement with a performer: role, dates, fee, credit, and the grant of rights. One or two pages, signed before they work.
+
+A long-form contract may follow. The deal memo is what makes the engagement real.
+
+### Who uses it
+
+Producers and line producers, for every speaking role. Agents, who will usually want to review before their client signs.
+
+### What it covers
+
+**The performer and the role.**
+
+**Dates.** Work days, rehearsal, fittings, and travel. Tie this to the Day Out of Days, including hold days.
+
+**Fee.** Rate, how many days, overtime, and whether the fee is inclusive of rehearsal and fittings. Say it; the assumption runs both ways.
+
+**Credit.** Position, size, and whether it is guaranteed. Billing disputes are common and almost always avoidable.
+
+**Grant of rights.** Permission to record and use their name, likeness, voice and performance in the film and its marketing, in all media, worldwide, in perpetuity. A distributor's lawyer checks for this phrasing.
+
+**Nudity, stunts, intimacy.** If any of these are involved, they must be described specifically and consented to specifically. A general consent does not cover them, and should not.
+
+**Travel and accommodation**, where they apply.
+
+**Union status.** Which agreement the production works under, if any.
+
+### Do not start without it
+
+A performer who works before signing has an unclear status and an unclear grant. If a dispute follows, or if they simply become unreachable, the footage is compromised.
+
+Sign before the first day. Always.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/crew-deal-memo",
+    title: "Crew Deal Memo",
+    description: "Summarize terms for a crew member's engagement",
+    content: `### What a crew deal memo is
+
+A crew deal memo is the short agreement with a crew member: role, dates, rate, hours, and kit. One page, signed before they start.
+
+### Who uses it
+
+Production managers and line producers, for everyone on the crew. Crew members reading it before they take the job.
+
+### What it covers
+
+**Name, role, department.**
+
+**Dates.** Prep, shoot, wrap. Each one separately, because they are often paid differently.
+
+**Rate.** Daily or weekly, and what a day means — ten hours, twelve, or something else. This single definition is the most common source of pay disputes on an independent film.
+
+**Overtime.** When it starts and at what multiple.
+
+**Meal breaks and penalties.** When a meal is due and what is owed if it is missed.
+
+**Turnaround.** The minimum rest between wrap and the next call, and what happens if it is broken.
+
+**Kit rental.** Separate from the fee, with its own rate.
+
+**Travel, mileage, accommodation.**
+
+**Payment terms.** When they are paid, and by whom.
+
+**Credit.** Position and spelling.
+
+### Why the short version matters
+
+A crew deal memo takes five minutes and prevents nearly every pay argument a production will otherwise have.
+
+The arguments are almost never about dishonesty. They are about two people who each assumed a twelve-hour day meant something different. Write the number down.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/director-agreement",
+    title: "Director Agreement",
+    description: "Define the director's services, compensation, and final cut",
+    content: `### What a director agreement is
+
+A director agreement engages the director: what they are being asked to deliver, what they are paid, what creative control they hold, and what credit they receive.
+
+### Who uses it
+
+Producers engaging a director. Directors being engaged — read the cut clause before anything else.
+
+### What it covers
+
+**Services.** Prep weeks, shoot days, and post weeks. Specific numbers, because "through to delivery" is open-ended and post is where it bites.
+
+**Fee**, and the payment schedule.
+
+**The cut.** The central clause. Who delivers the director's cut and by when, how many cuts the director is entitled to, who has final cut, and what happens if the film runs over an agreed length. On independent films final cut usually sits with the financier or the production company, not the director. Say it rather than leaving it to be discovered.
+
+**Approvals and consultation.** Casting, key crew, locations, music. Mark each one as approval or consultation — the two words are very different in a disagreement.
+
+**Credit.** "A film by," "Directed by," position, size, and whether it appears in paid advertising.
+
+**Exclusivity.** Whether they may take other work during the engagement.
+
+**Guild obligations**, if the production is signatory anywhere.
+
+**Delivery obligations.** Length, rating, and anything the financing requires.
+
+### The clause that causes the trouble
+
+Rating and running time. A financier whose distribution deal requires a certain rating, or a maximum length, needs that in the director's agreement — not raised for the first time in the edit. Put it in writing at the start and the conversation happens once.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/producer-agreement",
+    title: "Producer Agreement",
+    description: "Define the producer's duties, fees, and credit",
+    content: `### What a producer agreement is
+
+A producer agreement sets out what a producer does on the film, what they are paid, what they control, and what they own.
+
+"Producer" covers an enormous range — the person who found the script, the person who raised the money, the person who runs the shoot, sometimes all three. The agreement is where you say which.
+
+### Who uses it
+
+Production companies engaging a producer. Producers being engaged. Financiers, who will want to see the agreements for everyone above the line.
+
+### What it covers
+
+**Services.** What they actually do, and across which stages. Development, pre-production, production, post, delivery. Say which.
+
+**Term.** Start and end, and what happens if the film is delayed or shelved.
+
+**Fee.** The amount, the payment schedule, and what each payment is tied to — commonly start of principal photography, delivery, and sometimes financing close.
+
+**Deferment.** Any part of the fee paid later, with the queue position stated. Point at the recoupment schedule rather than redefining it here.
+
+**Participation.** Any share of revenue, defined against the same pool everyone else is measured against.
+
+**Credit.** Position, size, and whether it is guaranteed. Producer credits are the most fought-over on an independent film.
+
+**Approvals.** Final cut, casting, budget, key crew. Name who holds each.
+
+**Ownership.** The company owns the film. Say so plainly.
+
+### A note worth taking seriously
+
+On low-budget films these agreements are frequently never signed, because everyone is friendly and busy. The disputes that end friendships almost always come from films where nobody wrote down who decided what.
+
+Sign it before you start, while it is still an administrative task rather than a negotiation.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/cinematographer-agreement",
+    title: "Cinematographer (DP) Agreement",
+    description: "Engage the director of photography and specify camera package",
+    content: `### What a DP agreement is
+
+A cinematographer agreement engages the director of photography: dates, rate, kit, crew, credit, and who owns the images.
+
+### Who uses it
+
+Producers engaging a DP. Cinematographers being engaged, particularly on the kit and ownership clauses.
+
+### What it covers
+
+**Dates.** Prep days, shoot days, and any post attendance for the grade. Prep is frequently underpaid and underspecified; name the days.
+
+**Rate.** Daily or weekly, what a working day is, and how overtime is calculated.
+
+**Kit rental.** If the DP supplies camera, lenses or lighting, that is a separate line from their fee, with its own rate and its own insurance arrangements. Keep the two apart — mixing them creates a tax problem and an insurance problem at once.
+
+**Crew.** Whether the DP nominates the camera team, and who engages them.
+
+**Ownership of the footage.** The production owns it. State it expressly. Without a written assignment or a work-made-for-hire provision, authorship in the images can be arguable depending on where you are shooting.
+
+**Credit.** "Director of Photography," position in the opening or closing titles.
+
+**Reel rights.** The DP's right to use clips for their showreel, and when that right begins — normally after release. Reasonable to grant and better agreed in advance.
+
+**Insurance.** Whose policy covers the kit, and the excess.
+
+### The one that gets forgotten
+
+The grade. Decide now whether the DP attends the colour grade and whether they are paid for it. It is the commonest late argument on an independent film and it costs nothing to settle on day one.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/independent-contractor-agreement",
     title: "Independent Contractor Agreement",
@@ -1212,8 +1709,88 @@ Get the deliverables list before you lock picture, not after. Several items — 
   { path: "/library/credits-title-list", title: "Credits / Title List", description: "Final list of on-screen credits and titles" },
   { path: "/library/distribution-package-checklist", title: "Distribution Package Checklist", description: "Complete checklist of required sales and distribution materials" },
   { path: "/library/delivery-schedule", title: "Delivery Schedule", description: "Timeline for delivering all required elements" },
-  { path: "/library/sales-agent-agreement", title: "Sales Agent Agreement (template)", description: "Engage a sales agent to represent the film" },
-  { path: "/library/distribution-agreement", title: "Distribution Agreement (template)", description: "License the film to a distributor for a territory or platform" },
+  {
+    path: "/library/sales-agent-agreement",
+    title: "Sales Agent Agreement (template)",
+    description: "Engage a sales agent to represent the film",
+    content: `### What a sales agent agreement is
+
+A sales agent agreement appoints someone to sell the film to distributors on the producer's behalf, in exchange for a commission.
+
+The sales agent does not distribute. They broker the deals that distributors sign.
+
+### Who uses it
+
+Producers appointing an agent, typically before a festival premiere or a market.
+
+### What it covers
+
+**Appointment and exclusivity.** Which rights and territories they handle, and whether it is exclusive.
+
+**Term.** Commonly two to three years. Shorter is better; you can always extend.
+
+**Commission.** A percentage of each deal. Typically 10 to 25% depending on territory and the agent's involvement.
+
+**Expenses.** Market attendance, trailers, artwork, subtitling, legal. There must be a cap, agreed in advance, and it must be a number.
+
+**Minimum terms.** The floor below which they may not accept a deal without your consent. Without this an agent can take a weak offer to earn a commission.
+
+**Deliverables.** What you must supply, and by when.
+
+**Reporting.** Market reports, offers received — including ones they declined — and accounting.
+
+**Collection.** Whether money flows through a collection account managed by an independent agent. It should. Money passing through the sales agent's own account is how producers wait years to be paid.
+
+**Termination and reversion.** What happens if nothing sells.
+
+### What to check before signing
+
+Ask what else they are taking to the same market. A film that is one of forty on a slate will not get the attention one of eight gets.
+
+And ask which of their titles sold in the last year, and to whom. A good agent will tell you readily.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/distribution-agreement",
+    title: "Distribution Agreement (template)",
+    description: "License the film to a distributor for a territory or platform",
+    content: `### What a distribution agreement is
+
+A distribution agreement licenses a distributor to exploit the film: in which territories, on which platforms, for how long, and on what financial terms.
+
+### Who uses it
+
+Producers signing with a distributor. Sales agents negotiating on a producer's behalf. Anyone who has been offered a deal and needs to know which parts to argue about.
+
+### What it covers
+
+**Rights granted.** Theatrical, television, SVOD, TVOD, AVOD, physical, non-theatrical, airline. Grant what the distributor can actually exploit and keep the rest.
+
+**Territory.** Named countries or a defined region. Not "worldwide" unless they can genuinely serve worldwide.
+
+**Term.** How many years, and when it starts.
+
+**Advance.** Any money paid up front, and when.
+
+**Distribution fee.** The percentage they take. Varies widely by right and territory.
+
+**Expenses.** The part that decides whether you see money. There must be a cap, and the cap must be a number. Uncapped expenses can absorb every penny a film earns, entirely legitimately.
+
+**Delivery.** The deliverables list, and the date. Payment is normally conditional on complete delivery.
+
+**Accounting.** How often you are paid, what the statement shows, and your right to audit.
+
+**Reversion.** What brings the rights back — failure to release, failure to pay, insolvency.
+
+### The two clauses to read first
+
+The expense cap, and the reversion terms.
+
+A deal with uncapped expenses and no reversion trigger can tie a film up for fifteen years and return nothing, without anyone breaching anything.
+
+This is a template, not legal advice. Do not sign a distribution agreement without a lawyer who does this specific work.`,
+  },
   {
     path: "/library/epk-feature",
     title: "EPK Template — Feature",
