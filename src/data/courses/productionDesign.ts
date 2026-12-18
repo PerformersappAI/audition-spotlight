@@ -8,9 +8,9 @@ export const productionDesign: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Keep your mood boards, prop lists, set-dressing plans, and design budget organized in one place. The Toolbox turns a scattered art department into a tidy, trackable workflow from prep to strike.",
+  pairsWithName: "Purchase Order",
+  pairsWithUrl: "/library/purchase-order",
+  pairsWithDesc: "The blank Purchase Order from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Production Design on a Budget: Free Filmmaking Course | Filmmaker Genius",
   seoDesc: "A free 12-chapter course on production design for low-budget film — the art department, developing a look, sets, props, color, sourcing cheaply, and designing a whole world on a shoestring. Taught by a working filmmaker.",
   learn: [

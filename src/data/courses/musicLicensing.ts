@@ -587,9 +587,9 @@ export const musicLicensing: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~98 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc: "Read and understand sync and master license agreements before you sign. The Contract Assistant helps you decode the terms — territory, term, media, exclusivity — so you know exactly what rights you're getting and what you're not.",
+  pairsWithName: "Music License",
+  pairsWithUrl: "/library/music-license-sync",
+  pairsWithDesc: "The blank Music License from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Music Licensing for Filmmakers — Filmmaker Genius Academy",
   seoDesc: "Learn music licensing for films — sync and master rights, who owns a song, how to license a track, what a sync license costs, production and royalty-free music, cue sheets, and the clearance mistakes that get films pulled. A working filmmaker's guide to using music legally.",
   learn: [

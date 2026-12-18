@@ -539,9 +539,9 @@ export const internationalSales: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Distribution Readiness",
-  pairsWithUrl: "https://filmmakergenius.com/distribution-readiness",
-  pairsWithDesc: "Distribution Readiness helps you organize your rights, territories, and deliverables — exactly what a sales agent and foreign buyers need — so your film is ready to sell internationally, territory by territory.",
+  pairsWithName: "Delivery Schedule",
+  pairsWithUrl: "/library/delivery-schedule",
+  pairsWithDesc: "The blank Delivery Schedule from the Document Library — fill it in online and download a PDF.",
   seoTitle: "International Sales & Co-Production: Selling Your Film Abroad | Filmmaker Genius Academy",
   seoDesc: "Learn international film sales — how sales agents, territory licensing, film markets, and foreign distribution work, and how to sell your film abroad. A 12-chapter course from a working filmmaker.",
   learn: [

@@ -9,10 +9,9 @@ export const adaptingSource: Course = {
   level: "Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~105 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Break down your source material, outline the adaptation, and draft your script in one place. The Toolbox turns the messy work of adaptation — beat-mapping a novel, tracking what you cut — into a clear, structured workflow.",
+  pairsWithName: "Option / Purchase Agreement",
+  pairsWithUrl: "/library/option-purchase-agreement",
+  pairsWithDesc: "The blank Option / Purchase Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Adapt a Book into a Screenplay: Free Adaptation Course | Filmmaker Genius",
   seoDesc:
     "A free, chapter-by-chapter course on adapting source material for the screen — how to option a book, choose what to cut, translate prose to visuals, and adapt novels, short stories, and true stories into a screenplay.",

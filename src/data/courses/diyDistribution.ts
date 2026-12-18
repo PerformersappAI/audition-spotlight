@@ -8,9 +8,9 @@ export const diyDistribution: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Distribution Readiness",
-  pairsWithUrl: "https://filmmakergenius.com/distribution-readiness",
-  pairsWithDesc: "Distribution Readiness helps you organize your deliverables, rights, platforms, and release plan in one place — so when it's time to self-distribute, you're ready to move instead of scrambling for files and paperwork.",
+  pairsWithName: "Distribution Package Checklist",
+  pairsWithUrl: "/library/distribution-package-checklist",
+  pairsWithDesc: "The blank Distribution Package Checklist from the Document Library — fill it in online and download a PDF.",
   seoTitle: "DIY Distribution: How to Self-Distribute Your Film | Filmmaker Genius Academy",
   seoDesc: "Learn how to distribute your film yourself — from understanding rights and platforms to building a release plan and getting your indie film seen. A 12-chapter course from a working filmmaker.",
   learn: [

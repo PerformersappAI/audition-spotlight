@@ -9,10 +9,9 @@ export const colorGrading: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~99 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your grade before you touch a wheel. Use the Filmmaker Toolbox to build a look reference, track your shot-matching notes, and keep a delivery checklist — so your color pass is intentional, not guesswork.",
+  pairsWithName: "QC Checklist",
+  pairsWithUrl: "/library/qc-checklist",
+  pairsWithDesc: "The blank QC Checklist from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Color Grading for Filmmakers — Filmmaker Genius Academy",
   seoDesc:
     "Learn color grading for film end to end — correction vs grading, shooting log, reading scopes, primary and secondary grades, skin tones, building a look, LUTs and film emulation, shot matching, and delivery. A working filmmaker's course on giving your film its final look.",

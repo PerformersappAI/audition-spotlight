@@ -561,9 +561,9 @@ export const nonActors: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~97 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Plan your non-actor shoot in the Filmmaker Toolbox — casting notes, where you found each person, and scene-by-scene directing plans — so you get natural performances from untrained people.",
+  pairsWithName: "Personal Release",
+  pairsWithUrl: "/library/personal-release",
+  pairsWithDesc: "The blank Personal Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Directing Non-Actors: Casting & Directing Real People on Film | Filmmaker Genius",
   seoDesc: "A working filmmaker's guide to non-actors — why directors use them, the neorealist tradition, street casting, and how to direct untrained people to a natural, truthful performance. 12 free chapters.",
   learn: [

@@ -8,9 +8,9 @@ export const distributionContracts: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~102 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc: "The Contract Assistant helps you read a distribution agreement clause by clause — flagging the terms that matter, translating the legalese, and pointing you to the questions to ask before you sign.",
+  pairsWithName: "Distribution Agreement",
+  pairsWithUrl: "/library/distribution-agreement",
+  pairsWithDesc: "The blank Distribution Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Distribution Contracts Explained — Filmmaker Genius Academy",
   seoDesc: "A working filmmaker's plain-English guide to film distribution contracts — what's in a distribution agreement, the key deal terms, rights, money, red flags, and how to negotiate and sign with confidence. 12 chapters.",
   learn: [

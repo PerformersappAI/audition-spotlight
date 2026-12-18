@@ -8,9 +8,9 @@ export const pitchingInvestors: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~102 min read",
-  pairsWithName: "Pitch Deck Maker",
-  pairsWithUrl: "https://filmmakergenius.com/pitch-deck",
-  pairsWithDesc: "The Pitch Deck Maker helps you build the investor deck this course teaches — the story, the numbers, the team, and the ask — in a format investors expect and take seriously.",
+  pairsWithName: "Investor Agreement",
+  pairsWithUrl: "/library/investor-agreement",
+  pairsWithDesc: "The blank Investor Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Pitching Investors — Filmmaker Genius Academy",
   seoDesc: "A working filmmaker's guide to raising money from film investors — how film investment works, finding investors, building a pitch deck, the numbers, the pitch meeting, the deal, and securities basics. 12 chapters.",
   learn: [

@@ -8,9 +8,9 @@ export const copyrightIP: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc: "Copyright lives in the paperwork — rights assignments, releases, and chain-of-title documents. The Contract Assistant helps you organize the agreements that keep your film's IP clean and owned.",
+  pairsWithName: "Certificate of Authorship",
+  pairsWithUrl: "/library/certificate-of-authorship",
+  pairsWithDesc: "The blank Certificate of Authorship from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Copyright & IP for Filmmakers — Filmmaker Genius Academy",
   seoDesc: "Learn copyright and intellectual property from the ground up — what copyright is, who owns a film, how to register your screenplay and film, chain of title, fair use, clearances, public domain, and infringement, in plain language for filmmakers.",
   learn: [

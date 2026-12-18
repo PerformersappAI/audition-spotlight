@@ -536,10 +536,9 @@ export const iphoneFilmmaking: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~94 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your phone shoot in the Filmmaker Toolbox — shot lists, gear checklists, schedule, and a place to keep your settings and app presets so every shoot day starts organized.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Mobile Filmmaking: How to Shoot a Movie on Your Phone | Filmmaker Genius",
   seoDesc:
     "A working filmmaker's guide to smartphone filmmaking — how movies get filmed on an iPhone, the settings, gear, lenses, sound, and editing that turn a phone into a real cinema camera. 12 free chapters.",

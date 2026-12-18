@@ -557,9 +557,9 @@ export const dcpDelivery: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Distribution Readiness",
-  pairsWithUrl: "https://filmmakergenius.com/distribution-readiness",
-  pairsWithDesc: "Run your finished film through Distribution Readiness — check your masters, deliverables, and specs against what festivals and platforms require, so you catch problems before a rejection letter does.",
+  pairsWithName: "Deliverables Checklist",
+  pairsWithUrl: "/library/deliverables-checklist",
+  pairsWithDesc: "The blank Deliverables Checklist from the Document Library — fill it in online and download a PDF.",
   seoTitle: "DCP & Delivery Formats — Filmmaker Genius Academy",
   seoDesc: "How to make a DCP and deliver your finished film — a working filmmaker's 12-chapter course on masters, codecs, DCPs, subtitles, and festival, streaming, and broadcast deliverables. Get your film accepted, not rejected.",
   learn: [

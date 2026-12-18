@@ -1380,9 +1380,15 @@ export default function CourseChapter() {
               <div style={{ fontFamily: "'Fraunces', serif", fontSize: 22, marginBottom: 8 }}>{course.pairsWithName}</div>
               <p style={{ fontSize: 14, color: "rgba(255,255,255,.7)", lineHeight: 1.55, margin: 0 }}>{course.pairsWithDesc}</p>
             </div>
-            <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none", whiteSpace: "nowrap" }}>
-              Open {course.pairsWithName} →
-            </a>
+            {course.pairsWithUrl.startsWith("/") ? (
+              <Link to={course.pairsWithUrl} style={{ background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none", whiteSpace: "nowrap" }}>
+                Open {course.pairsWithName} →
+              </Link>
+            ) : (
+              <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none", whiteSpace: "nowrap" }}>
+                Open {course.pairsWithName} →
+              </a>
+            )}
           </div>
         )}
 

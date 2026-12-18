@@ -539,10 +539,9 @@ export const droneCinematography: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~94 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your aerial day in the Filmmaker Toolbox — shot list, location and airspace notes, battery and pre-flight checklists — so every drone shoot is legal, safe, and gets the shots you need.",
+  pairsWithName: "Permit Application Checklist",
+  pairsWithUrl: "/library/permit-application-checklist",
+  pairsWithDesc: "The blank Permit Application Checklist from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Drone Cinematography: How to Shoot Cinematic Aerial Footage | Filmmaker Genius",
   seoDesc:
     "A working filmmaker's guide to drone cinematography — choosing a drone, the law and licensing, learning to fly smoothly, the core aerial moves, and cutting drone footage into a real film. 12 free chapters.",

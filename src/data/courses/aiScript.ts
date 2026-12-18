@@ -644,9 +644,9 @@ export const aiScript: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Scene Analysis",
-  pairsWithUrl: "https://filmmakergenius.com/scene-analysis",
-  pairsWithDesc: "Everything Module 3 teaches, built into one tool — Scene Analysis reads your script and returns beat-by-beat structure, character, and pacing notes. Coverage-grade feedback on your draft, in minutes.",
+  pairsWithName: "Writer Agreement (Work-for-Hire)",
+  pairsWithUrl: "/library/writer-agreement-work-for-hire",
+  pairsWithDesc: "The blank Writer Agreement (Work-for-Hire) from the Document Library — fill it in online and download a PDF.",
   seoTitle: "AI Script Writing: Develop Your Screenplay with AI (Free Course) | Filmmaker Genius",
   seoDesc: "AI script writing done right — a working filmmaker's 12-chapter course on using AI for story development, treatments, coverage, and script analysis without flattening your voice. ChatGPT workflows, generators, and the rules that keep the pages yours.",
   learn: [

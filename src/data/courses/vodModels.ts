@@ -538,9 +538,9 @@ export const vodModels: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "The Filmmaker Toolbox helps you keep your distribution deals, revenue splits, and platform placements organized — so you can track what each streaming model actually earns you and where the money goes.",
+  pairsWithName: "Recoupment / Waterfall Schedule",
+  pairsWithUrl: "/library/recoupment-waterfall-schedule",
+  pairsWithDesc: "The blank Recoupment / Waterfall Schedule from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Understanding Streaming Revenue Models: How Filmmakers Get Paid | Filmmaker Genius Academy",
   seoDesc: "Learn streaming revenue models — SVOD, AVOD, TVOD, how the revenue split works, what streamers pay, and how filmmakers actually make money on streaming. A 12-chapter course from a working filmmaker.",
   learn: [

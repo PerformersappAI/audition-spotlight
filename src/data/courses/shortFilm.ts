@@ -641,10 +641,9 @@ export const shortFilm: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Once your short is written, the Filmmaker Toolbox takes it from page to shot-ready plan — script formatting, scene breakdowns, shot lists, and more, all in one place. Everything you need to move from draft to production.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "How to Write a Short Film: A Complete Screenwriting Course (Free) | Filmmaker Genius",
   seoDesc:
     "Learn how to write a short film from idea to final draft — free. A 12-chapter course on short-film ideas, structure, character, budget-smart writing, formatting, and rewriting, taught by a working filmmaker.",

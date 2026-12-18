@@ -536,9 +536,9 @@ export const filmTrailer: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Recut",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Build your trailer in Recut — log your best selects, try different structures, and sync your cut to a music track so you can shape the whole trailer before you commit a single edit.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Cutting Your Film Trailer — Filmmaker Genius Academy",
   seoDesc: "How to make a film trailer that sells your movie — a working filmmaker's 12-chapter course on structure, selects, music, pacing, titles, sound, and releasing a trailer that makes people want to watch.",
   learn: [

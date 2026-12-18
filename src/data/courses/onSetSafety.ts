@@ -544,10 +544,9 @@ export const onSetSafety: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Build your safety meeting agenda, call-sheet safety notes, and an incident-report template in the Filmmaker Toolbox — so every shoot day starts with a clear, documented safety plan.",
+  pairsWithName: "Safety Meeting Acknowledgement",
+  pairsWithUrl: "/library/safety-meeting-acknowledgement",
+  pairsWithDesc: "The blank Safety Meeting Acknowledgement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "On-Set Safety Protocols: A Filmmaker's Guide to a Safe Set | Filmmaker Genius",
   seoDesc:
     "On-set safety protocols for indie filmmakers — the safety meeting, set etiquette, electrical and rigging hazards, firearms, stunts, working hours, and emergency response. A 12-chapter guide to running a safe film set.",

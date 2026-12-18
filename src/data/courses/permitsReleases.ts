@@ -9,10 +9,9 @@ export const permitsReleases: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~108 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc:
-    "Generate the releases, location agreements, and clearance paperwork your shoot needs — talent, appearance, location, and property forms ready to sign, right when you need them.",
+  pairsWithName: "Location Agreement / Release",
+  pairsWithUrl: "/library/location-agreement",
+  pairsWithDesc: "The blank Location Agreement / Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Film Permits, Releases & Clearances: The Legal Paperwork Guide | Filmmaker Genius",
   seoDesc:
     "The paperwork that keeps your film legal and distributable — which permits you need and how to get them, talent and location releases, and clearing music, trademarks and brands. A 12-chapter course for indie filmmakers.",

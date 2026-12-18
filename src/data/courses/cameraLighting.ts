@@ -569,10 +569,9 @@ export const cameraLighting: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your shoot in the Filmmaker Toolbox — shot lists, lighting diagrams, and gear lists — so you walk on set knowing exactly how each scene will be shot and lit.",
+  pairsWithName: "Camera Report",
+  pairsWithUrl: "/library/camera-report",
+  pairsWithDesc: "The blank Camera Report from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Camera & Lighting Fundamentals: A Filmmaker's Guide | Filmmaker Genius",
   seoDesc:
     "Camera and lighting basics for filmmakers — exposure, shots and framing, camera angles, three-point lighting, lenses, and color temperature. A 12-chapter guide to shooting great-looking film on any budget.",

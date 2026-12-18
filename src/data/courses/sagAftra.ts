@@ -8,9 +8,9 @@ export const sagAftra: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc: "SAG-AFTRA runs on paperwork — agreements, cast contracts, Taft-Hartley reports, time sheets. The Contract Assistant helps you generate and track the right documents so nothing gets missed and you stay compliant.",
+  pairsWithName: "Background Voucher",
+  pairsWithUrl: "/library/background-voucher",
+  pairsWithDesc: "The blank Background Voucher from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Working with SAG-AFTRA: A Filmmaker's Free Course | Filmmaker Genius",
   seoDesc: "A free 12-chapter course on working with SAG-AFTRA for filmmakers — becoming a signatory, low-budget agreements, pay rates, Taft-Hartley, paperwork, and staying compliant when hiring union actors. Taught by a working filmmaker.",
   learn: [

@@ -8,9 +8,9 @@ export const insuranceLegal: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~108 min read",
-  pairsWithName: "Contract Assistant",
-  pairsWithUrl: "https://filmmakergenius.com/contract-assistant",
-  pairsWithDesc: "Generate the deal memos, crew agreements, and production contracts this course covers — the paperwork that protects you legally, ready to fill in and sign.",
+  pairsWithName: "Accident / Incident Report",
+  pairsWithUrl: "/library/accident-incident-report",
+  pairsWithDesc: "The blank Accident / Incident Report from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Film Production Insurance & Legal Basics for Filmmakers | Filmmaker Genius",
   seoDesc: "Insurance and legal fundamentals for filmmakers — the coverage every production needs (liability, gear, E&O), how to protect yourself with a business entity and contracts, and how to handle claims when something goes wrong. A 12-chapter course.",
   learn: [

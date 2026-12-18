@@ -8,9 +8,9 @@ export const editingWorkflow: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~99 min read",
-  pairsWithName: "Recut",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Plan your edit before you open the timeline. Recut helps you log footage, build a paper edit, and organize your scenes and beats — so you sit down to cut with a map instead of a mess.",
+  pairsWithName: "Editor Agreement",
+  pairsWithUrl: "/library/editor-agreement",
+  pairsWithDesc: "The blank Editor Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "The Editing Workflow — Filmmaker Genius Academy",
   seoDesc: "Learn the film editing workflow end to end — organizing your project, cutting an assembly, shaping the rough cut to a fine cut, pacing, dialogue, picture lock, and export. A working filmmaker's course on how a pile of footage becomes a finished film.",
   learn: [

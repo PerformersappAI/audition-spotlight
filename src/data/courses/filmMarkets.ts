@@ -563,9 +563,9 @@ export const filmMarkets: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~101 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "The Toolbox helps you organize the materials, contacts, and deliverables a film market runs on — so when you or your sales agent works the floor, everything a buyer might ask for is ready.",
+  pairsWithName: "Sales Agent Agreement",
+  pairsWithUrl: "/library/sales-agent-agreement",
+  pairsWithDesc: "The blank Sales Agent Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Navigating Film Markets — Filmmaker Genius Academy",
   seoDesc: "A working filmmaker's guide to film markets — what they are, how AFM, Cannes, and Berlin work, how buyers and sellers meet, and how to prepare, pitch, and make deals. 12 chapters.",
   learn: [

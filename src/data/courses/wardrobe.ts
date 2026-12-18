@@ -8,9 +8,9 @@ export const wardrobe: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~108 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Build your costume plot, character breakdowns, sourcing list, and wardrobe budget in one place — then keep continuity photos and change notes organized straight through the shoot.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Costume Design for Film: Wardrobe on a Budget | Filmmaker Genius",
   seoDesc: "Costume design for film, start to finish — read a script as a costume designer, build a costume plot, source a full wardrobe for almost nothing, use costume to reveal character, and run wardrobe on set. A 12-chapter course for indie filmmakers.",
   learn: [

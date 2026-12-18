@@ -8,9 +8,9 @@ export const filmAccounting: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Budgets, cost reports, and cash-flow tracking are easier with the right templates. The Filmmaker Toolbox gathers the spreadsheets and calculators you'll reach for while running a production's money.",
+  pairsWithName: "Cost Report / Actuals",
+  pairsWithUrl: "/library/cost-report-actuals",
+  pairsWithDesc: "The blank Cost Report / Actuals from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Film Accounting & Financial Reporting — Filmmaker Genius Academy",
   seoDesc: "Learn film production accounting from the ground up — the budget, above and below the line, the top sheet, cost reports, cash flow, bookkeeping, payroll, tax incentives, and financial reporting to investors.",
   learn: [

@@ -8,9 +8,9 @@ export const indieCareer: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "A career runs on more than talent — it runs on organization. The Filmmaker Toolbox gathers the templates, trackers, and tools you'll use to build and sustain your filmmaking career.",
+  pairsWithName: "Cast / Crew Bio Template",
+  pairsWithUrl: "/library/cast-crew-bio",
+  pairsWithDesc: "The blank Cast / Crew Bio Template from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Building Your Indie Filmmaking Career — Filmmaker Genius Academy",
   seoDesc: "The honest, practical guide to building a sustainable indie filmmaking career — how to break in, whether you need film school, how to make a living, build a body of work, handle rejection, and play the long game without burning out.",
   learn: [

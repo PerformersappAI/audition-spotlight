@@ -8,9 +8,9 @@ export const producingDoc: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~98 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Run your documentary from the Filmmaker Toolbox — research notes, interview questions, shot lists, release tracking, and the evolving story outline — across the long journey from idea to finished film.",
+  pairsWithName: "Depiction / Appearance Release",
+  pairsWithUrl: "/library/depiction-appearance-release",
+  pairsWithDesc: "The blank Depiction / Appearance Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Producing a Documentary: How to Make a Documentary Film | Filmmaker Genius",
   seoDesc: "A working filmmaker's guide to producing a documentary — finding your story, documentary techniques, funding, interviews, shooting, the edit, ethics, and distribution. 12 free chapters for documentary filmmakers.",
   learn: [

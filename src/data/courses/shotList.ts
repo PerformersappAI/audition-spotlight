@@ -8,9 +8,9 @@ export const shotList: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~108 min read",
-  pairsWithName: "Storyboard Generator",
-  pairsWithUrl: "https://filmmakergenius.com/storyboarding",
-  pairsWithDesc: "Turn your shot list into visuals — sketch each shot's framing so your crew sees the plan, not just reads it. The fastest way to walk a scene before you ever roll.",
+  pairsWithName: "Shot List",
+  pairsWithUrl: "/library/shot-list",
+  pairsWithDesc: "The blank Shot List from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Make a Shot List for Film (Beginner's Guide) | Filmmaker Genius",
   seoDesc: "Learn how to build a shot list for your film — the language of shots, breaking a scene into coverage, building the list, prioritizing, scheduling, and using it on set to shoot faster and smarter. A 12-chapter course for filmmakers.",
   learn: [

@@ -538,10 +538,9 @@ export const soundRecording: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your sound in the Filmmaker Toolbox — gear checklists, per-scene mic plans, and sound reports for post — so you capture clean audio on set and hand it off cleanly to the edit.",
+  pairsWithName: "Sound Report",
+  pairsWithUrl: "/library/sound-report",
+  pairsWithDesc: "The blank Sound Report from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Production Sound Recording: A Filmmaker's Guide to On-Set Audio | Filmmaker Genius",
   seoDesc:
     "Production sound recording for filmmakers — microphones, booming, lavaliers, recording clean dialogue, controlling noise, room tone, and handing off to post. A 12-chapter guide to capturing great location sound on any budget.",

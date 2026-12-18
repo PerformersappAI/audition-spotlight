@@ -8,9 +8,9 @@ export const aiTools: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "You're already using AI when you use the Filmmaker Toolbox — script breakdowns, shot lists, budgets, and pitch decks, generated in minutes. It's the producer side of everything this course covers, built for filmmakers.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "AI Tools for Filmmakers — Filmmaker Genius Academy",
   seoDesc: "AI tools for filmmakers — a working filmmaker's grounded 12-chapter map of the AI filmmaking toolkit across every stage: development, image and video generation, voice, post, and marketing, plus the ethics and rights you can't ignore.",
   learn: [

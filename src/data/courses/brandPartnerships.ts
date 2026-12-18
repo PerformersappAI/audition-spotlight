@@ -8,9 +8,9 @@ export const brandPartnerships: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Pitching brands and structuring deals is easier with the right templates. The Filmmaker Toolbox gathers the pitch decks, deal checklists, and integration planners you'll use to land and deliver brand partnerships.",
+  pairsWithName: "Product Placement Release",
+  pairsWithUrl: "/library/product-placement-release",
+  pairsWithDesc: "The blank Product Placement Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Brand Partnerships & Product Placement — Filmmaker Genius Academy",
   seoDesc: "Learn how brand partnerships and product placement fund films — what the deals are, how to find and pitch the right brands, integrate products naturally, and protect your creative integrity. A 12-chapter course from Filmmaker Genius Academy.",
   learn: [

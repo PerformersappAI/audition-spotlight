@@ -8,9 +8,9 @@ export const productionCompany: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Naming, budgeting, and planning your company is easier with the right tools at hand. The Filmmaker Toolbox brings the templates and calculators you'll reach for while setting up your production company into one place.",
+  pairsWithName: "LLC Operating Agreement",
+  pairsWithUrl: "/library/llc-operating-agreement",
+  pairsWithDesc: "The blank LLC Operating Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Starting Your Production Company — Filmmaker Genius Academy",
   seoDesc: "A working filmmaker's guide to starting a production company — what it is, why and when to form one, choosing a legal structure, naming, branding, registering, the business plan, startup costs, team, website, and growth. 12 chapters.",
   learn: [

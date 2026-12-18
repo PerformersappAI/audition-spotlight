@@ -9,10 +9,9 @@ export const producingShort: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Producing runs on documents — and the Filmmaker Toolbox builds them for you. Script breakdowns, budgets, shot lists, and call sheets, all sized for the tight scope and tiny crew of a short.",
+  pairsWithName: "Shooting Schedule",
+  pairsWithUrl: "/library/shooting-schedule",
+  pairsWithDesc: "The blank Shooting Schedule from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Produce a Short Film: Budget, Crew & Festivals (Free Course) | Filmmaker Genius",
   seoDesc:
     "Learn how to produce a short film from budget to festival run — free. A 12-chapter course on budgeting, grants and funding, building a crew, casting, permits, running the set, and getting your short seen, taught by a working filmmaker.",

@@ -608,10 +608,9 @@ export const virtualProduction: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Virtual production is planning-heavy — and planning is what the Filmmaker Toolbox does. Break down the script, board the sequences, and budget the volume days before you book a single hour of stage time.",
+  pairsWithName: "Tech Scout / Location Survey",
+  pairsWithUrl: "/library/tech-scout-survey",
+  pairsWithDesc: "The blank Tech Scout / Location Survey from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Virtual Production & LED Walls for Indie Filmmakers (Free Course) | Filmmaker Genius",
   seoDesc:
     "Virtual production explained for indie filmmakers — LED volumes, Unreal Engine, camera tracking, in-camera VFX, real costs, and the at-home version. A free 12-chapter course by a working filmmaker.",

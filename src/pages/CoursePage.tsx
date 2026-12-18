@@ -130,9 +130,15 @@ export default function CoursePage() {
               {course.pairsWithName && course.pairsWithUrl && (
                 <>
                   <span style={{ width: 3, height: 3, borderRadius: "50%", background: "rgba(255,255,255,.3)" }} />
-                  <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ background: "rgba(0,212,170,.1)", border: "1px solid rgba(0,212,170,.25)", color: "#00d4aa", padding: "4px 12px", borderRadius: 999, textDecoration: "none", fontWeight: 600 }}>
-                    Pairs with: {course.pairsWithName}
-                  </a>
+                  {course.pairsWithUrl.startsWith("/") ? (
+                    <Link to={course.pairsWithUrl} style={{ background: "rgba(0,212,170,.1)", border: "1px solid rgba(0,212,170,.25)", color: "#00d4aa", padding: "4px 12px", borderRadius: 999, textDecoration: "none", fontWeight: 600 }}>
+                      Pairs with: {course.pairsWithName}
+                    </Link>
+                  ) : (
+                    <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ background: "rgba(0,212,170,.1)", border: "1px solid rgba(0,212,170,.25)", color: "#00d4aa", padding: "4px 12px", borderRadius: 999, textDecoration: "none", fontWeight: 600 }}>
+                      Pairs with: {course.pairsWithName}
+                    </a>
+                  )}
                 </>
               )}
             </div>
@@ -206,9 +212,15 @@ export default function CoursePage() {
               <div style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: ".1em", color: "#00d4aa", marginBottom: 8 }}>Pairs with this tool</div>
               <div style={{ fontFamily: "'Fraunces', serif", fontSize: 26, marginBottom: 12 }}>{course.pairsWithName}</div>
               <p style={{ fontSize: 14, color: "rgba(255,255,255,.7)", lineHeight: 1.6, margin: "0 0 18px" }}>{course.pairsWithDesc}</p>
-              <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ display: "inline-block", background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none" }}>
-                Open {course.pairsWithName} →
-              </a>
+              {course.pairsWithUrl.startsWith("/") ? (
+                <Link to={course.pairsWithUrl} style={{ display: "inline-block", background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none" }}>
+                  Open {course.pairsWithName} →
+                </Link>
+              ) : (
+                <a href={course.pairsWithUrl} target="_blank" rel="noreferrer" style={{ display: "inline-block", background: "#00d4aa", color: "#031418", padding: "10px 18px", borderRadius: 999, fontWeight: 700, fontSize: 13, textDecoration: "none" }}>
+                  Open {course.pairsWithName} →
+                </a>
+              )}
             </div>
           )}
         </div>

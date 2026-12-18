@@ -9,10 +9,9 @@ export const docWriting: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~110 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Organize your research, log interviews, and build a paper edit in one place. The Toolbox turns hours of footage and notes into a structure you can actually write from — the backbone of every documentary.",
+  pairsWithName: "Interview / Subject Release",
+  pairsWithUrl: "/library/interview-subject-release",
+  pairsWithDesc: "The blank Interview / Subject Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Write a Documentary: Free Documentary Writing Course | Filmmaker Genius",
   seoDesc:
     "A free, chapter-by-chapter course on writing for documentary — finding a subject, research, structure, treatments, interview questions, narration, the proposal and pitch, and documentary ethics.",

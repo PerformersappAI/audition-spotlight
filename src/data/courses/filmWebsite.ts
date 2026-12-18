@@ -560,9 +560,9 @@ export const filmWebsite: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "The Filmmaker Toolbox keeps your trailer, stills, poster, and press kit ready to drop straight onto your website — so building your film's home base means assembling assets you already have, not starting from scratch.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Building Your Film Website: How to Make a Film Website | Filmmaker Genius Academy",
   seoDesc: "Learn how to make a film website — planning, building, designing, and launching a site for your film that captures your audience and powers your marketing. A 12-chapter course from a working filmmaker.",
   learn: [

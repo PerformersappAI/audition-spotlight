@@ -9,10 +9,9 @@ export const locationScouting: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Keep your location lists, scout reports, permit deadlines, and shoot-day logistics organized in one place. The Toolbox turns a messy scouting process into a repeatable, professional workflow.",
+  pairsWithName: "Location Scout Report",
+  pairsWithUrl: "/library/location-scout-report",
+  pairsWithDesc: "The blank Location Scout Report from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Location Scouting for Film: Free Course | Filmmaker Genius",
   seoDesc:
     "A free 12-chapter course on film location scouting and management — how to find, assess, secure, and manage filming locations, from script breakdown to shoot-day wrap-out. Taught by a working filmmaker.",

@@ -9,10 +9,9 @@ export const directingActors: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Prep your scenes in the Filmmaker Toolbox — script breakdowns, objectives and actions per character, and blocking diagrams — so you walk onto set knowing exactly what performance you're after.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Directing Actors: A Filmmaker's Guide to Great Performances | Filmmaker Genius",
   seoDesc:
     "How to direct actors — casting, script analysis, the language of direction, rehearsal, blocking, actioning, and giving notes on set. A 12-chapter guide to getting great performances on a low-budget film.",

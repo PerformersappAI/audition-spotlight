@@ -631,10 +631,9 @@ export const aiPost: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Recut",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Recut is this course in tool form — an AI edit assistant that pulls selects from your footage, builds a first assembly, and preps cutdowns, ready to polish in your own editor.",
+  pairsWithName: "Post Schedule",
+  pairsWithUrl: "/library/post-schedule",
+  pairsWithDesc: "The blank Post Schedule from the Document Library — fill it in online and download a PDF.",
   seoTitle: "AI in Post-Production: Edit, Color & Sound with AI (Free Course) | Filmmaker Genius",
   seoDesc:
     "AI in post-production, explained by a working filmmaker — text-based editing, AI rough cuts, color first-passes, audio cleanup, upscaling, and captions. A free 12-chapter course on finishing your film faster without losing the craft.",

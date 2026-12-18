@@ -535,9 +535,9 @@ export const childActors: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~97 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Keep your child-actor compliance in the Filmmaker Toolbox — permits, hours, set-teacher and guardian contacts, and a per-day checklist — so a minor on your set is always legal and protected.",
+  pairsWithName: "Parental / Guardian Consent (Minor)",
+  pairsWithUrl: "/library/parental-guardian-consent-minor",
+  pairsWithDesc: "The blank Parental / Guardian Consent (Minor) from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Working with Child Actors: Law, Welfare & Directing Kids on Set | Filmmaker Genius",
   seoDesc: "A working filmmaker's guide to child actors — Coogan Law, work permits and hours, set teachers, on-set welfare and safety, directing kids, and handling stage parents. 12 free chapters for filmmakers.",
   learn: [

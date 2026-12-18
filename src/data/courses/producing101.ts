@@ -561,9 +561,9 @@ export const producing101: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Call Sheet Generator",
-  pairsWithUrl: "https://filmmakergenius.com/call-sheet",
-  pairsWithDesc: "Run your production from the Filmmaker Toolbox — budget tracker, schedule, contacts, and problem log in one place — so you can produce like a pro and keep the whole shoot moving.",
+  pairsWithName: "Producer Agreement",
+  pairsWithUrl: "/library/producer-agreement",
+  pairsWithDesc: "The blank Producer Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "The Producer's Job on Set: What a Film Producer Actually Does | Filmmaker Genius",
   seoDesc: "What does a film producer do? The producer's role and responsibilities, the types of producer, the producer vs. the director, and the on-set job of running the shoot, budget, and schedule. A 12-chapter guide.",
   learn: [

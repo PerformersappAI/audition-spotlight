@@ -8,9 +8,9 @@ export const festivalStrategy: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Distribution Readiness",
-  pairsWithUrl: "https://filmmakergenius.com/distribution-readiness",
-  pairsWithDesc: "Plan your festival campaign in Distribution Readiness — build your target list by tier and deadline, track submissions and results, and keep your run organized so you always know what's next and what it's costing you.",
+  pairsWithName: "Festival Cover Letter",
+  pairsWithUrl: "/library/festival-cover-letter",
+  pairsWithDesc: "The blank Festival Cover Letter from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Film Festival Strategy — Filmmaker Genius Academy",
   seoDesc: "Film festival strategy for indie filmmakers — a working filmmaker's 12-chapter guide to the festival circuit: choosing the right festivals, how to submit, getting in, premiere status, working the festival, and turning your run into distribution.",
   learn: [

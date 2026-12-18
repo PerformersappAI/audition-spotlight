@@ -562,9 +562,9 @@ export const pitchingStreamers: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Pitch Deck Maker",
-  pairsWithUrl: "https://filmmakergenius.com/pitch-deck",
-  pairsWithDesc: "The Pitch Deck Maker helps you build a professional film pitch deck fast — the exact document this course teaches you to create for streamers, buyers, and financiers.",
+  pairsWithName: "Synopsis (Short & Long)",
+  pairsWithUrl: "/library/synopsis",
+  pairsWithDesc: "The blank Synopsis (Short & Long) from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Pitching to Streaming Platforms: How to Pitch to Streamers | Filmmaker Genius Academy",
   seoDesc: "Learn how to pitch to streamers — how streaming acquisition works, building a pitch deck, crafting the pitch, and getting your film in front of the platforms. A 12-chapter course from a working filmmaker.",
   learn: [

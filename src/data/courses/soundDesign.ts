@@ -9,10 +9,9 @@ export const soundDesign: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~99 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc:
-    "Plan your sound work before you open the DAW. Use the Filmmaker Toolbox to run a spotting session, track dialogue fixes and ADR lines, and build your effects and Foley checklist — so post sound is organized, not chaos.",
+  pairsWithName: "Combined Continuity & Spotting List (CCSL)",
+  pairsWithUrl: "/library/ccsl",
+  pairsWithDesc: "The blank Combined Continuity & Spotting List (CCSL) from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Sound Design & Mixing — Filmmaker Genius Academy",
   seoDesc:
     "Learn film sound design and mixing end to end — the layers of a soundtrack, dialogue editing and ADR, sound effects and Foley, ambience, the mix, loudness deliverables, and doing it all on a micro-budget. A working filmmaker's course on the half of your film you can't see.",

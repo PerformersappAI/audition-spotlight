@@ -8,9 +8,9 @@ export const composer: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~98 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Prep your collaboration in the Filmmaker Toolbox — build a spotting list, gather reference tracks and mood notes, and track cues and revisions — so working with your composer is organized and clear from the first conversation.",
+  pairsWithName: "Composer Agreement",
+  pairsWithUrl: "/library/composer-agreement",
+  pairsWithDesc: "The blank Composer Agreement from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Working with a Composer — Filmmaker Genius Academy",
   seoDesc: "Learn to work with a film composer — what a score does, finding the right composer, the deal, the spotting session, talking about music without being a musician, temp tracks, feedback, recording, and building a lasting collaboration. A working filmmaker's guide to scoring your film.",
   learn: [

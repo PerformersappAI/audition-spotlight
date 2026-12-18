@@ -8,9 +8,9 @@ export const casting: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Auditions",
-  pairsWithUrl: "https://filmmakergenius.com/upload-auditions",
-  pairsWithDesc: "Collect, organize, and review audition tapes in one place. Post a role, gather self-tapes from actors, and compare reads side by side so your casting decisions are fast, fair, and easy to share.",
+  pairsWithName: "Cast Deal Memo",
+  pairsWithUrl: "/library/cast-deal-memo",
+  pairsWithDesc: "The blank Cast Deal Memo from the Document Library — fill it in online and download a PDF.",
   seoTitle: "The Casting Process: A Free Casting Course for Filmmakers | Filmmaker Genius",
   seoDesc: "A free 12-chapter casting course for indie filmmakers — character breakdowns, finding actors, casting calls, auditions, callbacks, chemistry reads, offers, self-tapes, and the mistakes to avoid. Taught by a working filmmaker.",
   learn: [

@@ -532,9 +532,9 @@ export const vfx: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Break down your script for VFX shots, plan your green-screen setups, and build a shot-by-shot effects list in the Filmmaker Toolbox — so every effect is planned before the camera rolls, not discovered in the edit.",
+  pairsWithName: "VFX Shot List / Turnover",
+  pairsWithUrl: "/library/vfx-shot-list",
+  pairsWithDesc: "The blank VFX Shot List / Turnover from the Document Library — fill it in online and download a PDF.",
   seoTitle: "VFX on an Indie Budget — Filmmaker Genius Academy",
   seoDesc: "VFX for indie films on a budget — a working filmmaker's 12-chapter course on green screen, keying, compositing, motion tracking, rotoscoping, set extensions, and cleanup using free and cheap software. No Hollywood budget required.",
   learn: [

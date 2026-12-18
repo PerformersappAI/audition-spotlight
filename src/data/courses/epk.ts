@@ -8,9 +8,9 @@ export const epk: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Assemble your EPK in the Filmmaker Toolbox — keep your synopsis, bios, stills, poster, and press release organized in one place so you can export a clean, up-to-date press kit the moment a festival or journalist asks for it.",
+  pairsWithName: "EPK Template — Feature",
+  pairsWithUrl: "/library/epk-feature",
+  pairsWithDesc: "The blank EPK Template — Feature from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Building Your EPK — Filmmaker Genius Academy",
   seoDesc: "How to build an EPK for your film — a working filmmaker's 12-chapter guide to the electronic press kit: synopsis, director's statement, stills, poster, press release, and the festival press kit that gets your film covered.",
   learn: [

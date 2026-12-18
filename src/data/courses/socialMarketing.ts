@@ -540,9 +540,9 @@ export const socialMarketing: Course = {
   level: "Beginner → Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "The Filmmaker Toolbox gives you the assets that power your social marketing — trailer, stills, poster, and press kit — in one place, so every post and campaign has strong material to draw on.",
+  pairsWithName: "Press Release Template",
+  pairsWithUrl: "/library/press-release",
+  pairsWithDesc: "The blank Press Release Template from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Social Media Marketing for Films: Market Your Film Online | Filmmaker Genius Academy",
   seoDesc: "Learn social media marketing for films — how to build an audience, create content that travels, run campaigns, and promote your film across platforms. A 12-chapter course from a working filmmaker.",
   learn: [

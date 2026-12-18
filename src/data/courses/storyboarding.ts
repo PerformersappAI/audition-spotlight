@@ -8,9 +8,9 @@ export const storyboarding: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~100 min read",
-  pairsWithName: "Storyboard Generator",
-  pairsWithUrl: "https://filmmakergenius.com/storyboarding",
-  pairsWithDesc: "Can't draw a stick figure? The Storyboard Generator turns your scene descriptions into frames — shot by shot — so you get a real, shareable board without ever picking up a pencil.",
+  pairsWithName: "Storyboard Template",
+  pairsWithUrl: "/library/storyboard-template",
+  pairsWithDesc: "The blank Storyboard Template from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Storyboard a Film: Free Storyboarding Course | Filmmaker Genius",
   seoDesc: "A free, chapter-by-chapter storyboarding course for filmmakers — what a storyboard is, shot types, how to draw a board (even if you can't draw), composition, camera movement, sequencing, shot lists, animatics, and software.",
   learn: [

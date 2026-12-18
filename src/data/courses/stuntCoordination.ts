@@ -562,9 +562,9 @@ export const stuntCoordination: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~97 min read",
-  pairsWithName: "Filmmaker Toolbox",
-  pairsWithUrl: "/toolbox",
-  pairsWithDesc: "Plan your action safely in the Filmmaker Toolbox — stunt breakdowns, risk assessments, safety-meeting notes, and shot lists — so every fight, fall, and chase is prepared before anyone rolls.",
+  pairsWithName: "Document Library",
+  pairsWithUrl: "/library",
+  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
   seoTitle: "Stunts & Action: How to Film Action Scenes Safely | Filmmaker Genius",
   seoDesc: "A working filmmaker's guide to stunts and action — the stunt coordinator, doubles, fight choreography, car chases, faking it safely, and on-set stunt safety. 12 free chapters for directors. Safety first.",
   learn: [

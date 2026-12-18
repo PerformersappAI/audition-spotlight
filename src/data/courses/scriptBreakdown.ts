@@ -8,9 +8,9 @@ export const scriptBreakdown: Course = {
   level: "Intermediate",
   chapterCount: "12 Chapters",
   readTime: "~105 min read",
-  pairsWithName: "Scene Analysis",
-  pairsWithUrl: "https://filmmakergenius.com/scene-analysis",
-  pairsWithDesc: "The Scene Analysis tool reads your script scene by scene and surfaces the elements in each one — cast, props, locations, and more — giving you a head start on a full breakdown instead of marking every page by hand.",
+  pairsWithName: "Script Breakdown Sheet",
+  pairsWithUrl: "/library/script-breakdown-sheet",
+  pairsWithDesc: "The blank Script Breakdown Sheet from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Break Down a Script: Free Script Breakdown Course | Filmmaker Genius",
   seoDesc: "A free, chapter-by-chapter course on script breakdown — locking a script, measuring scenes in eighths, color codes, breakdown sheets, elements, the production board, scheduling, and day out of days.",
   learn: [

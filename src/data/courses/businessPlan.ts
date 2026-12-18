@@ -8,9 +8,9 @@ export const businessPlan: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Funding Strategy",
-  pairsWithUrl: "https://filmmakergenius.com/funding-strategy",
-  pairsWithDesc: "A business plan works best as part of a funding strategy. The Funding Strategy tool helps you map which money sources fit your film and pull the plan into a real fundraising approach.",
+  pairsWithName: "Financing Term Sheet",
+  pairsWithUrl: "/library/financing-term-sheet",
+  pairsWithDesc: "The blank Financing Term Sheet from the Document Library — fill it in online and download a PDF.",
   seoTitle: "The Film Business Plan — Filmmaker Genius Academy",
   seoDesc: "Learn to write a film business plan that raises money — the executive summary, project, market analysis, financing plan, revenue projections, team, and comparables, section by section.",
   learn: [
