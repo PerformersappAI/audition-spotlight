@@ -298,7 +298,54 @@ An errors and omissions insurer will examine it. A distributor will not close wi
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/shopping-agreement", title: "Shopping Agreement", description: "Allow a producer to shop a project to financiers or studios" },
+  {
+    path: "/library/shopping-agreement",
+    title: "Shopping Agreement",
+    description: "Allow a producer to shop a project to financiers or studios",
+    content: `### What a shopping agreement is
+
+A shopping agreement lets a producer take a project to financiers and studios for a
+limited period, without paying for an option.
+
+The producer gets the right to attach themselves and to make introductions. The
+writer keeps ownership and pays nothing. If a buyer bites, the real deal gets
+negotiated then.
+
+### Who uses it
+
+Producers who believe in a project but have no development money. Writers who want a
+producer with access and are not being offered an option fee.
+
+### What it has to establish
+
+**The project**, precisely.
+
+**The term.** Short — typically six to twelve months. Shorter than an option, because
+the producer is paying nothing.
+
+**Exclusivity.** Whether the writer may take it elsewhere at the same time.
+
+**Who may be approached.** Often a named list, agreed in advance. This protects the
+writer from having the project burned at every buyer in town by someone with no
+money and no standing.
+
+**What the producer gets if a deal happens.** A producer credit and a fee, agreed
+now, so the moment of success is not also a negotiation.
+
+**No transfer of rights.** The writer retains everything. Say it plainly.
+
+**Reporting.** Who was approached and what they said.
+
+### Where it goes wrong
+
+A project that has been shopped badly is harder to set up afterwards than one nobody
+has seen. Buyers remember.
+
+Agree the approach list, require reporting, and keep the term short. If the producer
+is genuinely able to open those doors, six months is enough to find out.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/non-disclosure-agreement",
     title: "Non-Disclosure Agreement (NDA)",
@@ -1297,8 +1344,110 @@ applies to the whole crew. The rules differ by country and by state, and they ch
 This is a template, not legal advice. Check the classification rules where you are
 shooting before you engage anyone.`,
   },
-  { path: "/library/loan-out-agreement", title: "Loan-Out Agreement (template)", description: "Engage a talent loaned out through a personal service company" },
-  { path: "/library/kit-box-rental-agreement", title: "Kit / Box Rental Agreement", description: "Rent specialized equipment owned by a crew member" },
+  {
+    path: "/library/loan-out-agreement",
+    title: "Loan-Out Agreement (template)",
+    description: "Engage a talent loaned out through a personal service company",
+    content: `### What a loan-out is
+
+A loan-out agreement engages a person through their own company rather than
+directly. The production contracts with the company; the company supplies the
+individual.
+
+Common for directors, actors, writers and senior crew in several countries, and a
+normal part of how those people are engaged.
+
+### Who uses it
+
+Productions engaging anyone who works through a personal company. The individuals
+themselves, and their accountants.
+
+### What it covers
+
+**The company**, the individual it supplies, and confirmation the individual is under
+contract to that company.
+
+**The services**, and the dates.
+
+**The fee**, payable to the company.
+
+**An inducement letter.** The essential element. The individual signs separately,
+personally guaranteeing they will perform and agreeing to be bound directly by the
+key terms. Without it, the production's only recourse if the person walks is against
+a company that may have no assets.
+
+**Grant of rights**, flowing from the individual through the company to the
+production.
+
+**Insurance and indemnity.**
+
+**Tax and withholding.** Which side is responsible for what.
+
+### Why the inducement letter matters
+
+A loan-out without one is an agreement with a shell. If the individual does not turn
+up, the production is left suing a company whose only asset is that person's
+availability.
+
+Every loan-out should have it, signed by the individual personally. It is standard,
+it is expected, and asking for it is not a sign of distrust.
+
+### A caution
+
+Whether a loan-out structure is permitted and how it is taxed varies considerably by
+country and changes with tax law. In some places it is routine; in others it is
+scrutinised.
+
+This is a template, not legal advice. Take advice in the jurisdiction where the work
+is done.`,
+  },
+  {
+    path: "/library/kit-box-rental-agreement",
+    title: "Kit / Box Rental Agreement",
+    description: "Rent specialized equipment owned by a crew member",
+    content: `### What a kit rental agreement is
+
+A kit or box rental agreement covers equipment a crew member supplies from their own
+kit, separately from their fee for working.
+
+A sound mixer's recorder, a makeup artist's kit, a DP's lenses, an editor's system.
+The person is paid to work; the kit is rented.
+
+### Who uses it
+
+Production managers engaging crew who bring equipment. Crew members supplying it.
+
+### What it covers
+
+**The equipment**, itemised, with serial numbers and values.
+
+**The rate**, daily or weekly, and the period.
+
+**That it is separate from the fee.** The central point. Kit rental is a rental
+payment, not wages, and mixing the two creates a tax problem for both sides and an
+insurance problem for the production.
+
+**Insurance.** Who covers loss and damage, and whose policy pays the excess. Usually
+the production's equipment policy, which means the items must be declared to the
+insurer before the shoot.
+
+**Condition.** Noted and photographed at the start.
+
+**Consumables.** Who pays for the things that get used up — batteries, media, makeup
+products, tape.
+
+**Loss and damage.** What happens, and at what value.
+
+### What gets missed
+
+Declaring the kit to the insurer. A crew member's equipment is not automatically
+covered by the production's policy, and finding that out after a camera is dropped
+is a bad day for everyone.
+
+List it, value it, declare it, and keep the list with the equipment inventory.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/intern-volunteer-agreement",
     title: "Intern / Volunteer Agreement",
@@ -2305,9 +2454,160 @@ The second is that if something does happen, this sheet is the difference betwee
 
 Hold the meeting before any day involving stunts, vehicles, water, heights, weapons, fire, animals, or minors. Collect every signature.`,
   },
-  { path: "/library/purchase-order", title: "Purchase Order", description: "Authorize a purchase for the production" },
-  { path: "/library/purchase-order-log", title: "Purchase Order Log", description: "Track all purchase orders and their status" },
-  { path: "/library/check-request", title: "Check Request", description: "Request a check payment for a vendor or crew member" },
+  {
+    path: "/library/purchase-order",
+    title: "Purchase Order",
+    description: "Authorize a purchase for the production",
+    content: `### What a purchase order is
+
+A purchase order is written authorisation to spend money with a supplier before the
+money is spent. It states what is being bought, from whom, for how much, and which
+budget line it comes out of.
+
+The point is that someone approves the spend in advance rather than discovering it on
+an invoice.
+
+### Who uses it
+
+Department heads raising them. The production manager or accountant approving them.
+Suppliers, who will often not deliver without one.
+
+### What goes on it
+
+**PO number**, sequential and unique.
+
+**Date, and the production.**
+
+**Supplier**, with contact details.
+
+**Description.** What is being bought, in enough detail that the invoice can be
+matched to it.
+
+**Quantity, unit price, total.**
+
+**Account code.** Which budget line it hits. Without this, cost reporting is
+guesswork.
+
+**Requested by**, and **approved by**, with signatures.
+
+**Delivery date and address.**
+
+### How it stops a budget running away
+
+A production without purchase orders finds out what it spent when the invoices
+arrive, by which time the money is gone.
+
+With them, every spend is checked against the budget line before it happens, and the
+accountant can see committed cost — money promised but not yet invoiced — which is
+the only honest picture of where a production stands.
+
+Set a threshold. Everything above it needs a PO; below it, petty cash covers it. And
+hold the line, because the exception that gets waved through on day two becomes the
+rule by day ten.`,
+  },
+  {
+    path: "/library/purchase-order-log",
+    title: "Purchase Order Log",
+    description: "Track all purchase orders and their status",
+    content: `### What a purchase order log is
+
+A purchase order log is the running list of every PO raised: number, supplier,
+amount, account code, and status.
+
+One sheet showing what has been committed, what has been invoiced, and what has been
+paid.
+
+### Who uses it
+
+The production accountant maintains it. The producer reads it to see where the money
+actually is.
+
+### What goes in each row
+
+**PO number.**
+
+**Date raised.**
+
+**Supplier.**
+
+**Description.**
+
+**Account code.**
+
+**Amount committed.**
+
+**Invoice received**, with its number and date.
+
+**Amount invoiced**, where it differs from the PO.
+
+**Paid**, with the date.
+
+**Status.** Open, invoiced, paid, cancelled.
+
+### Why committed cost is the number that matters
+
+A budget report that shows only what has been paid is a report about the past.
+
+The useful figure is committed cost: everything promised, whether invoiced or not.
+That is what tells you on day six whether you can afford the crane on day twelve.
+
+Review the log weekly against the budget. Chase the POs that are open with no invoice
+— a supplier who has not invoiced has not forgotten, and the bill will arrive at the
+worst moment.
+
+And watch for invoices arriving above the PO amount. That is the single most common
+way a department quietly overspends, and the log is the only place it shows up before
+the final cost report.`,
+  },
+  {
+    path: "/library/check-request",
+    title: "Check Request",
+    description: "Request a check payment for a vendor or crew member",
+    content: `### What a check request is
+
+A check request is the internal form asking the production to pay someone: who, how
+much, for what, against which budget line, and with the backup attached.
+
+### Who uses it
+
+Anyone needing a payment issued. The production accountant processing it.
+
+### What goes on it
+
+**Date, and the production.**
+
+**Payee**, with full legal name, address, and payment details.
+
+**Amount**, and the currency.
+
+**What it is for**, with the invoice or contract referenced.
+
+**Account code.**
+
+**Urgency.** Normal, or needed by a stated date and why.
+
+**Backup attached.** The invoice, the signed contract, the PO, the receipt. A request
+without backup does not get paid.
+
+**Requested by**, and **approved by.**
+
+### How to keep payments clean
+
+One request, one payment. Bundling three invoices into a single request makes the
+cost report wrong and the reconciliation painful.
+
+Attach everything. The accountant should not have to ask what the payment is for, and
+an auditor should be able to follow it from request to invoice to bank.
+
+Never process a payment on a verbal instruction. Not from a department head, not from
+a producer, not for a small amount. The written request is what protects the person
+making the payment as much as the production.
+
+And check the payee details against the contract rather than against an email.
+Payment-redirection fraud targets film productions specifically, usually with a
+convincing message about changed bank details sent just before a large payment is
+due.`,
+  },
   {
     path: "/library/petty-cash-reconciliation",
     title: "Petty Cash Envelope / Reconciliation",
@@ -2344,7 +2644,55 @@ Keep personal spending entirely separate. Nothing erodes trust on a production f
 
 And photograph the receipts. Thermal paper fades, and a faded receipt is a disallowed expense.`,
   },
-  { path: "/library/expense-report", title: "Expense Report", description: "Reimburse production-related expenses" },
+  {
+    path: "/library/expense-report",
+    title: "Expense Report",
+    description: "Reimburse production-related expenses",
+    content: `### What an expense report is
+
+An expense report is an individual's claim for money they spent on the production out
+of their own pocket: what, when, why, and with receipts attached.
+
+### Who uses it
+
+Any crew member who paid for something personally. The accountant reimbursing them.
+
+### What goes in each row
+
+**Date.**
+
+**Vendor.**
+
+**Description.** What it was for, specifically — "gaffer tape, scene 12" not
+"supplies."
+
+**Account code.**
+
+**Amount**, with tax separated where it is reclaimable.
+
+**Receipt attached**, numbered to match the row.
+
+And at the bottom: the total, the claimant's signature, the approver's signature, and
+their payment details.
+
+### Rules that make reimbursement painless
+
+Submit weekly, not at wrap. A claim covering six weeks and forty receipts takes an
+afternoon to check and holds up everyone's money.
+
+Write the purpose on each receipt as you get it. In three weeks you will not
+remember.
+
+Photograph receipts immediately. Thermal paper fades to blank within months, and a
+blank receipt is a claim that cannot be paid.
+
+Keep personal items off it entirely, including the coffee you bought at the same
+time as the production's. One mixed receipt costs more goodwill than the amount
+involved.
+
+And get the approval before you spend, where you can. A reimbursement claim for
+something nobody authorised puts the accountant in an impossible position.`,
+  },
   {
     path: "/library/mileage-log",
     title: "Mileage Log",
@@ -2393,9 +2741,153 @@ Rates change, usually once a year. Confirm the current rate with whoever is hand
 the production's accounts before you submit, rather than using the number you
 remember from last time.`,
   },
-  { path: "/library/credit-card-log", title: "Credit Card Log", description: "Log production credit card charges and receipts" },
-  { path: "/library/invoice-template", title: "Invoice Template", description: "Bill the production for services or equipment" },
-  { path: "/library/cost-report-actuals", title: "Cost Report / Actuals", description: "Compare actual spending against the approved budget" },
+  {
+    path: "/library/credit-card-log",
+    title: "Credit Card Log",
+    description: "Log production credit card charges and receipts",
+    content: `### What a credit card log is
+
+A credit card log records every transaction on a production card: date, vendor,
+amount, purpose, account code, and whether the receipt has been handed in.
+
+Production cards are convenient and they are where expenditure most easily becomes
+untraceable.
+
+### Who uses it
+
+Whoever holds the card. The accountant reconciling the statement.
+
+### What goes in each row
+
+**Date.**
+
+**Vendor.**
+
+**Amount.**
+
+**What it was for**, and for which department or scene.
+
+**Account code.**
+
+**Receipt.** Attached or not. This column is what the reconciliation turns on.
+
+**Cardholder**, where more than one card is in use.
+
+### How to reconcile without pain
+
+Fill it in on the day of the transaction. A statement reconciled from memory at the
+end of the month produces a list of amounts with no explanation, and an accountant
+cannot code those.
+
+Match the log to the statement weekly. A transaction on the statement with no log
+entry is either a mistake, a forgotten purchase or a fraud, and all three are better
+found at seven days than at thirty.
+
+Keep one card to one holder. A card passed around a department is a card nobody can
+account for.
+
+Watch the subscriptions. Software, cloud storage, screener platforms and music
+libraries all renew automatically, and several productions have paid for a full year
+of something they used for three weeks.`,
+  },
+  {
+    path: "/library/invoice-template",
+    title: "Invoice Template",
+    description: "Bill the production for services or equipment",
+    content: `### What an invoice is
+
+An invoice is the formal request for payment from a supplier or a freelancer: who is
+owed, how much, for what, and by when.
+
+If you work freelance in film, this is the document that gets you paid, and the
+reason you are not paid is usually something missing from it.
+
+### Who uses it
+
+Freelance crew, cast, and suppliers. Production accountants receiving them.
+
+### What must be on it
+
+**The word "Invoice"**, and a unique invoice number.
+
+**Date issued.**
+
+**Your details.** Legal name or company name, address, and tax registration number
+where you have one.
+
+**The client.** The production company's legal entity name, not the film's title.
+Paying the wrong entity delays everything.
+
+**Purchase order number**, if the production uses them. An invoice without a PO
+number on a production that requires one goes to the bottom of the pile.
+
+**Description.** Role, dates worked, and rate. "Camera assistant, 12–16 March, 5 days
+@ rate" rather than "services."
+
+**Amount**, with tax shown separately where it applies.
+
+**Payment terms.** Net 30, or whatever was agreed.
+
+**Payment details.** Bank name, account, sort code or routing number, and reference.
+
+### Why invoices sit unpaid
+
+Almost always one of four things: no PO number, the wrong legal entity, no bank
+details, or a description the accountant cannot match to anything.
+
+Check all four before sending. Then send it to the accounts address the production
+gave you, not to the producer's personal email, where it will be read and then
+forgotten.`,
+  },
+  {
+    path: "/library/cost-report-actuals",
+    title: "Cost Report / Actuals",
+    description: "Compare actual spending against the approved budget",
+    content: `### What a cost report is
+
+A cost report compares what you budgeted against what you have actually spent and
+committed, line by line, and projects where each line will finish.
+
+It is the single most important document a producer reads during a shoot.
+
+### Who uses it
+
+The production accountant produces it, usually weekly. The producer, line producer,
+financiers and completion bonder all read it.
+
+### What each line shows
+
+**Account code and description**, matching the budget exactly.
+
+**Original budget.**
+
+**Spent to date.** Invoiced and paid.
+
+**Committed.** Money promised but not yet invoiced — from the PO log.
+
+**Total cost to date.** Spent plus committed.
+
+**Estimate to complete.** What the rest of that line will cost.
+
+**Estimated final cost.**
+
+**Variance.** Final estimate against original budget. Over or under, with the figure.
+
+### What makes it worth producing
+
+Not the spent column. The estimate to complete.
+
+Knowing you have spent 60% of the camera budget is useless on its own. Knowing you
+have spent 60% with 70% of the shoot remaining is the whole point, and it is
+actionable while there is still time to act.
+
+Produce it weekly during the shoot, without exception, even when the news is bad.
+The report nobody wants to write is the one that would have caught the problem.
+
+And carry the variances forward. A line that went over in week one does not fix
+itself; it has to come out of somewhere, and the cost report is where you decide
+where.`,
+  },
   {
     path: "/library/music-license-sync",
     title: "Music License (template)",
@@ -3152,9 +3644,148 @@ Consistent credits. The spelling in the EPK must match the screen exactly, or yo
 
 And make it downloadable in one go. A journalist on a deadline will not chase six separate files.`,
   },
-  { path: "/library/epk-short", title: "EPK Template — Short", description: "Electronic press kit tailored for a short film" },
-  { path: "/library/one-sheet-poster", title: "One-Sheet / Poster Template", description: "Marketing poster layout with key art and credits" },
-  { path: "/library/press-release", title: "Press Release Template", description: "Announcement template for festival, press, or release" },
+  {
+    path: "/library/epk-short",
+    title: "EPK Template — Short",
+    description: "Electronic press kit tailored for a short film",
+    content: `### What a short-form EPK is
+
+A short-form electronic press kit is the press package for a short film: the same
+idea as the feature version, compressed to what a festival or a blog actually needs.
+
+### Who uses it
+
+Short film directors and producers. Festivals, which request one at acceptance.
+
+### What goes in it
+
+**Logline and short synopsis.** For a short, one line and one paragraph is usually
+all anybody uses.
+
+**Credits.** Cast, and the key crew. Short.
+
+**Director's biography and statement.** A few lines each.
+
+**Stills.** Three to five, high resolution, captioned, with the photographer credited.
+
+**Poster**, if you have one.
+
+**Technical details.** Running time, aspect ratio, sound format, language, country,
+year of completion.
+
+**Festival history.**
+
+**Contact.**
+
+### What a short actually needs
+
+Less than people assemble. A festival programmer wants a still they can print, a
+synopsis they can paste into a programme, and correctly spelled credits.
+
+What they frequently cannot get is a usable still. Shoot proper stills during
+production, or pull high-resolution frames from the master — not screenshots from a
+compressed file.
+
+One downloadable folder, named with the film's title. Not six attachments across four
+emails.`,
+  },
+  {
+    path: "/library/one-sheet-poster",
+    title: "One-Sheet / Poster Template",
+    description: "Marketing poster layout with key art and credits",
+    content: `### What a one-sheet is
+
+A one-sheet is the film's poster: the single image that represents it everywhere it
+is listed, sold or programmed.
+
+The term comes from the standard theatrical poster size, and it has stuck for the
+artwork generally.
+
+### Who uses it
+
+Producers commissioning it. Festivals, sales agents, distributors and platforms, all
+of whom will ask for it in several sizes.
+
+### What has to be on it
+
+**The title**, legible at thumbnail size. Most people will see this artwork two
+inches wide on a phone, not on a wall.
+
+**The key image.**
+
+**The billing block.** The compressed credit paragraph at the bottom. It is
+contractual — the order, the relative sizes and who appears are set by the
+agreements, not by the designer's eye.
+
+**Festival laurels**, where you have them, and only the real ones.
+
+**Credits and logos** required by funders, rebate bodies and guilds.
+
+**Copyright notice.**
+
+### The formats to commission
+
+Portrait, in the standard poster ratio. Landscape, for platform tiles and banners.
+Square, for social. And a version with no text at all, for partners who need to
+overlay their own.
+
+Ask for layered source files, not just flats. Every one of those versions will need
+adjusting, usually at short notice.
+
+### What makes a poster work
+
+It reads at thumbnail size and it tells you what kind of film it is. That is nearly
+the whole brief.
+
+Test it by shrinking it to two centimetres across. If you cannot read the title or
+tell the genre, it does not matter how good it looks at full size.`,
+  },
+  {
+    path: "/library/press-release",
+    title: "Press Release Template",
+    description: "Announcement template for festival, press, or release",
+    content: `### What a press release is
+
+A press release announces something about the film to journalists: a financing close,
+a cast attachment, the start of production, a festival premiere, a distribution deal,
+a release date.
+
+### Who uses it
+
+Producers and publicists issuing them. Journalists deciding whether there is a story.
+
+### How it is structured
+
+**Headline.** The news, in one line.
+
+**Dateline.** City and date.
+
+**First paragraph.** The whole story — who, what, when, where. A journalist should be
+able to run this paragraph alone and be accurate.
+
+**Second and third paragraphs.** Detail. Credits, backers, the production timeline.
+
+**A quote.** From the director or producer. One, maybe two. Make it sound like a
+person said it rather than a committee wrote it.
+
+**Boilerplate.** A short standing paragraph about the company.
+
+**Contact.** A name, an email, and a phone number that is answered.
+
+**Notes to editors.** Where the images and EPK can be downloaded.
+
+### What gets a release used
+
+News. Something actually happened: money closed, a recognisable name attached,
+shooting started, a festival selected it.
+
+What does not get used is a release about a project that intends to do something.
+Those are read as advertising and ignored, and sending several of them makes the next
+real announcement less likely to be read.
+
+Send it to named journalists who cover your kind of film, not to a list. One targeted
+email beats two hundred untargeted ones, reliably.`,
+  },
   {
     path: "/library/directors-statement",
     title: "Director's Statement",
@@ -3223,7 +3854,56 @@ Adjectives about the film itself. "Gripping," "poignant," "unflinching." A reade
 
 Production history. Nobody reading a synopsis cares how hard it was to make.`,
   },
-  { path: "/library/cast-crew-bio", title: "Cast / Crew Bio Template", description: "Bio template for key cast and crew members" },
+  {
+    path: "/library/cast-crew-bio",
+    title: "Cast / Crew Bio Template",
+    description: "Bio template for key cast and crew members",
+    content: `### What a bio is
+
+A short written biography for each significant cast and crew member, used in press
+kits, festival programmes, grant applications and sales materials.
+
+### Who uses it
+
+Producers collecting them. Publicists and festivals using them.
+
+### The three lengths to collect
+
+**One line.** Name and the single most relevant credit. For programmes and captions.
+
+**Short.** Fifty to eighty words. The version that gets used most.
+
+**Long.** Up to two hundred. For grant applications and press kits.
+
+### What goes in a good one
+
+Written in the third person, present tense for who they are and past tense for what
+they did.
+
+The relevant work only. A documentary director's bio does not need their commercial
+reel. Name the films, and name where they played if that is the point.
+
+Awards and festivals, if they are real and relevant. Two or three, not a list.
+
+Current base, if useful, and nothing else personal.
+
+### What to leave out
+
+Adjectives about themselves. "Acclaimed," "visionary," "award-winning" without naming
+the award. Readers discount all of it.
+
+Everything they have ever done. A bio is not a CV. Four relevant credits beat twenty
+assorted ones.
+
+Anything unverifiable. Journalists check, and a padded credit is embarrassing in
+print.
+
+### How to collect them
+
+Ask during production, while people are engaged and responsive. Ask for all three
+lengths at once, and ask them to confirm the spelling of their own name while they
+are at it.`,
+  },
   {
     path: "/library/festival-cover-letter",
     title: "Festival Cover Letter",
@@ -3258,7 +3938,55 @@ Do not explain what the film means. If the film needs the letter to be understoo
 
 Do not oversell. "A powerful and moving journey" tells a programmer nothing and marks you as someone who has not done this before. A plain description of an interesting film beats adjectives every time.`,
   },
-  { path: "/library/festival-qa", title: "Festival Q&A Template", description: "Frequently asked festival questions and sample answers" },
+  {
+    path: "/library/festival-qa",
+    title: "Festival Q&A Template",
+    description: "Frequently asked festival questions and sample answers",
+    content: `### What a festival Q&A document is
+
+A festival Q&A is the prepared set of questions and answers the team works through
+before a screening: the ones that will certainly be asked, and the ones nobody wants.
+
+Not a script. Preparation, so that a good answer exists before the microphone
+arrives.
+
+### Who uses it
+
+Directors, producers and cast before a premiere. Publicists preparing a team.
+
+### What to prepare
+
+**Where the idea came from.** Always asked, first, every time.
+
+**How long it took, and how it was financed.** Decide in advance how specific you
+want to be about money.
+
+**Casting.** How the leads were found.
+
+**The hardest day.** A real anecdote, ready to go.
+
+**A craft question.** Why it was shot that way, in a sentence a general audience
+follows.
+
+**What is next.**
+
+**The difficult ones.** Anything contentious in the subject matter, any real person
+depicted, anything a journalist might frame as a controversy. Agree the team's answer
+before the screening, not during it.
+
+**Who takes what.** Decide who answers craft, who answers story, who answers money.
+
+### How to use it
+
+Read it the day before, then put it away. A panel that sounds rehearsed is worse than
+one that stumbles honestly.
+
+Keep answers to under a minute. The commonest mistake at a festival Q&A is a
+four-minute answer to the first question, which uses a third of the session.
+
+And agree one thing in advance: who steps in if somebody is asked something they
+should not answer on a stage.`,
+  },
 ];
 
 export const libraryDocPaths: string[] = libraryDocs.map((d) => d.path);
