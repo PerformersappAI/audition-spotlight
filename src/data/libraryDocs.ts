@@ -1515,13 +1515,194 @@ complete record of what happened on the day.
 On a union show the timecard is what an audit looks at. On a non-union show it is
 what a small claims court looks at. Either way, fill it in properly.`,
   },
-  { path: "/library/camera-report", title: "Camera Report", description: "Log roll numbers, footage, and technical notes for each day" },
-  { path: "/library/sound-report", title: "Sound Report", description: "Log sound files, takes, and audio notes for each day" },
-  { path: "/library/continuity-report", title: "Continuity / Script Supervisor Report", description: "Track scene continuity, action, and dialogue notes" },
+  {
+    path: "/library/camera-report",
+    title: "Camera Report",
+    description: "Log roll numbers, footage, and technical notes for each day",
+    content: `### What a camera report is
+
+A camera report records what was shot on a given day: every roll or card, every take, whether it was circled, and the technical settings behind it.
+
+It travels with the media to post and it is how an editor knows what they are looking at.
+
+### Who uses it
+
+The second AC fills it in during the day. The DIT uses it when offloading. The editor and post house work from it.
+
+### What goes on it
+
+**Date, day number, production, director, DP.**
+
+**Roll or card number**, uniquely. Never reuse a number, even after offload.
+
+**Scene, slate, take.**
+
+**Circled takes.** The ones the director wants. The single most useful mark on the sheet.
+
+**Camera settings.** Frame rate, shutter, ISO, white balance, codec, resolution.
+
+**Lens and filtration.**
+
+**Timecode**, start and end.
+
+**Notes.** Anything an editor would otherwise have to work out — a false start, a camera issue, a lens change mid-take, a shot that only works from one point.
+
+### Why it still matters when everything is digital
+
+Because metadata does not record intention. A card tells you what was recorded; the camera report tells you which take the director actually wanted and why take four was abandoned.
+
+Fill it in during the day. A report written at wrap from memory loses the circled takes and the notes, which is most of its value.`,
+  },
+  {
+    path: "/library/sound-report",
+    title: "Sound Report",
+    description: "Log sound files, takes, and audio notes for each day",
+    content: `### What a sound report is
+
+A sound report records every audio file recorded on a shoot day: which take it belongs to, what is on each channel, and anything the mixer needs post to know.
+
+### Who uses it
+
+The production sound mixer writes it. The editor and the dialogue editor depend on it. It travels with the audio files.
+
+### What goes on it
+
+**Date, day number, production, mixer, boom operator.**
+
+**Sound roll number.**
+
+**Scene, slate, take.**
+
+**File name**, matching what is actually on the card.
+
+**Track assignment.** What is on each channel. Boom on 1, lav on character X on 2, and so on. This is the most important information on the sheet.
+
+**Timecode**, and the sync method.
+
+**Sample rate and bit depth.**
+
+**Circled takes.**
+
+**Notes.** Aircraft, traffic, a generator, a wind gust, wardrobe rustle, a line covered by a door. Every one of these saves the dialogue editor an hour of guessing.
+
+**MOS.** Any take recorded without sound, marked clearly.
+
+### The entry that earns its keep
+
+Room tone. Record a minute at every location, note it on the report, and the dialogue editor can repair almost anything.
+
+Room tone that was never recorded cannot be invented, and its absence is audible in every cut where the background changes. It costs one minute of a shoot day.`,
+  },
+  {
+    path: "/library/continuity-report",
+    title: "Continuity / Script Supervisor Report",
+    description: "Track scene continuity, action, and dialogue notes",
+    content: `### What a continuity report is
+
+A continuity report — the script supervisor's notes — records what was actually shot against what was scripted: which lines were covered, from which angles, what the action was, and anything that will have to match in the next setup.
+
+It is the document that tells the editor what footage exists.
+
+### Who uses it
+
+The script supervisor writes it as the day happens. The editor works from it constantly.
+
+### What it contains
+
+**The lined script.** Vertical lines down each page showing which shot covers which dialogue, and whether the actor is on camera or off for each line.
+
+**Scene and slate numbers**, with takes and which were circled.
+
+**Timings.** Each take, and a running total of screen time. The only live measure of how long the film actually is.
+
+**Action notes.** Which hand the glass is in, which way the door opens, where the cigarette is burned to, what the weather was doing.
+
+**Dialogue changes.** Anything improvised or altered, written down verbatim.
+
+**Continuity stills.**
+
+**Coverage gaps.** The vital entry — any line or moment that was not covered from any angle.
+
+### Why it is the editor's most important document
+
+An editor opening a scene wants to know what exists before watching forty takes. The lined script answers that in seconds.
+
+And the coverage gap note is what lets a production fix a problem on the day rather than discover it four months later, when the location is gone and the actor has cut their hair.`,
+  },
   { path: "/library/background-voucher", title: "Background Voucher", description: "Payroll voucher for background and extra performers" },
-  { path: "/library/equipment-inventory", title: "Equipment Checkout / Inventory", description: "Log rented or owned equipment checked in and out" },
+  {
+    path: "/library/equipment-inventory",
+    title: "Equipment Checkout / Inventory",
+    description: "Log rented or owned equipment checked in and out",
+    content: `### What an equipment inventory is
+
+An equipment checkout and inventory records what kit the production holds, who has it, when it was taken and when it came back, and what condition it was in each time.
+
+### Who uses it
+
+The production manager and equipment coordinator. Department heads signing kit out. Anyone reconciling a rental return.
+
+### What goes in each row
+
+**Item.** Make, model, and serial number. Serial numbers matter — they are what an insurance claim and a police report need.
+
+**Source.** Owned, rented, or borrowed, and from whom.
+
+**Value**, for insurance.
+
+**Checked out to**, with date, and a signature.
+
+**Condition out.** Noted, and ideally photographed.
+
+**Checked back in**, with date, signature, and condition.
+
+**Accessories.** Cables, batteries, cases, filters, mounts. These are what goes missing, and rental houses charge full replacement for a missing cable.
+
+### How to make it work on a real production
+
+Do the checkout properly on day one, when there is time. Reconciling kit at wrap against a list nobody filled in is how productions lose their deposit.
+
+Photograph anything with existing damage before you accept it. That photograph is the entire argument about who broke it.
+
+And count the small things at wrap, carefully. The large items are always returned. The bill is always for the accessories.`,
+  },
   { path: "/library/accident-incident-report", title: "Accident / Incident Report", description: "Document any on-set injury or safety incident" },
-  { path: "/library/safety-meeting-acknowledgement", title: "Safety Meeting Acknowledgement", description: "Confirm crew attendance at a safety briefing" },
+  {
+    path: "/library/safety-meeting-acknowledgement",
+    title: "Safety Meeting Acknowledgement",
+    description: "Confirm crew attendance at a safety briefing",
+    content: `### What a safety meeting acknowledgement is
+
+A safety meeting acknowledgement records that a safety briefing happened, what it covered, and who was present — with signatures.
+
+### Who uses it
+
+The first AD or safety officer runs the meeting and collects the sheet. The producer keeps it. An insurer or a regulator asks for it when something goes wrong.
+
+### What it records
+
+**Date, time, location, production.**
+
+**Who ran the meeting.**
+
+**What was covered.** Specifically, not generically. "Stunt driving sequence, closed road, marshal positions, stop signal, no personnel inside the cone line." Not "safety briefing held."
+
+**Hazards identified**, and the control for each.
+
+**Emergency arrangements.** Nearest hospital, who holds the first aid kit, the assembly point, who calls emergency services.
+
+**Attendees**, printed name and signature. Everyone present, including visitors.
+
+### Why it is not paperwork
+
+Two reasons, and both are real.
+
+The first is that running the meeting properly prevents accidents. The act of saying out loud where the camera car will stop makes somebody realise it stops in the wrong place.
+
+The second is that if something does happen, this sheet is the difference between a production that briefed its crew and one that cannot prove it did. That distinction decides insurance claims and, in a serious case, liability.
+
+Hold the meeting before any day involving stunts, vehicles, water, heights, weapons, fire, animals, or minors. Collect every signature.`,
+  },
   { path: "/library/purchase-order", title: "Purchase Order", description: "Authorize a purchase for the production" },
   { path: "/library/purchase-order-log", title: "Purchase Order Log", description: "Track all purchase orders and their status" },
   { path: "/library/check-request", title: "Check Request", description: "Request a check payment for a vendor or crew member" },
@@ -1613,7 +1794,44 @@ remember from last time.`,
   { path: "/library/credit-card-log", title: "Credit Card Log", description: "Log production credit card charges and receipts" },
   { path: "/library/invoice-template", title: "Invoice Template", description: "Bill the production for services or equipment" },
   { path: "/library/cost-report-actuals", title: "Cost Report / Actuals", description: "Compare actual spending against the approved budget" },
-  { path: "/library/music-license-sync", title: "Music License (template)", description: "License a song or master recording for the project" },
+  {
+    path: "/library/music-license-sync",
+    title: "Music License (template)",
+    description: "License a song or master recording for the project",
+    content: `### What a sync licence is
+
+A synchronisation licence is permission to use a piece of music in time with moving pictures. Without one you cannot legally put that song in your film.
+
+And you usually need two licences, not one. The **sync licence** covers the composition — the song as written — and comes from the publisher. The **master use licence** covers the specific recording and comes from the label. One without the other is not clearance.
+
+### Who uses it
+
+Producers and music supervisors clearing every piece of music in the film, including anything playing in the background of a scene.
+
+### What it has to state
+
+**The composition and the recording.** Title, writers, publisher, performing artist, label.
+
+**The film**, by title.
+
+**The use.** How long, where in the film, and what kind of use — background instrumental, background vocal, visual vocal, main title, end credits. Each is priced differently.
+
+**Territory and term.** Worldwide and in perpetuity is what a distributor will expect. Anything less creates a problem at sale, and extending later is far more expensive than buying it now.
+
+**Media.** Theatrical, television, streaming, physical, and — separately — trailers and marketing. Trailer rights are frequently a separate negotiation and a separate fee.
+
+**The fee**, and whether it is a flat buyout.
+
+### What to know before you start
+
+Clearing music is slow. Weeks, often months, and sometimes the answer is simply no.
+
+Start clearance before you cut the song into the film, not after the director has fallen in love with it. The commonest and most expensive mistake in independent film post is editing to a track nobody has the rights to.
+
+If a track cannot be cleared, production library music and a commissioned score are both real options and both cost less than a famous song.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/composer-agreement", title: "Composer Agreement", description: "Engage a composer to write original score" },
   {
     path: "/library/music-cue-sheet",
@@ -1666,10 +1884,166 @@ your delivery materials.`,
   { path: "/library/musician-session-release", title: "Musician / Session Release", description: "Release for recording session musicians and vocalists" },
   { path: "/library/materials-artwork-release", title: "Materials / Artwork Release", description: "Clear artwork, photos, or archival materials used on screen" },
   { path: "/library/product-placement-release", title: "Product Placement Release", description: "Permission to feature a branded product or logo" },
-  { path: "/library/clearance-log", title: "Clearance Log", description: "Track all clearance items and their status" },
-  { path: "/library/post-schedule", title: "Post Schedule", description: "Schedule editing, sound, VFX, and color milestones" },
-  { path: "/library/editor-agreement", title: "Editor Agreement", description: "Engage an editor and define cut delivery terms" },
-  { path: "/library/vfx-shot-list", title: "VFX Shot List / Turnover", description: "List and describe every visual effects shot needed" },
+  {
+    path: "/library/clearance-log",
+    title: "Clearance Log",
+    description: "Track all clearance items and their status",
+    content: `### What a clearance log is
+
+A clearance log is the running record of every third-party element in the film and whether it has been cleared: music, artwork, brands, logos, footage, photographs, books on shelves, posters on walls.
+
+One row per item, with its status. It is what you hand a lawyer when they ask whether the film is clean.
+
+### Who uses it
+
+The producer or post supervisor maintains it. An errors and omissions insurer will want to see it. So will a distributor's legal team.
+
+### What goes in each row
+
+**The element.** What it is and where it appears — scene and timecode.
+
+**Type.** Music, artwork, archive footage, trademark, photograph, product.
+
+**Rights holder**, with contact details.
+
+**Status.** Cleared, pending, refused, or removed.
+
+**The paperwork.** Which licence or release covers it, and where that document lives.
+
+**Fee paid**, and the territory and term granted.
+
+### How to keep it from becoming a crisis
+
+Start it in pre-production, not post. Every item flagged in the script breakdown that belongs to someone else goes straight on this log.
+
+Walk the set before you shoot. Branded packaging, band posters, framed photographs, artwork on a wall, a book cover facing camera — each one is a row on this log or a thing that gets turned round.
+
+Review it against the locked cut. Things get added in the edit — a piece of archive, a newspaper headline, a needle drop — and nobody tells the person holding the log.
+
+An uncleared element found at delivery costs money, time, or a re-edit. Found in pre-production it costs a phone call.`,
+  },
+  {
+    path: "/library/post-schedule",
+    title: "Post Schedule",
+    description: "Schedule editing, sound, VFX, and color milestones",
+    content: `### What a post schedule is
+
+A post-production schedule is the plan from the last day of shooting to final delivery: every stage, who does it, how long it takes, and what has to finish before the next thing can start.
+
+Most independent films schedule the shoot carefully and improvise post. That is why most independent films deliver late.
+
+### Who uses it
+
+The producer and post supervisor build it. The editor, sound team, colourist and VFX house all work to it. Financiers and distributors hold you to the delivery date at the end of it.
+
+### The stages it has to cover
+
+**Ingest and sync.** Before anything else.
+
+**Assembly.** The editor's first pass through everything.
+
+**Director's cut.** With the contractual period from the director's agreement.
+
+**Producer's and financier's cuts.** Each with a review period written in.
+
+**Picture lock.** The date everything downstream depends on.
+
+**Sound.** Dialogue edit, ADR, foley, effects, mix. Weeks, not days.
+
+**Music.** Commissioning or clearing, then recording, then the cue sheet.
+
+**VFX.** Needs its turnover date, and it is always longer than quoted.
+
+**Colour grade.**
+
+**Conform, titles, deliverables, QC.**
+
+### What always goes wrong
+
+Picture lock slips, and everything behind it is squeezed into a fixed delivery date. Sound and colour take the hit, and they are the two things an audience notices.
+
+Build real review periods in — people need days to watch and respond, and they will take them whether you scheduled them or not. Protect sound and colour. And set the VFX turnover date early, because that one cannot be compressed.`,
+  },
+  {
+    path: "/library/editor-agreement",
+    title: "Editor Agreement",
+    description: "Engage an editor and define cut delivery terms",
+    content: `### What an editor agreement is
+
+An editor agreement engages the editor: dates, rate, what they deliver, who owns the work, and what happens if the schedule moves.
+
+### Who uses it
+
+Producers engaging an editor. Editors being engaged — read the dates and the overrun clause.
+
+### What it covers
+
+**Services.** Assembly, director's cut, producer's cut, through to picture lock. Name the stages.
+
+**Dates.** Start and finish, with a weekly or daily rate. Post schedules slip more than shoots do, so say what happens when they do.
+
+**Rate**, and whether it is weekly, daily, or a flat fee for the cut. A flat fee on a film with no locked schedule is a trap for the editor and a false economy for the producer, because the second half gets rushed.
+
+**Facilities.** Whose system, whose storage, whose backup. If the editor supplies their own kit, that is a separate rental line.
+
+**Ownership.** The production owns the edit and all project files. State it. The project files matter — a production that owns the cut but not the timeline cannot reopen it.
+
+**Assistant editor**, if there is one, and who engages them.
+
+**Credit.** Position and wording.
+
+**Reel rights.** Their right to show clips, and from when.
+
+### The clause worth arguing about
+
+What happens if picture lock moves. A fixed-fee editor on a cut that runs four weeks over is being asked to work for nothing, and that goes badly for everyone.
+
+Agree a weekly rate for any period beyond the schedule, at the start, while it is still hypothetical.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/vfx-shot-list",
+    title: "VFX Shot List / Turnover",
+    description: "List and describe every visual effects shot needed",
+    content: `### What a VFX shot list is
+
+A VFX shot list — the turnover — is every shot that needs visual effects work, with what has to be done to it, what the vendor is given, and when it is due back.
+
+It is the document the whole VFX budget and schedule hangs off.
+
+### Who uses it
+
+The VFX supervisor builds it. The editor pulls the plates against it. The vendor quotes from it. The producer tracks cost from it.
+
+### What goes in each row
+
+**Shot number.** A VFX-specific code, not the edit's. Convention is sequence, shot, version — like \`AB_0120_v003\`.
+
+**Scene and timecode.**
+
+**Duration**, in frames. Vendors quote by the frame.
+
+**Description of the work.** Specific. "Remove rig" is a different job from "replace sky" is a different job from "add crowd."
+
+**Complexity.** Simple, medium, complex. It drives the price.
+
+**Plates supplied.** Which files, at what resolution and colour space.
+
+**Reference.** Camera data, lens, HDRI, measurements, witness cameras.
+
+**Vendor.**
+
+**Due date.**
+
+**Status and version.**
+
+### Where VFX budgets go wrong
+
+Shots that nobody classified as VFX. Rig removals, sign replacements, continuity fixes, a boom in frame, a modern car in a period street. They are not in the script and they appear in the edit.
+
+Walk the locked cut with the VFX supervisor and log everything, including the invisible work. The invisible shots are usually half the count and they are never in the original budget.`,
+  },
   {
     path: "/library/deliverables-checklist",
     title: "Deliverables Checklist",
@@ -1704,11 +2078,190 @@ A distribution agreement normally makes payment conditional on complete delivery
 
 Get the deliverables list before you lock picture, not after. Several items — the M&E, the textless elements, the CCSL — are far cheaper to produce while the production is still assembled than to reconstruct a year later.`,
   },
-  { path: "/library/qc-checklist", title: "QC Checklist", description: "Quality-control checklist for picture, sound, and captions" },
-  { path: "/library/ccsl", title: "Combined Continuity & Spotting List (CCSL)", description: "Detailed dialogue, continuity, and spotting document" },
-  { path: "/library/credits-title-list", title: "Credits / Title List", description: "Final list of on-screen credits and titles" },
-  { path: "/library/distribution-package-checklist", title: "Distribution Package Checklist", description: "Complete checklist of required sales and distribution materials" },
-  { path: "/library/delivery-schedule", title: "Delivery Schedule", description: "Timeline for delivering all required elements" },
+  {
+    path: "/library/qc-checklist",
+    title: "QC Checklist",
+    description: "Quality-control checklist for picture, sound, and captions",
+    content: `### What a QC checklist is
+
+A quality-control checklist is the systematic check of the finished master before it is delivered: picture, sound, captions, titles, and the technical specification.
+
+Distributors and platforms run their own QC on receipt. If it fails, it comes back, and you pay for the fix and the re-delivery.
+
+### Who uses it
+
+The post supervisor runs it. The colourist, sound mixer and conform editor fix what it finds.
+
+### What it checks
+
+**Picture.** Dropped frames, dead pixels, flash frames, unintended black, colour shifts at reel joins, aspect ratio, letterboxing.
+
+**Sound.** Loudness against the required standard, peak levels, phase, channel assignment, sync drift across the whole programme, clicks and dropouts.
+
+**Titles and credits.** Spelling, timing, safe area, and that the billing block matches the contracts.
+
+**Captions and subtitles.** Timing, reading speed, position, and that they match the final dialogue rather than an earlier cut.
+
+**Technical spec.** Resolution, frame rate, codec, colour space, bit depth, file naming.
+
+**Legal.** That the required logos, copyright notice and disclaimers are present and correct.
+
+### How to run it properly
+
+Watch the whole thing, start to finish, in one sitting, on good equipment. Not scrubbed. The errors that get through are the ones nobody watched in real time.
+
+Have someone who has not lived inside the film do the caption and credit check. After six months you read what you expect to read.
+
+And check sync at the end, not just the beginning. Drift accumulates.`,
+  },
+  {
+    path: "/library/ccsl",
+    title: "Combined Continuity & Spotting List (CCSL)",
+    description: "Detailed dialogue, continuity, and spotting document",
+    content: `### What a CCSL is
+
+A combined continuity and spotting list is a shot-by-shot written record of the finished film: every shot described, every word of dialogue transcribed, every piece of on-screen text, with timecodes throughout.
+
+It is a delivery requirement on most distribution agreements and it is the document translators, subtitlers and dubbing houses work from.
+
+### Who uses it
+
+The post supervisor commissions it, usually from a specialist. Distributors require it. Subtitling and dubbing vendors depend on it.
+
+### What it contains
+
+**Timecode** for every entry, in and out.
+
+**Shot description.** The camera, the framing, the action. Written so someone who has not seen the film can follow it.
+
+**Dialogue**, transcribed exactly as spoken — including stumbles, overlaps and anything not in the script.
+
+**On-screen text.** Titles, signs, letters, phone screens, anything readable.
+
+**Sound effects and music**, where they carry meaning.
+
+**Reel and act breaks**, if the film has them.
+
+### Why it is worth getting right
+
+Every foreign-language version of the film is built from this document. A sloppy CCSL produces sloppy subtitles in twelve languages, and you will not be able to check any of them.
+
+It is also the record of what is actually in the film, which matters when a distributor queries a credit, a clearance, or a running time.
+
+Commission it from the locked, final master. One made from an earlier cut is worse than none, because the timecodes will be confidently wrong.`,
+  },
+  {
+    path: "/library/credits-title-list",
+    title: "Credits / Title List",
+    description: "Final list of on-screen credits and titles",
+    content: `### What a credits list is
+
+A credits and title list is every piece of text that appears on screen: the opening titles, the billing block, the full end crawl, and any card in between — in order, spelled correctly.
+
+### Who uses it
+
+The producer compiles it. The title designer builds from it. Distributors check it against the contracts.
+
+### What it must get right
+
+**Order and position.** Many credits are contractual. Who comes first, who appears on a card alone, who shares, what size relative to the title. Check every agreement before you build the list, not after.
+
+**Spelling.** Exactly as each person wants it, including accents and capitalisation. This is the only chance to get it right permanently.
+
+**The billing block.** The compressed paragraph used in posters and advertising. It has its own contractual rules and must match across every piece of artwork.
+
+**Required credits.** Funders, film bodies, guilds, rebate authorities, equipment sponsors. Most come with a specified logo and specified wording, and several of them are conditions of money you have already spent.
+
+**Copyright notice.** The correct year and the correct entity.
+
+**Music credits**, matching the cue sheet.
+
+### How to avoid the common disaster
+
+Start the list during the shoot, from the crew list, and have people confirm their own spelling while they are still on the production.
+
+Chasing eighty people for credit confirmation after wrap is a job nobody wants, and the ones you cannot reach get guessed at — permanently, on the film.`,
+  },
+  {
+    path: "/library/distribution-package-checklist",
+    title: "Distribution Package Checklist",
+    description: "Complete checklist of required sales and distribution materials",
+    content: `### What a distribution package is
+
+A distribution package is everything a buyer needs to evaluate the film and make an offer — assembled before you approach anyone.
+
+Different from the deliverables checklist. That one is what you hand over after a deal. This is what gets you the deal.
+
+### Who uses it
+
+Producers and sales agents preparing for a market or a festival premiere.
+
+### What goes in it
+
+**A screener.** Watermarked, password protected, with a link that expires. Never a download.
+
+**The trailer.**
+
+**Key art**, poster and landscape.
+
+**Synopsis**, all three lengths.
+
+**Full credits and cast list**, with the recognisable names first.
+
+**Director's statement and biography.**
+
+**Technical specification.** Running time, format, aspect ratio, sound, language.
+
+**Festival and award history.**
+
+**Press quotes and reviews**, if there are any.
+
+**Rights available.** Which territories and which media are still free. Be exact — this is the first thing a buyer checks.
+
+**Delivery status.** What exists already and what still needs making. A buyer prices in the cost of completing an undelivered film.
+
+**Chain of title summary**, and confirmation that E&O is in place or obtainable.
+
+### What buyers actually look at first
+
+Rights available and delivery status. The film comes third.
+
+A beautiful package that cannot say which territories are free, or whether an M&E track exists, reads as a production that is not ready to do business.`,
+  },
+  {
+    path: "/library/delivery-schedule",
+    title: "Delivery Schedule",
+    description: "Timeline for delivering all required elements",
+    content: `### What a delivery schedule is
+
+A delivery schedule is the contractual list of items you must supply to a distributor, with the format of each and the date by which it is due. It is normally an exhibit attached to the distribution agreement.
+
+The deliverables checklist is your working tool. This is the legal document that decides whether you get paid.
+
+### Who uses it
+
+The producer and post supervisor working through it. The distributor checking it off. The lawyer who drafted the agreement it hangs from.
+
+### What it specifies
+
+**Each item**, named precisely.
+
+**The format.** Not "the master" — the resolution, frame rate, codec, colour space, bit depth, audio configuration and file naming convention.
+
+**The due date**, usually counted from a trigger such as contract signature or picture lock.
+
+**The delivery method.** Physical drive, aspera, cloud, named facility.
+
+**Who pays.** Creating deliverables costs real money and the agreement should say which side carries it. Many producers discover at this point that they are funding twenty thousand dollars of materials out of an advance they already spent.
+
+### Why to read it before signing, not after
+
+The delivery schedule is where the real cost of a distribution deal sits. An advance that looks generous can be substantially consumed by the materials required to earn it.
+
+Price the delivery schedule as a line in the budget. If it arrives after the budget is closed, it comes out of somebody's fee — usually yours.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/sales-agent-agreement",
     title: "Sales Agent Agreement (template)",
