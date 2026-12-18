@@ -113,7 +113,7 @@ export default function MovieInABox() {
 
           {/* Hero compare banner */}
           <Link
-            to="/movie-in-a-box/compare"
+            to="/membership"
             aria-label="Compare all four story structures side by side"
             className="group relative flex flex-col items-center text-center rounded-xl bg-[#161a21] border border-white/25 px-6 py-8 sm:py-10 cursor-pointer transition-all duration-300 hover:-translate-y-0.5 hover:border-white/45 mb-8"
             style={{
@@ -185,7 +185,7 @@ export default function MovieInABox() {
               return (
                 <Link
                   key={card.key}
-                  to={card.to}
+                  to="/membership"
                   aria-label={`Select ${card.title}`}
                   className="group relative rounded-xl bg-[#161a21] p-[22px] text-left flex flex-col gap-3 transition-all duration-300 cursor-pointer hover:-translate-y-0.5"
                   style={{
@@ -239,7 +239,7 @@ export default function MovieInABox() {
 
           {/* Engine Room banner — long, thin, matches the compare banner's white glow */}
           <Link
-            to="/movie-in-a-box/engine-room"
+            to="/membership"
             aria-label="Open the Engine Room to choose your AI tools"
             className="group relative flex items-center gap-5 rounded-xl bg-[#161a21] border border-white/25 px-6 py-5 cursor-pointer transition-all duration-300 hover:-translate-y-0.5 hover:border-white/45 mt-[18px]"
             style={{ boxShadow: "0 0 20px rgba(255,255,255,0.10)" }}

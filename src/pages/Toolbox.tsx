@@ -1,10 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "@/components/Seo";
-import { useAdminAuth } from "@/hooks/useAdminAuth";
-import { useAuth } from "@/hooks/useAuth";
-import { useCredits } from "@/hooks/useCredits";
-import { canAccessTools } from "@/lib/toolAccess";
 import imgCrewHire from "@/assets/tiles/crew-hire.jpg";
 import imgTableRead from "@/assets/tiles/table-read.jpg";
 import imgSceneAnalysis from "@/assets/tiles/scene-analysis.jpg";
@@ -118,11 +114,10 @@ const GROUPS: Group[] = [
 
 const TABS = ["All Tools", "Script & Story", "Production Office", "Cast & Crew", "Funding & Pitch", "Distribution"];
 
-function ToolCard({ tool, hasAccess, accessPending }: { tool: Tool; hasAccess: boolean; accessPending: boolean }) {
+function ToolCard({ tool }: { tool: Tool }) {
   const [hover, setHover] = useState(false);
   const t = THEMES[tool.theme];
   const isRed = tool.special;
-  const destination = hasAccess || accessPending ? tool.to : "/membership";
 
   const borderColor = hover
     ? t.accent
@@ -206,21 +201,12 @@ function ToolCard({ tool, hasAccess, accessPending }: { tool: Tool; hasAccess: b
   if (/^https?:\/\//.test(tool.to)) {
     return <a href={tool.to} target="_blank" rel="noopener noreferrer" style={style} {...handlers}>{inner}</a>;
   }
-  return <Link to={destination} style={style} {...handlers}>{inner}</Link>;
+  return <Link to="/membership" style={style} {...handlers}>{inner}</Link>;
 }
 
 
 export default function Toolbox() {
   const [active, setActive] = useState("All Tools");
-  const { user, loading: authLoading } = useAuth();
-  const { subscription, loading: creditsLoading } = useCredits();
-  const { isAdmin, isChecking } = useAdminAuth(false);
-  const accessPending = authLoading || (!!user && (creditsLoading || isChecking));
-  const hasAccess = canAccessTools({
-    isSignedIn: !!user,
-    subscriptionStatus: subscription?.status,
-    isAdmin,
-  });
   const visibleGroups = active === "All Tools" ? GROUPS : GROUPS.filter((g) => g.key === active);
   const showLabels = active === "All Tools";
 
@@ -316,9 +302,7 @@ export default function Toolbox() {
                     className={row.cols === 3 ? "tb-grid-3" : single ? "tb-grid-2 tb-row-single" : "tb-grid-2"}
                     style={{ marginTop: i > 0 ? 16 : 0 }}
                   >
-                    {row.tools.map((t) => (
-                      <ToolCard key={t.title} tool={t} hasAccess={hasAccess} accessPending={accessPending} />
-                    ))}
+                    {row.tools.map((t) => <ToolCard key={t.title} tool={t} />)}
                   </div>
                 );
               })}
