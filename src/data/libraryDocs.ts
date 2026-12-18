@@ -1300,7 +1300,48 @@ shooting before you engage anyone.`,
   { path: "/library/loan-out-agreement", title: "Loan-Out Agreement (template)", description: "Engage a talent loaned out through a personal service company" },
   { path: "/library/kit-box-rental-agreement", title: "Kit / Box Rental Agreement", description: "Rent specialized equipment owned by a crew member" },
   { path: "/library/intern-volunteer-agreement", title: "Intern / Volunteer Agreement", description: "Outline unpaid or low-paid intern duties and expectations" },
-  { path: "/library/parental-guardian-consent-minor", title: "Parental / Guardian Consent (Minor)", description: "Consent and terms for employing a minor performer" },
+  {
+    path: "/library/parental-guardian-consent-minor",
+    title: "Parental / Guardian Consent (Minor)",
+    description: "Consent and terms for employing a minor performer",
+    content: `### What parental consent covers
+
+Parental or guardian consent is the broader permission for a child's participation in a production: not only the recording, but attendance, travel, supervision, medical authority and the conditions they will work under.
+
+The talent release covers the footage. This covers the child.
+
+### Who uses it
+
+Productions engaging anyone under eighteen. Parents and guardians, who should read the supervision and hours sections closely.
+
+### What it covers
+
+**The minor and the guardian**, with the relationship and authority established.
+
+**The engagement.** Role, dates, hours, location.
+
+**Supervision.** Who is responsible for the child on set at every moment. A named chaperone, not "the production."
+
+**Hours and breaks.** The limits that apply, and schooling arrangements where the dates fall in term time.
+
+**Travel and accommodation**, and who accompanies the child.
+
+**Medical authority.** Who may authorise treatment in an emergency, with contact details and any conditions or allergies noted.
+
+**Conditions of the role.** Anything a parent must specifically agree to — water, heights, animals, loud noise, distressing material, prosthetics.
+
+**Signature of the guardian.**
+
+### What to get right
+
+Name the chaperone. A child on a film set must have a responsible adult whose only job is that child. "The production will supervise" is not supervision.
+
+Describe the role honestly and specifically. A parent agreeing to "a scene in a hospital" and arriving to find a prosthetic injury and a night shoot has not consented to what is happening.
+
+And get the permit. Consent and a permit are different things, and most places require both.
+
+This is a template, not legal advice. Child employment in film is tightly regulated and the rules differ everywhere.`,
+  },
   {
     path: "/library/adult-talent-release",
     title: "Adult Talent Release",
@@ -1339,11 +1380,204 @@ And if someone will not sign, do not shoot them. Re-casting a day is survivable.
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/background-extra-release", title: "Background / Extra Release", description: "Release for background performers appearing on camera" },
-  { path: "/library/minor-talent-release", title: "Minor Talent Release (Parental)", description: "Parental release for a minor's likeness and performance" },
-  { path: "/library/depiction-appearance-release", title: "Depiction / Appearance Release", description: "Release for recognizable individuals appearing on camera" },
-  { path: "/library/personal-release", title: "Personal Release", description: "General release for friends, family, or private individuals" },
-  { path: "/library/interview-subject-release", title: "Interview / Subject Release", description: "Release for documentary interviews and real subjects" },
+  {
+    path: "/library/background-extra-release",
+    title: "Background / Extra Release",
+    description: "Release for background performers appearing on camera",
+    content: `### What a background release is
+
+A background release is the short permission signed by extras: that they may be recorded and that the footage may be used.
+
+Shorter than a talent release because the engagement is smaller, and usually combined with the voucher that pays them.
+
+### Who uses it
+
+The second AD or extras coordinator, collecting them at the start of the day. Any production using background performers.
+
+### What it covers
+
+**Name and contact details.**
+
+**Date and production.**
+
+**The grant.** To record and use their appearance in the film and its marketing, in all media, worldwide, in perpetuity.
+
+**Consideration.** The day rate, which also appears on their voucher.
+
+**No obligation to use.**
+
+**Signature.**
+
+### How to run it at scale
+
+Build it into the sign-in. Extras arrive, sign in, sign the release, collect their voucher. One process, one queue, nobody filmed unsigned.
+
+Count the signed forms against the number of people on set at the end of the day. A mismatch means somebody was filmed without signing, and you want to know that on the day rather than at delivery.
+
+Watch for minors. Anyone under eighteen needs the parental form and, depending on where you are shooting, a permit and a chaperone. An extras call is where this gets missed most often, because a sixteen-year-old in a crowd looks like everybody else.
+
+Keep the signed forms with that day's paperwork, scanned.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/minor-talent-release",
+    title: "Minor Talent Release (Parental)",
+    description: "Parental release for a minor's likeness and performance",
+    content: `### What a minor talent release is
+
+A minor talent release is permission signed by a parent or legal guardian for a performer under eighteen to be recorded and for that footage to be used.
+
+The child cannot give this consent. Only the person with legal authority can.
+
+### Who uses it
+
+Any production filming anyone under eighteen, in any capacity, including as an extra.
+
+### What it covers
+
+**The minor**, with date of birth.
+
+**The parent or guardian**, with their relationship stated and their authority confirmed.
+
+**The production and the role.**
+
+**The grant**, on the minor's behalf — recording, and use in the film and marketing, in all media, worldwide, in perpetuity.
+
+**Consideration.**
+
+**Working conditions.** Hours, breaks, schooling arrangements and chaperone requirements, where the law sets them.
+
+**Signature of the parent or guardian**, and often of the minor as well where they are old enough.
+
+### What this document does not do
+
+It does not replace a permit. Most jurisdictions require a separate licence or permit to employ a child in a film, obtained in advance, with limits on hours and a requirement for a licensed chaperone or tutor. Those rules are strict and breaking them can shut a production down.
+
+And the consent of one parent may not be enough. Where both parents hold parental responsibility, get both signatures, or establish in writing that one may act alone.
+
+Check the rules where you are shooting before you cast a child, not after.
+
+This is a template, not legal advice. Working with minors is heavily regulated and you should take advice.`,
+  },
+  {
+    path: "/library/depiction-appearance-release",
+    title: "Depiction / Appearance Release",
+    description: "Release for recognizable individuals appearing on camera",
+    content: `### What a depiction release is
+
+A depiction release is permission from a real person to be portrayed in a film — whether by themselves, by an actor, or by name and reference only.
+
+It is narrower than a life rights agreement. Life rights buys cooperation and access over a whole story. This covers a specific portrayal.
+
+### Who uses it
+
+Narrative productions based on real events. Documentary productions dramatising scenes. Anyone naming a living person in a film.
+
+### What it covers
+
+**The person**, and how they will be depicted — by name, by likeness, by an actor, or by reference.
+
+**The production.**
+
+**The grant.** To depict them and to use their name and likeness in the film and its marketing.
+
+**Dramatic licence.** Express acknowledgement that the portrayal may compress events, invent dialogue, or merge their role with others.
+
+**A release from claims.** Defamation, privacy, false light, right of publicity.
+
+**Consultation**, if any is offered.
+
+**Consideration.**
+
+### When you need one
+
+Any living person identifiably portrayed. Named, recognisable, or described in a way that leaves no doubt who it is.
+
+You do not need one to report facts about a public figure acting in a public capacity, and the law protects a good deal of that. But the line is not where most filmmakers assume it is, and an errors and omissions insurer will ask what you have.
+
+If you cannot get a release, the alternatives are to fictionalise genuinely — change enough that the person is not identifiable — or to take proper legal advice about what you can safely show.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/personal-release",
+    title: "Personal Release",
+    description: "General release for friends, family, or private individuals",
+    content: `### What a personal release is
+
+A personal release is written permission from someone who appears on camera but is not a hired performer — a passer-by who ends up in shot, a shop owner who speaks to the crew, a non-actor appearing as themselves.
+
+### Who uses it
+
+Documentary crews. Narrative productions using real people. Anyone filming in a working place where the people present are not cast.
+
+### What it covers
+
+**Who is being recorded.** Name and contact details.
+
+**The production.**
+
+**The grant.** Permission to record and to use their name, likeness and voice in the film and in marketing, in all media, worldwide, in perpetuity.
+
+**Consideration.** Something must pass — a fee, a copy of the film, or a nominal sum.
+
+**No obligation to use.** You may cut them out.
+
+**Signature and date.**
+
+### How to use it on a real shoot
+
+Carry a stack. Get them signed on the spot, before filming, not afterwards.
+
+If the person is identifiable and does anything more than walk past, you need this. Incidental background appearance is covered by crowd notice signage; anybody who speaks, performs, or is the subject of a shot is not.
+
+If someone cannot or will not sign, do not film them. Blurring a face afterwards is expensive, looks like what it is, and does not always solve the legal problem.
+
+For minors, use the parental consent form instead. A minor cannot give this consent themselves.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/interview-subject-release",
+    title: "Interview / Subject Release",
+    description: "Release for documentary interviews and real subjects",
+    content: `### What an interview release is
+
+An interview release is permission from someone being interviewed on camera to record the interview and to use it in the film.
+
+It is the single most important piece of paper in documentary production.
+
+### Who uses it
+
+Documentary filmmakers, from every contributor. Journalists and corporate producers filming interviews.
+
+### What it covers
+
+**Who is being interviewed**, with contact details.
+
+**The production**, described broadly. "A documentary film" rather than a specific title, because titles change and a release tied to a dropped working title is a problem.
+
+**The grant.** To record, edit, and use the interview and the person's name, likeness and voice, in the film and in marketing, in all media, worldwide, in perpetuity.
+
+**Editorial control.** That the filmmaker decides how the material is used and in what context. This is the clause the document exists for.
+
+**No approval right.** That the contributor does not get to approve the final cut.
+
+**Consideration.**
+
+**Signature and date.**
+
+### The conversation to have first
+
+Contributors often ask to see the film before it is finished, or to approve how they are shown. Agreeing to that informally and then signing a release that says otherwise is how documentaries end up in court.
+
+Have the conversation honestly before the camera turns over. Explain what editorial control means, say what you will and will not offer, and put whatever you agree in the document rather than in a text message.
+
+An on-camera verbal release is better than nothing when paper is impossible — ask them to state their name and consent while recording — but written is what a distributor will want.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/crowd-notice-signage",
     title: "Crowd Notice / Signage",
@@ -1418,7 +1652,46 @@ A signed agreement for a shoot that then overruns by two days has covered two da
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/property-release", title: "Property Release Form", description: "Release for filming specific props, buildings, or artwork" },
+  {
+    path: "/library/property-release",
+    title: "Property Release Form",
+    description: "Release for filming specific props, buildings, or artwork",
+    content: `### What a property release is
+
+A property release is permission from an owner to film an identifiable object or piece of property and to use that footage.
+
+Not a location — the building you stand in needs a location agreement. This covers the thing: a distinctive car, a boat, a sculpture, a piece of furniture, a dog, a mural.
+
+### Who uses it
+
+Art departments borrowing or featuring property. Productions filming identifiable private objects. Advertising and branded work, where it is routine.
+
+### What it covers
+
+**The property**, described specifically and photographed.
+
+**The owner**, and confirmation they own it.
+
+**The grant.** To film it and use the footage in the film and in marketing, in all media, worldwide, in perpetuity.
+
+**Any fee.**
+
+**Condition and return**, where the property is being borrowed.
+
+**Insurance**, where it is valuable.
+
+### When it is actually needed
+
+Property in a public place, filmed incidentally, generally does not need one.
+
+It becomes necessary when the object is identifiable, privately owned, and featured rather than incidental. A famous car used as a character's car. A named racehorse. A private artwork on a wall. An unusual house exterior used as a recurring location.
+
+Artwork is its own problem. Visible art in shot may be a copyright matter as well as a property one, and the artist may not be the owner. Use the materials and artwork release for that, or turn it round.
+
+When in doubt, get the signature. It costs a minute and settles a question that is otherwise argued in delivery.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/location-scout-report", title: "Location Scout Report", description: "Record scouting notes, photos, and logistical considerations" },
   { path: "/library/tech-scout-survey", title: "Tech Scout / Location Survey", description: "Technical checklist for power, access, and sound at a location" },
   { path: "/library/permit-application-checklist", title: "Permit Application Checklist", description: "Checklist for preparing city, park, or federal permits" },
@@ -1882,8 +2155,78 @@ Send it to the distributor and to the relevant rights organisation. Keep a copy 
 your delivery materials.`,
   },
   { path: "/library/musician-session-release", title: "Musician / Session Release", description: "Release for recording session musicians and vocalists" },
-  { path: "/library/materials-artwork-release", title: "Materials / Artwork Release", description: "Clear artwork, photos, or archival materials used on screen" },
-  { path: "/library/product-placement-release", title: "Product Placement Release", description: "Permission to feature a branded product or logo" },
+  {
+    path: "/library/materials-artwork-release",
+    title: "Materials / Artwork Release",
+    description: "Clear artwork, photos, or archival materials used on screen",
+    content: `### What a materials and artwork release is
+
+A materials and artwork release is permission to show copyrighted creative work in your film: a painting, a photograph, a poster, a book cover, a logo on a wall, a piece of music printed on a page, a screen showing someone else's software.
+
+Owning the physical object is not the same as holding the copyright. The person who lets you hang the painting may not be the person who can let you film it.
+
+### Who uses it
+
+Art departments. Producers clearing a set. Documentary filmmakers using archive images or reproducing documents.
+
+### What it covers
+
+**The work**, described and photographed, with the creator named.
+
+**The rights holder**, and confirmation that they hold the rights being granted — not merely that they own the object.
+
+**The grant.** To reproduce the work in the film and in marketing, in all media, worldwide, in perpetuity.
+
+**Credit**, if the creator requires one.
+
+**Fee**, if any.
+
+### The practical approach
+
+Walk the set before you shoot. Every poster, every framed print, every book facing camera, every album sleeve. Each one is either cleared, turned round, or replaced.
+
+The cheapest solution is almost always to use art you own or commission. Production designers can source or create cleared material for less than clearing a famous image costs.
+
+For documentary, archive images are a specialist job. Rights to a photograph are frequently split between the photographer, the agency and the subject, and tracking them is slow. Start early.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/product-placement-release",
+    title: "Product Placement Release",
+    description: "Permission to feature a branded product or logo",
+    content: `### What a product placement release is
+
+A product placement release records an agreement with a brand: what appears on screen, how it appears, and what the production receives.
+
+Two directions. Either the brand pays or supplies goods for the placement, or the production simply wants permission to show a product it needs for the story.
+
+### Who uses it
+
+Producers negotiating brand deals. Art departments clearing branded items. Marketing partners.
+
+### What it covers
+
+**The brand and the product**, specifically.
+
+**How it appears.** Which scenes, how prominently, whether the logo is visible, whether a character uses or mentions it.
+
+**What the production receives.** Fee, free product, services, or marketing support.
+
+**Approvals.** What the brand gets to see and sign off. Brands usually want script approval for their scenes and sight of the final cut. Be careful what you grant — a brand approval right over a scene is an editorial constraint.
+
+**What the brand may not do.** Imply endorsement by the cast, or use the footage outside agreed marketing.
+
+**Negative depiction.** Brands will want protection against the product appearing in an unflattering context. Read this clause against what actually happens in the scene.
+
+### The honest trade
+
+A brand deal is money or free equipment in exchange for editorial compromise. That trade can be entirely worth it. It is worth it less often than producers hope, and the approval clauses are where films lose scenes.
+
+If you only need permission to show something that the story requires, ask for a simple clearance rather than a placement deal. Many brands will grant it, with no money and no approvals attached.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/clearance-log",
     title: "Clearance Log",
