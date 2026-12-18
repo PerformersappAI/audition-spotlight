@@ -2,6 +2,7 @@ import { Navigate } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
 import { useCredits } from "@/hooks/useCredits";
 import { useAdminAuth } from "@/hooks/useAdminAuth";
+import { canAccessTools } from "@/lib/toolAccess";
 
 const isBrowser = typeof window !== "undefined";
 
@@ -28,10 +29,12 @@ const ToolGate = ({ children }: { children: React.ReactNode }) => {
     );
   }
 
-  if (isAdmin) return <>{children}</>;
-
-  const hasActiveSubscription = !!user && subscription?.status === "active";
-  if (!hasActiveSubscription) return <Navigate to="/membership" replace />;
+  const hasAccess = canAccessTools({
+    isSignedIn: !!user,
+    subscriptionStatus: subscription?.status,
+    isAdmin,
+  });
+  if (!hasAccess) return <Navigate to="/membership" replace />;
 
   return <>{children}</>;
 };
