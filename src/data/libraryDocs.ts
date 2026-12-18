@@ -384,7 +384,85 @@ And it is only as good as your willingness to enforce it, which in practice is l
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/llc-operating-agreement", title: "LLC Operating Agreement", description: "Govern the production company's ownership and operations" },
+  {
+    path: "/library/llc-operating-agreement",
+    title: "LLC Operating Agreement",
+    description: "Govern the production company's ownership and operations",
+    content: `### What an operating agreement is
+
+An operating agreement is the document that governs a production company set up as an
+LLC. It states who owns it, who decides things, how money moves, and what happens when
+someone wants out.
+
+Forming the LLC with the state creates the company. The operating agreement is what
+actually runs it. Most single-film companies are formed and then left without one,
+which is fine until there is a disagreement or a distributor asks to see it.
+
+### Who uses it
+
+Producers forming a company to make a film. Partners going into business together on
+more than one project. Anyone who has been told by a lawyer, a bank or an investor to
+produce one.
+
+### What it covers
+
+**The company.** Name, state of formation, registered agent, purpose, and the address
+where notices go.
+
+**The members.** Who owns the company, and what percentage each holds. If a member
+contributed cash, name the amount. If a member contributed work, services or a script,
+say so, because that is also a contribution.
+
+**Capital contributions.** What each member put in at the start, and whether anyone is
+obliged to put in more later. Most agreements say no member is required to contribute
+again.
+
+**Management.** Whether the company is member-managed (the owners run it) or
+manager-managed (a named person runs it). Name the manager if there is one, and state
+what they can decide alone.
+
+**Decisions that need everyone.** Borrowing money, selling the film, bringing in a new
+member, spending above a stated figure, or dissolving the company. List them, with the
+threshold.
+
+**Distributions.** How money coming into the company gets paid out, and in what order.
+This is where the operating agreement meets the recoupment schedule — they must not
+contradict each other.
+
+**Transfers.** Whether a member can sell their stake, and who gets first refusal. Most
+film companies restrict this tightly.
+
+**Withdrawal and death.** What happens to a member's interest if they leave, die or
+become unable to act.
+
+**Dissolution.** What triggers the end of the company, and how remaining assets are
+divided.
+
+**Books and taxes.** Who keeps the records, who files, and whether the LLC is taxed as
+a partnership or elects something else.
+
+### Why it matters on a film
+
+Three things make this document earn its keep.
+
+A distributor or sales agent reviewing chain of title will ask to see it, because they
+need to confirm that the entity signing the distribution agreement has the authority
+to sign it.
+
+An investor will read it before they wire money. If it does not match what the investor
+agreement promises about recoupment, the deal stalls.
+
+And if the company owns the copyright in the film, which it usually should, then the
+document governing the company governs the asset. A vague operating agreement makes the
+film itself harder to sell years later.
+
+Get it signed before money comes in, not after. Retrofitting ownership percentages onto
+a company that has already spent money is where partnerships break.
+
+This is a template, not legal advice. An operating agreement has tax consequences and
+state-specific requirements, so have a lawyer or accountant in your state review it
+before you sign.`,
+  },
   {
     path: "/library/investor-agreement",
     title: "Investor Agreement (template)",
