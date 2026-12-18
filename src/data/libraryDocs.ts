@@ -391,12 +391,20 @@ ask for it before confirming a client.
 ### The codes
 
 **SW** — Start Work. The actor's first day.
+
 **W** — Work. An ordinary working day.
+
 **H** — Hold. Not working, but not released, and usually still paid.
-**WF** — Work Finish. The last day.
-**SWF** — Start Work Finish. In and out on the same day.
-**R** — Rehearsal.
+
+**F** — Finish. The actor's last day on the production.
+
+**WF** — Work Finish. Working, and finishing, on the same day.
+
+**SWF** — Start-Work-Finish. In and out on the same day.
+
 **T** — Travel.
+
+**R** — Rehearse.
 
 ### Why it matters more than it looks
 
