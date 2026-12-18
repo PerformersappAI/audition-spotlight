@@ -1299,7 +1299,54 @@ shooting before you engage anyone.`,
   },
   { path: "/library/loan-out-agreement", title: "Loan-Out Agreement (template)", description: "Engage a talent loaned out through a personal service company" },
   { path: "/library/kit-box-rental-agreement", title: "Kit / Box Rental Agreement", description: "Rent specialized equipment owned by a crew member" },
-  { path: "/library/intern-volunteer-agreement", title: "Intern / Volunteer Agreement", description: "Outline unpaid or low-paid intern duties and expectations" },
+  {
+    path: "/library/intern-volunteer-agreement",
+    title: "Intern / Volunteer Agreement",
+    description: "Outline unpaid or low-paid intern duties and expectations",
+    content: `### What an intern or volunteer agreement is
+
+An intern or volunteer agreement sets out the terms for someone working on a
+production without a standard wage: what they do, what they get, what hours, and what
+the arrangement is and is not.
+
+### Who uses it
+
+Productions taking on students, trainees or volunteers. The people taking those
+positions.
+
+### What it covers
+
+**Role and supervisor.** A named person responsible for them.
+
+**Dates and hours.** Specific, and capped.
+
+**What they receive.** Expenses, travel, meals, a credit, a reference, training.
+
+**What they are not.** Not an employee, where that is genuinely the case.
+
+**Learning objectives**, if it is an internship. What they will be taught.
+
+**Confidentiality.**
+
+**Insurance.** They must be covered under the production's policy like anyone else.
+
+**Safety.** The same induction and the same briefings as paid crew.
+
+### The part productions get wrong
+
+Unpaid work is tightly regulated in most countries, and calling someone a volunteer
+does not make the arrangement lawful. Broadly, if a person is doing work the
+production needs done, on set hours, under direction, they are usually a worker and
+usually entitled to be paid — whatever the paperwork says and whatever they agreed to.
+
+Genuine short structured placements with a learning purpose are treated differently
+in many places, and charities and some not-for-profits have their own position.
+
+The rules differ by country and they change. Check them before you take someone on,
+and do not rely on this document to make an unlawful arrangement lawful.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/parental-guardian-consent-minor",
     title: "Parental / Guardian Consent (Minor)",
@@ -1692,10 +1739,200 @@ When in doubt, get the signature. It costs a minute and settles a question that 
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/location-scout-report", title: "Location Scout Report", description: "Record scouting notes, photos, and logistical considerations" },
-  { path: "/library/tech-scout-survey", title: "Tech Scout / Location Survey", description: "Technical checklist for power, access, and sound at a location" },
-  { path: "/library/permit-application-checklist", title: "Permit Application Checklist", description: "Checklist for preparing city, park, or federal permits" },
-  { path: "/library/film-office-cover-letter", title: "Film Office Cover Letter", description: "Introductory letter to a film office or permitting agency" },
+  {
+    path: "/library/location-scout-report",
+    title: "Location Scout Report",
+    description: "Record scouting notes, photos, and logistical considerations",
+    content: `### What a location scout report is
+
+A location scout report is the written record of a potential location: what it looks
+like, what it offers, what it costs, and everything about it that would make a shoot
+there difficult.
+
+It is how a director and a producer choose between places without visiting all of
+them.
+
+### Who uses it
+
+Location scouts and managers producing it. Directors, DPs and producers deciding
+from it.
+
+### What it records
+
+**Address, contact, and who controls the property.**
+
+**Photographs.** Wide, from every approach, at the time of day you would shoot.
+
+**Access.** How you get in, what fits through the door, whether there is a lift.
+
+**Parking and unit base.** Where the trucks go. The most frequently underestimated
+item on this sheet.
+
+**Power.** What is available, what it will take, and whether a generator is needed.
+
+**Light.** Which way it faces, where the sun is at the shooting hour, what the
+windows do.
+
+**Sound.** Traffic, flight paths, air conditioning, a school next door, a pub below.
+Spend ten quiet minutes listening and write down what you hear.
+
+**Restrictions.** Hours, noise limits, neighbours, what cannot be moved.
+
+**Cost.** Fee, permits, security, cleaning.
+
+**Facilities.** Toilets, water, somewhere for crew to sit.
+
+### What separates a good report
+
+The problems. A scout report that lists only what is good about a location is not a
+report, it is a recommendation.
+
+Note the flight path. Note that the power is one 13-amp socket. Note that the owner
+mentioned a wedding next door. Those lines are the whole value of the document.`,
+  },
+  {
+    path: "/library/tech-scout-survey",
+    title: "Tech Scout / Location Survey",
+    description: "Technical checklist for power, access, and sound at a location",
+    content: `### What a tech scout survey is
+
+A tech scout is the second visit, with department heads, once a location is chosen.
+The survey is what comes out of it: each department's requirements, measured and
+written down.
+
+The scout report decides whether you shoot there. The tech survey decides how.
+
+### Who uses it
+
+The first AD runs the scout. Camera, lighting, grip, sound, art, locations and
+transport each contribute. The production manager costs it.
+
+### What each department records
+
+**Camera.** Positions, lens requirements, whether the space takes a dolly or needs
+handheld, ceiling height.
+
+**Lighting.** What rigs where, what the power is, whether anything goes outside the
+windows, whether a cherry picker is needed.
+
+**Grip.** Track, rigging points, what can be attached to and what cannot.
+
+**Sound.** Noise sources, whether the air conditioning can be switched off, and who
+holds the key to switch it off.
+
+**Art.** What is removed, what is added, what is protected.
+
+**Locations.** Parking, unit base, access times, neighbours, permits.
+
+**Transport.** Where the trucks park and how far the cable run is.
+
+**Safety.** Hazards, exits, fire points, nearest hospital.
+
+### Why it pays for itself
+
+Every item found on a tech scout costs an hour. Every item found on the shoot day
+costs half a day.
+
+The most common one: nobody confirmed who could turn off the building's ventilation,
+and it cannot be switched off from inside the room. Found on a scout, that is a phone
+call. Found on the day, that is a lost morning.`,
+  },
+  {
+    path: "/library/permit-application-checklist",
+    title: "Permit Application Checklist",
+    description: "Checklist for preparing city, park, or federal permits",
+    content: `### What a permit checklist is
+
+A permit application checklist tracks every permission a shoot needs from an
+authority: filming permits, road closures, parking suspensions, drone clearances,
+park and beach permissions, and anything involving weapons, fire or animals.
+
+### Who uses it
+
+Location managers and production coordinators. Producers, who are liable when one is
+missing.
+
+### What it tracks
+
+**Each permission needed**, with the issuing authority.
+
+**Lead time.** The important column. Some permits take days; a road closure or a
+drone clearance can take weeks and a few cannot be rushed at all.
+
+**What the application requires.** Insurance certificates, risk assessments, site
+plans, traffic management plans, neighbour notification, proof of public liability
+cover.
+
+**Fees**, and when they are payable.
+
+**Submitted date, and status.**
+
+**Conditions attached.** Hours, noise limits, how many vehicles, whether the public
+must have access.
+
+### What gets productions stopped
+
+Filming on what looks like a public street but is privately owned — many squares,
+estates and shopping areas are. Permission comes from the owner, not the council.
+
+Drones. Rules are strict, vary by country, and generally require a licensed operator,
+insurance, and separate clearance for anything near people, buildings or controlled
+airspace.
+
+Weapons, including obvious replicas. Police notification is usually mandatory and
+failing to give it can end with the production meeting armed officers.
+
+Build the lead times into the schedule, backwards from the shoot date. A permit that
+takes three weeks and is applied for in week two is a scene you do not shoot.`,
+  },
+  {
+    path: "/library/film-office-cover-letter",
+    title: "Film Office Cover Letter",
+    description: "Introductory letter to a film office or permitting agency",
+    content: `### What a film office cover letter is
+
+A film office cover letter is the note accompanying a permit application: who you
+are, what you want to shoot, where, when, and why it will not cause anyone a problem.
+
+Film offices process many applications. A clear letter moves yours along; a vague one
+generates questions and delay.
+
+### Who uses it
+
+Location managers and production coordinators submitting applications.
+
+### What it should say
+
+**The production.** Title, type, production company, and a line on what it is.
+
+**What you want.** Location, dates, times including prep and strike.
+
+**Size of unit.** Number of crew, number of vehicles, and what those vehicles are.
+This is what a film office actually needs to assess.
+
+**What you will be doing.** Honestly. Dialogue scenes with a small unit is a
+different application from a car chase with a drone, and describing the second as
+the first is how a permit gets revoked on the day.
+
+**Anything requiring special attention.** Stunts, weapons, animals, fire, drones,
+children, road closures, night work.
+
+**Mitigation.** Neighbour notification, parking arrangements, how noise is managed,
+who is on the perimeter.
+
+**Insurance.** Confirmation of public liability cover and the amount.
+
+**Contact.** A named person reachable on the day, with a mobile number.
+
+### How to write one that gets a yes
+
+Be specific and be honest. Film offices deal with productions that understate what
+they are doing, and they remember which ones.
+
+Lead with the smallest true description of your impact, and make the mitigation
+concrete. "Eight crew, two vans, no amplified sound, residents notified by letter on
+the 3rd" tells them everything they need in one line.`,
+  },
   {
     path: "/library/daily-production-report",
     title: "Daily Production Report (DPR)",
@@ -1902,7 +2139,53 @@ An editor opening a scene wants to know what exists before watching forty takes.
 
 And the coverage gap note is what lets a production fix a problem on the day rather than discover it four months later, when the location is gone and the actor has cut their hair.`,
   },
-  { path: "/library/background-voucher", title: "Background Voucher", description: "Payroll voucher for background and extra performers" },
+  {
+    path: "/library/background-voucher",
+    title: "Background Voucher",
+    description: "Payroll voucher for background and extra performers",
+    content: `### What a background voucher is
+
+A background voucher is the individual pay record for an extra on a given day: hours
+worked, adjustments earned, and the amount due.
+
+It is the extra's timesheet, their payment authority, and the production's record all
+on one slip.
+
+### Who uses it
+
+The second AD or extras coordinator issues and collects them. The accountant pays
+from them.
+
+### What goes on it
+
+**Name, contact details, and payment information.**
+
+**Date, production, and location.**
+
+**Call time, meal in and out, wrap time.**
+
+**Basic rate**, and the hours worked.
+
+**Adjustments.** The extras that get added: overtime, meal penalty, wardrobe
+provided by the performer, haircut or beard adjustment, wet or smoke work, mileage,
+night premium. Each has its own box because each is argued about separately.
+
+**Total due.**
+
+**Signature of the performer and of the AD.**
+
+### How to keep the day clean
+
+Issue vouchers at sign-in, with the release, in one queue.
+
+Fill in the adjustments as they happen, not at wrap. An extra who got wet at two
+o'clock will remember; the AD running three hundred people will not.
+
+Collect every voucher before anyone leaves. An uncollected voucher becomes a phone
+call, then an invoice, then a dispute.
+
+And count them against the sign-in sheet. The numbers should match exactly.`,
+  },
   {
     path: "/library/equipment-inventory",
     title: "Equipment Checkout / Inventory",
@@ -1939,7 +2222,53 @@ Photograph anything with existing damage before you accept it. That photograph i
 
 And count the small things at wrap, carefully. The large items are always returned. The bill is always for the accessories.`,
   },
-  { path: "/library/accident-incident-report", title: "Accident / Incident Report", description: "Document any on-set injury or safety incident" },
+  {
+    path: "/library/accident-incident-report",
+    title: "Accident / Incident Report",
+    description: "Document any on-set injury or safety incident",
+    content: `### What an accident report is
+
+An accident and incident report records something that went wrong: what happened,
+when, to whom, what the injury or damage was, and what was done about it.
+
+It is completed for every incident, including ones where nobody was hurt.
+
+### Who uses it
+
+The first AD, safety officer or production manager completes it. The producer keeps
+it. Insurers and, in a serious case, regulators will ask for it.
+
+### What it records
+
+**Date, time, exact location.**
+
+**Who was involved**, and who witnessed it, with contact details for each.
+
+**What happened.** Factual and sequential. What the person was doing, what failed,
+what the conditions were.
+
+**Injury or damage**, described plainly.
+
+**Action taken.** First aid, hospital, who was called, what was made safe.
+
+**Conditions.** Weather, light, surface, time into the working day. Hours worked
+matters and is often the real cause.
+
+**Immediate measures.** What changed so it cannot happen again today.
+
+**Signatures**, with the date completed.
+
+### Why near misses go on it too
+
+A near miss is the same accident with better luck. The lamp that fell in an empty
+corridor at lunch is the lamp that falls on someone at four o'clock.
+
+Record it, deal with it, and the second version does not happen.
+
+Complete the report the same day, from the people who were there. A report written
+a week later from secondhand accounts is useless to an insurer and worse than useless
+in an investigation.`,
+  },
   {
     path: "/library/safety-meeting-acknowledgement",
     title: "Safety Meeting Acknowledgement",
@@ -2105,7 +2434,53 @@ If a track cannot be cleared, production library music and a commissioned score 
 
 This is a template, not legal advice.`,
   },
-  { path: "/library/composer-agreement", title: "Composer Agreement", description: "Engage a composer to write original score" },
+  {
+    path: "/library/composer-agreement",
+    title: "Composer Agreement",
+    description: "Engage a composer to write original score",
+    content: `### What a composer agreement is
+
+A composer agreement engages someone to write the score: what they deliver, when,
+what it costs, and who owns it.
+
+### Who uses it
+
+Producers engaging a composer. Composers being engaged — read the ownership and
+publishing clauses first.
+
+### What it covers
+
+**Services.** Spotting sessions, demos, the score, attendance at the mix.
+
+**Delivery.** Which cues, by when, and in what form. Stems as well as the mix — a
+score delivered without stems cannot be adjusted later.
+
+**Fee.** Usually a package: the composer's fee plus the cost of recording,
+musicians, studio and orchestration, all in one figure. Make clear what the package
+includes, because a composer who did not realise the musicians came out of their fee
+has a real problem.
+
+**Ownership of the score.** Work made for hire, or an express assignment.
+
+**Publishing.** The separate right to the composition itself. Frequently the composer
+keeps the writer's share and the production takes the publisher's share. This is
+negotiable and it is worth understanding before agreeing.
+
+**Soundtrack rights.**
+
+**Credit.** "Music by," position in the titles.
+
+**Deliverables.** The cue sheet, which the composer must supply with accurate
+publishing details.
+
+### The thing to settle early
+
+Whether the fee is a package or a fee plus a recording budget. It is the single
+biggest source of misunderstanding in music deals on independent films, and the
+difference can be the whole cost of an orchestra.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/music-cue-sheet",
     title: "Music Cue Sheet",
@@ -2154,7 +2529,55 @@ clearing and it needs a line.
 Send it to the distributor and to the relevant rights organisation. Keep a copy with
 your delivery materials.`,
   },
-  { path: "/library/musician-session-release", title: "Musician / Session Release", description: "Release for recording session musicians and vocalists" },
+  {
+    path: "/library/musician-session-release",
+    title: "Musician / Session Release",
+    description: "Release for recording session musicians and vocalists",
+    content: `### What a session release is
+
+A session release is a musician's written permission for their performance on a
+recording to be used in the film, and confirmation that the production owns the
+recording.
+
+### Who uses it
+
+Composers and producers recording a score. Anyone recording live musicians for a
+film.
+
+### What it covers
+
+**The musician**, and the sessions they played on.
+
+**The production and the recording.**
+
+**The grant.** That the recording is a work made for hire, or that all rights in the
+performance are assigned to the production.
+
+**Use.** In the film, the soundtrack, trailers and marketing, in all media,
+worldwide, in perpetuity.
+
+**Name and likeness.** Permission to credit them and to use their name in connection
+with the film and soundtrack.
+
+**Fee**, and whether it is a buyout or carries residuals.
+
+**Union status**, if the session is covered by an agreement.
+
+### Why the buyout matters
+
+A score recorded with session musicians who signed nothing creates a problem that
+surfaces years later, when a soundtrack album, a reuse in a trailer or a television
+sale requires rights nobody secured.
+
+Get a signature from every player at the session, including the composer if they
+perform. It takes five minutes while everyone is in the room and is near-impossible
+afterwards.
+
+And keep the session releases with the cue sheet and the music licences. A
+distributor's music clearance review wants all three together.
+
+This is a template, not legal advice.`,
+  },
   {
     path: "/library/materials-artwork-release",
     title: "Materials / Artwork Release",
