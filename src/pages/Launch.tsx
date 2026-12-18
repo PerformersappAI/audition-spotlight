@@ -17,7 +17,7 @@ function SuperstarDestroyerCard() {
 
   return (
     <Link
-      to="/marketing"
+      to="/membership"
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
       style={{
@@ -85,7 +85,7 @@ function GreenLightEngineCard() {
 
   return (
     <Link
-      to="/green-light-engine"
+      to="/membership"
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
       style={{
