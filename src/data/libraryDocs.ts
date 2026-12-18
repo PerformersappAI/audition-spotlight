@@ -55,7 +55,42 @@ This is a template, not legal advice. An option is the foundation of your chain 
 title, and a defect here surfaces years later at the worst moment — when a
 distributor's lawyer is reviewing it. Have a lawyer look at it.`,
   },
-  { path: "/library/literary-rights-option-agreement", title: "Literary Rights Option Agreement", description: "Option literary material for a set period and price" },
+  {
+    path: "/library/literary-rights-option-agreement",
+    title: "Literary Rights Option Agreement",
+    description: "Option literary material for a set period and price",
+    content: `### What a literary rights option is
+
+A literary rights option gives a producer the exclusive right, for a set time and a set price, to develop a film from an existing written work — a novel, a short story, a memoir, an article — and to buy the film rights outright if the project moves.
+
+It is the option/purchase agreement applied to published material rather than to a screenplay.
+
+### Who uses it
+
+Producers optioning a book or an article. Authors and their agents. Publishers, who frequently control or share the film rights and must be party to it.
+
+### What it has to establish
+
+**The work.** Title, author, publisher, edition, and date. Precisely — an option on "the novel" is not an option on a particular text.
+
+**Who actually owns the film rights.** Often not simply the author. Check the publishing contract before you negotiate; film rights may sit with the publisher, be shared, or already have been optioned and reverted.
+
+**The option period and fee.** Commonly twelve to eighteen months, with paid extensions.
+
+**The purchase price**, agreed now, payable on exercise. Frequently a percentage of the production budget with a floor and a ceiling.
+
+**Which rights transfer.** Film, television, sequel, remake, stage, merchandise, audio. Take what the project needs and leave the rest.
+
+**Reserved rights.** What the author keeps — publishing, obviously, and often sequels or a holdback period.
+
+**Credit and participation.** "Based on the novel by…" and any share of revenue.
+
+**Reversion.** What returns to the author if the option lapses.
+
+### Before you use it
+
+This is a template, not legal advice. Rights in published work are frequently more tangled than either side assumes. Establish who actually controls them before money moves, and have a lawyer review the chain.`,
+  },
   { path: "/library/writer-agreement-work-for-hire", title: "Writer Agreement (Work-for-Hire)", description: "Hire a writer to create original material for the project" },
   { path: "/library/life-rights-agreement", title: "Life Rights Agreement", description: "Secure permission to portray a person's life story" },
   { path: "/library/collaboration-agreement", title: "Collaboration Agreement", description: "Define ownership and duties between creative partners" },
@@ -110,7 +145,44 @@ agreements.`,
   },
   { path: "/library/rights-assignment-agreement", title: "Rights Assignment Agreement", description: "Transfer intellectual property rights to the production entity" },
   { path: "/library/shopping-agreement", title: "Shopping Agreement", description: "Allow a producer to shop a project to financiers or studios" },
-  { path: "/library/non-disclosure-agreement", title: "Non-Disclosure Agreement (NDA)", description: "Protect confidential project information during development" },
+  {
+    path: "/library/non-disclosure-agreement",
+    title: "Non-Disclosure Agreement (NDA)",
+    description: "Protect confidential project information during development",
+    content: `### What an NDA is
+
+A non-disclosure agreement is a promise not to share confidential information, in writing, with consequences attached.
+
+In film it usually covers an unreleased script, a budget, casting discussions, a financing structure, or anything about an unannounced project.
+
+### Who uses it
+
+Producers sending a script to readers, potential investors, cast, or crew. Development executives. Anyone bringing an outside party into an unannounced project.
+
+### What it has to establish
+
+**The parties.** Who is bound, and whether it runs one way or both.
+
+**What is confidential.** Define it. An NDA that says "all information" is weaker than one that names the script, the budget and the cast list, because a court reads the specific more willingly than the sweeping.
+
+**What is excluded.** Anything already public, anything the recipient already knew, anything a court orders disclosed. These exclusions are standard and leaving them out can make the whole agreement harder to enforce.
+
+**Permitted use.** They may read the script to decide whether to invest. Not to show it to a friend who also makes films.
+
+**Term.** How long the obligation lasts.
+
+**Return or destruction.** What happens to the material afterwards.
+
+### What an NDA will and will not do
+
+It will make the obligation explicit, create a record, and make a careless recipient careful.
+
+It will not protect an idea. Ideas are not protected by confidentiality or by copyright — the expression is. An NDA protects your specific script, not the premise.
+
+And it is only as good as your willingness to enforce it, which in practice is limited. Send sensitive material to people you have reason to trust, and use the NDA to make the terms clear rather than as armour.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/llc-operating-agreement", title: "LLC Operating Agreement", description: "Govern the production company's ownership and operations" },
   { path: "/library/investor-agreement", title: "Investor Agreement (template)", description: "Outline investment terms, equity, and repayment expectations" },
   { path: "/library/financing-term-sheet", title: "Financing Term Sheet", description: "Summarize key investment terms before drafting final documents" },
@@ -319,8 +391,84 @@ those can take weeks to arrange and each can stop a shoot day dead.
 The breakdown is also where you find out the script is longer than anyone thought.
 Better now than on the floor.`,
   },
-  { path: "/library/stripboard-production-board", title: "Stripboard / Production Board", description: "Organize scenes into shooting strips by location and time" },
-  { path: "/library/one-line-schedule", title: "One-Line Schedule", description: "High-level overview of each shooting day and scene" },
+  {
+    path: "/library/stripboard-production-board",
+    title: "Stripboard / Production Board",
+    description: "Organize scenes into shooting strips by location and time",
+    content: `### What a stripboard is
+
+A stripboard is the shooting schedule as a set of movable strips, one per scene, colour-coded by time and place. Traditionally physical cardboard in a wooden board; now almost always software, but the logic has not changed.
+
+The point is that you can pick a scene up and put it somewhere else and immediately see what that does to the rest of the shoot.
+
+### The colour convention
+
+**White** — interior day.
+
+**Yellow** — exterior day.
+
+**Blue** — interior night.
+
+**Green** — exterior night.
+
+Day breaks sit between the strips as black dividers. The convention is old and near-universal, which means anyone experienced can read your board without being told how.
+
+### What is on each strip
+
+Scene number, INT/EXT, DAY/NIGHT, a short description, page count, cast numbers, and location.
+
+### How to build one
+
+Group by location first. Moving the unit is the most expensive thing on a shoot day.
+
+Then group by day or night within each location, because turning a day interior into a night one costs hours of rigging.
+
+Then look at cast. The Day Out of Days comes straight out of this board, and collapsing someone's hold days is usually a matter of moving two or three strips.
+
+Then check each day's page count and the total. If a day carries more pages than the shoot's average, it will overrun. Move a strip now rather than losing a scene later.
+
+The board is where a schedule gets argued with. Do the arguing here.`,
+  },
+  {
+    path: "/library/one-line-schedule",
+    title: "One-Line Schedule",
+    description: "High-level overview of each shooting day and scene",
+    content: `### What a one-line schedule is
+
+A one-line schedule is the shoot, one line per scene, in the order it will be shot. Scene number, interior or exterior, day or night, a short description, page count, cast, and location. Day breaks run across it.
+
+It is the schedule everyone can actually read. The stripboard holds the same information in a form built for rearranging; the one-liner is the version you hand out.
+
+### Who uses it
+
+The first AD produces it. Every department works from it. Cast and agents are sent it. The producer checks the shape of the shoot from it at a glance.
+
+### What goes on each line
+
+**Scene number**, straight from the script.
+
+**INT or EXT, DAY or NIGHT.** These four letters drive the lighting package and the call time.
+
+**Slug line.** One short description.
+
+**Pages**, in eighths.
+
+**Cast**, by character number.
+
+**Location.**
+
+And between the days: a day break showing the date, the day number, and the total pages for that day.
+
+### How to read one quickly
+
+Look at the page counts per day first. If one day carries five pages and the rest carry two, that day is going to fall apart.
+
+Then look at the day/night pattern. Flipping between day and night work inside the same week costs turnaround hours and tired crew.
+
+Then look at the locations. Every move is half a day you did not budget for.
+
+A one-liner that looks tidy usually is. One that zigzags between locations and times is telling you something before you have spent a penny.`,
+  },
   {
     path: "/library/shooting-schedule",
     title: "Shooting Schedule",
@@ -559,7 +707,42 @@ actually worked out.
 Build the detail first and let the top sheet summarise it. A top sheet written before
 the detail exists is a wish.`,
   },
-  { path: "/library/detailed-budget", title: "Detailed Budget Template", description: "Line-item budget with account codes and fringes" },
+  {
+    path: "/library/detailed-budget",
+    title: "Detailed Budget Template",
+    description: "Line-item budget with account codes and fringes",
+    content: `### What a detailed budget is
+
+A detailed budget is the full costing of the film, line by line, with an account code against every item. Where the top sheet gives a category a single number, this is where that number comes from.
+
+Nothing in a production is approved from the top sheet. It is approved from here.
+
+### Who uses it
+
+The line producer builds it. The production accountant works in it daily once shooting starts. Financiers, completion bonders and film funds examine it before committing, and they look at the detail precisely because the summary can hide anything.
+
+### What goes in it
+
+**Account codes.** Every line gets one, and the codes stay consistent from budget to cost report. Without that, you cannot compare what you planned against what you spent.
+
+**Quantity, unit, rate.** Three columns, not one lump sum. "4 days × 2 cameras × $450" survives questioning. "$3,600 — camera" does not.
+
+**Fringes.** Payroll taxes, union pension and health, workers' compensation. These run 18–30% on top of wages depending on the deal, and they are the most commonly forgotten lines on a first budget.
+
+**Contingency.** Usually 10%, on the total.
+
+**Notes.** Any assumption a reader would otherwise have to guess at.
+
+### Where first budgets go wrong
+
+Post-production is under-costed almost every time. Sound mix, colour, deliverables, music, festival and distribution masters. Budget them properly or the film finishes and cannot be delivered.
+
+Fringes get missed. So do insurance, legal, and the cost of money itself.
+
+And the rates are optimistic. Price the crew you can actually get on the dates you actually need, not the favour rate someone mentioned in a bar.
+
+Build this first. The top sheet is a summary of it, not a substitute for it.`,
+  },
   { path: "/library/crew-contact-list", title: "Crew List / Contact Sheet", description: "Contact information and roles for all crew members" },
   { path: "/library/cast-deal-memo", title: "Cast Deal Memo", description: "Summarize terms for a cast member's engagement" },
   { path: "/library/crew-deal-memo", title: "Crew Deal Memo", description: "Summarize terms for a crew member's engagement" },
@@ -621,20 +804,170 @@ shooting before you engage anyone.`,
   { path: "/library/kit-box-rental-agreement", title: "Kit / Box Rental Agreement", description: "Rent specialized equipment owned by a crew member" },
   { path: "/library/intern-volunteer-agreement", title: "Intern / Volunteer Agreement", description: "Outline unpaid or low-paid intern duties and expectations" },
   { path: "/library/parental-guardian-consent-minor", title: "Parental / Guardian Consent (Minor)", description: "Consent and terms for employing a minor performer" },
-  { path: "/library/adult-talent-release", title: "Adult Talent Release", description: "Release of likeness, voice, and performance from an adult" },
+  {
+    path: "/library/adult-talent-release",
+    title: "Adult Talent Release",
+    description: "Release of likeness, voice, and performance from an adult",
+    content: `### What a talent release is
+
+A talent release is a performer's written permission for you to record them and to use that recording.
+
+It is short, it takes a minute, and without it you do not have clear rights to your own footage.
+
+### Who uses it
+
+Every production, from every performer over eighteen who appears on camera. Narrative and documentary both. Minors need the parental version instead, not this one.
+
+### What it covers
+
+**Who is being recorded**, with their legal name and contact details.
+
+**The production.**
+
+**The grant.** Permission to record their name, likeness, voice and performance, and to use it in the film and in marketing, in all media, worldwide, in perpetuity. That phrasing sounds excessive and it is standard — a distributor's lawyer will check for it, and anything narrower creates a problem at sale.
+
+**Consideration.** What they receive. A fee, or credit and a copy, or a nominal sum. Something has to pass for the release to hold.
+
+**No further obligation.** You are not required to use the footage.
+
+**Signature and date.**
+
+### How to handle it properly
+
+Get it signed before they are on camera, not at wrap. At wrap people have gone home.
+
+Keep the originals together and scanned. When a distributor's lawyer asks for the releases — and they will — you want a folder, not a search.
+
+And if someone will not sign, do not shoot them. Re-casting a day is survivable. Discovering at delivery that you cannot clear a performance is not.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/background-extra-release", title: "Background / Extra Release", description: "Release for background performers appearing on camera" },
   { path: "/library/minor-talent-release", title: "Minor Talent Release (Parental)", description: "Parental release for a minor's likeness and performance" },
   { path: "/library/depiction-appearance-release", title: "Depiction / Appearance Release", description: "Release for recognizable individuals appearing on camera" },
   { path: "/library/personal-release", title: "Personal Release", description: "General release for friends, family, or private individuals" },
   { path: "/library/interview-subject-release", title: "Interview / Subject Release", description: "Release for documentary interviews and real subjects" },
-  { path: "/library/crowd-notice-signage", title: "Crowd Notice / Signage", description: "On-set notice advising the public of filming and release" },
-  { path: "/library/location-agreement", title: "Location Agreement / Release", description: "Permission to film on private property" },
+  {
+    path: "/library/crowd-notice-signage",
+    title: "Crowd Notice / Signage",
+    description: "On-set notice advising the public of filming and release",
+    content: `### What crowd notice signage is
+
+A crowd notice is the printed sign posted at the edge of a public filming area saying that filming is taking place and that anyone entering the area may appear in the finished film.
+
+It is how you obtain consent from people you cannot realistically ask one by one.
+
+### Who uses it
+
+Productions shooting in any public or semi-public space. Street scenes, shops, stations, events, festivals. Documentary crews filming in a crowd.
+
+### What the sign has to say
+
+**That filming is taking place**, with the production name and the date.
+
+**That by entering the area, a person consents** to being recorded and to that recording being used in the film and its marketing, in all media, worldwide.
+
+**That entry is voluntary** and anyone who does not wish to appear should not enter.
+
+**Who to contact.** A named person on site and a phone number.
+
+### How to use it properly
+
+Post it at every entrance to the filming area, at eye level, before you begin. Not one sign at the back of the set.
+
+Photograph the posted signs, with the date visible. That photograph is your evidence that notice was given, and it is what an insurer or a distributor's lawyer will ask for.
+
+Have someone on the perimeter who can answer questions and, if asked, keep a person out of shot. A sign does not remove the obligation to be reasonable.
+
+Signage covers incidental appearance by members of the public. It does not cover someone who speaks on camera, performs, or is the focus of a shot — those people need an individual release.
+
+This is a template, not legal advice.`,
+  },
+  {
+    path: "/library/location-agreement",
+    title: "Location Agreement / Release",
+    description: "Permission to film on private property",
+    content: `### What a location agreement is
+
+A location agreement is written permission from whoever controls a property to film there, on stated dates, for a stated fee, with stated rights to use the footage.
+
+Without one you have no right to be there and no right to the images you shot.
+
+### Who uses it
+
+Location managers and producers, for every location. Including the ones belonging to friends and family — especially those, because that is where it is most often skipped and where the fallings-out happen.
+
+### What it must cover
+
+**The property and who is signing.** The person signing must actually control the property. A tenant usually cannot grant filming rights to a building they rent.
+
+**Dates and hours.** Prep, shoot, and strike. Be realistic — a one-day shoot is rarely one day on site.
+
+**The fee**, and when it is paid.
+
+**What you may do.** Alterations, set dressing, moving furniture, affixing anything to walls, parking, generators, power draw.
+
+**Restoration.** The condition it is returned in, and who judges that.
+
+**The grant of rights.** The part people skip. You need permission to use the footage in the film, in all media, worldwide, in perpetuity — and in marketing. A grant limited to "the film" can stop you using a shot in a trailer.
+
+**Insurance and indemnity.** Your certificate, their protection.
+
+**Cancellation.** What happens if weather or a schedule change moves the day.
+
+### The one that catches people
+
+A signed agreement for a shoot that then overruns by two days has covered two days of an unsanctioned shoot. Extend it in writing, even by text message, even with a friend.
+
+This is a template, not legal advice.`,
+  },
   { path: "/library/property-release", title: "Property Release Form", description: "Release for filming specific props, buildings, or artwork" },
   { path: "/library/location-scout-report", title: "Location Scout Report", description: "Record scouting notes, photos, and logistical considerations" },
   { path: "/library/tech-scout-survey", title: "Tech Scout / Location Survey", description: "Technical checklist for power, access, and sound at a location" },
   { path: "/library/permit-application-checklist", title: "Permit Application Checklist", description: "Checklist for preparing city, park, or federal permits" },
   { path: "/library/film-office-cover-letter", title: "Film Office Cover Letter", description: "Introductory letter to a film office or permitting agency" },
-  { path: "/library/daily-production-report", title: "Daily Production Report (DPR)", description: "Summary of scenes shot, crew, and daily notes" },
+  {
+    path: "/library/daily-production-report",
+    title: "Daily Production Report (DPR)",
+    description: "Summary of scenes shot, crew, and daily notes",
+    content: `### What a daily production report is
+
+A daily production report — the DPR — is the official record of what happened on a shoot day. Times, scenes shot, pages completed, cast worked, film or data recorded, meals, accidents, delays, and what was missed.
+
+It goes out at the end of every day and it is the document the production is judged by afterwards.
+
+### Who uses it
+
+The second AD or production coordinator compiles it. The producer reads it before anything else the next morning. Financiers and completion bonders are often entitled to receive it daily, and insurers ask for it when a claim is made.
+
+### What goes on it
+
+**Day number**, out of the total.
+
+**Crew call, first shot, meal in and out, last shot, wrap.** The real times.
+
+**Scenes scheduled, scenes shot, scenes not shot.**
+
+**Pages scheduled, pages shot.** Cumulative, so the gap is visible.
+
+**Setups completed.**
+
+**Cast**, with their status codes from the Day Out of Days.
+
+**Footage or data.**
+
+**Delays**, with the reason and the length. Weather, equipment, traffic, waiting.
+
+**Accidents or injuries.** Every one, however small.
+
+### Why it is worth doing honestly
+
+The temptation on a bad day is to soften the report. Resist it.
+
+The DPR is what tells you, on day four of eighteen, that you are half a day behind and sliding. That is the moment when losing a scene is still a decision rather than a disaster.
+
+It is also the document that answers an insurance claim or a dispute months later. A vague DPR is worth nothing then.`,
+  },
   {
     path: "/library/crew-timecard",
     title: "Crew Timecard / Time Report",
@@ -695,7 +1028,42 @@ what a small claims court looks at. Either way, fill it in properly.`,
   { path: "/library/purchase-order", title: "Purchase Order", description: "Authorize a purchase for the production" },
   { path: "/library/purchase-order-log", title: "Purchase Order Log", description: "Track all purchase orders and their status" },
   { path: "/library/check-request", title: "Check Request", description: "Request a check payment for a vendor or crew member" },
-  { path: "/library/petty-cash-reconciliation", title: "Petty Cash Envelope / Reconciliation", description: "Log and reconcile small cash expenditures" },
+  {
+    path: "/library/petty-cash-reconciliation",
+    title: "Petty Cash Envelope / Reconciliation",
+    description: "Log and reconcile small cash expenditures",
+    content: `### What a petty cash reconciliation is
+
+A petty cash envelope and reconciliation records a float of cash handed to someone, every purchase made from it, and the receipts and change returned at the end.
+
+Small sums, constantly, in the hands of people who are busy. It is the easiest money on a production to lose track of, and the first thing an auditor looks at.
+
+### Who uses it
+
+Anyone given a cash float — art department, props, locations, production assistants. The production accountant reconciles the returns.
+
+### How it works
+
+**Float issued.** Amount, date, who received it, who authorised it. Signed.
+
+**Each purchase.** Date, vendor, what it was for, the account code, the amount. One line per receipt.
+
+**Receipts attached.** Every one. A line with no receipt is not an expense, it is a missing amount.
+
+**Total spent, change returned.** Spent plus returned must equal the float. If it does not, the difference needs an explanation before the envelope is accepted.
+
+**Both signatures.** The person returning it and the person receiving it.
+
+### Rules that save arguments later
+
+Reconcile the envelope before issuing a new float to the same person. Never let two floats run at once.
+
+Write the purpose on the receipt at the time. "Hardware store, $43" means nothing in six weeks; "gaffer tape and sandbags, scene 12" does.
+
+Keep personal spending entirely separate. Nothing erodes trust on a production faster than a float that paid for somebody's lunch.
+
+And photograph the receipts. Thermal paper fades, and a faded receipt is a disallowed expense.`,
+  },
   { path: "/library/expense-report", title: "Expense Report", description: "Reimburse production-related expenses" },
   {
     path: "/library/mileage-log",
@@ -805,7 +1173,40 @@ your delivery materials.`,
   { path: "/library/post-schedule", title: "Post Schedule", description: "Schedule editing, sound, VFX, and color milestones" },
   { path: "/library/editor-agreement", title: "Editor Agreement", description: "Engage an editor and define cut delivery terms" },
   { path: "/library/vfx-shot-list", title: "VFX Shot List / Turnover", description: "List and describe every visual effects shot needed" },
-  { path: "/library/deliverables-checklist", title: "Deliverables Checklist", description: "List of final deliverables for festivals and distributors" },
+  {
+    path: "/library/deliverables-checklist",
+    title: "Deliverables Checklist",
+    description: "List of final deliverables for festivals and distributors",
+    content: `### What a deliverables checklist is
+
+A deliverables checklist is the list of every file, document and piece of paperwork a distributor, festival or platform requires before they will accept the film.
+
+It is long, it is specific, and it is almost always longer than a first-time filmmaker expects.
+
+### Who uses it
+
+The producer and post supervisor, working through it item by item. The distributor issues their own version in the contract; this is for tracking against it.
+
+### What is usually on it
+
+**Picture.** The master, at the specified resolution, frame rate and colour space. Often several versions — theatrical, broadcast, streaming.
+
+**Sound.** The final mix, plus stems, plus an M&E track — music and effects with the dialogue removed, needed for any foreign-language version. The M&E is the item most often missed and the most expensive to create afterwards.
+
+**Captions and subtitles.** Usually required, not optional.
+
+**Textless elements.** Backgrounds for every titled shot, so titles can be replaced.
+
+**Artwork.** Key art, poster, stills, at the stated sizes.
+
+**Documents.** Chain of title, errors and omissions insurance, the music cue sheet, the CCSL, credits list, synopsis, cast and crew list.
+
+### Why it decides whether you get paid
+
+A distribution agreement normally makes payment conditional on complete delivery. A film that is missing an M&E track or a cue sheet is not delivered, whatever anyone agreed in principle.
+
+Get the deliverables list before you lock picture, not after. Several items — the M&E, the textless elements, the CCSL — are far cheaper to produce while the production is still assembled than to reconstruct a year later.`,
+  },
   { path: "/library/qc-checklist", title: "QC Checklist", description: "Quality-control checklist for picture, sound, and captions" },
   { path: "/library/ccsl", title: "Combined Continuity & Spotting List (CCSL)", description: "Detailed dialogue, continuity, and spotting document" },
   { path: "/library/credits-title-list", title: "Credits / Title List", description: "Final list of on-screen credits and titles" },
@@ -813,14 +1214,154 @@ your delivery materials.`,
   { path: "/library/delivery-schedule", title: "Delivery Schedule", description: "Timeline for delivering all required elements" },
   { path: "/library/sales-agent-agreement", title: "Sales Agent Agreement (template)", description: "Engage a sales agent to represent the film" },
   { path: "/library/distribution-agreement", title: "Distribution Agreement (template)", description: "License the film to a distributor for a territory or platform" },
-  { path: "/library/epk-feature", title: "EPK Template — Feature", description: "Complete electronic press kit for a feature film" },
+  {
+    path: "/library/epk-feature",
+    title: "EPK Template — Feature",
+    description: "Complete electronic press kit for a feature film",
+    content: `### What an EPK is
+
+An electronic press kit is the package a journalist, festival or distributor is given so they can write about the film without having to ask you for anything.
+
+If it is incomplete, coverage gets written from whatever they can find instead.
+
+### Who uses it
+
+Producers and publicists assembling it. Festivals request one at acceptance. Distributors expect one as a delivery item.
+
+### What goes in it
+
+**Synopsis, three lengths.** One line, one paragraph, one page. Outlets have different space and will cut yours badly if you do not give them the right size.
+
+**Credits.** Full billing block, spelled exactly as it appears on screen.
+
+**Cast and crew biographies.** Short. Relevant work only.
+
+**Director's statement.** Half a page, in the director's own voice.
+
+**Stills.** High resolution, from the film and behind the scenes. Captioned, with the photographer credited and cleared for press use.
+
+**Key art.** Poster, and a landscape version.
+
+**Trailer, and a clip or two.** With the technical specs listed.
+
+**Technical details.** Running time, aspect ratio, sound format, shooting format, language, country, year.
+
+**Contact.** For press, for sales, for festivals.
+
+### What separates a good one
+
+Captioned, cleared stills. An uncaptioned image is an image a publication will not run, and an uncleared one is a problem waiting.
+
+Consistent credits. The spelling in the EPK must match the screen exactly, or you will spend a year correcting it.
+
+And make it downloadable in one go. A journalist on a deadline will not chase six separate files.`,
+  },
   { path: "/library/epk-short", title: "EPK Template — Short", description: "Electronic press kit tailored for a short film" },
   { path: "/library/one-sheet-poster", title: "One-Sheet / Poster Template", description: "Marketing poster layout with key art and credits" },
   { path: "/library/press-release", title: "Press Release Template", description: "Announcement template for festival, press, or release" },
-  { path: "/library/directors-statement", title: "Director's Statement", description: "Template for the director's festival or press statement" },
-  { path: "/library/synopsis", title: "Synopsis (Short & Long)", description: "Short and long-form synopsis templates for marketing" },
+  {
+    path: "/library/directors-statement",
+    title: "Director's Statement",
+    description: "Template for the director's festival or press statement",
+    content: `### What a director's statement is
+
+A director's statement is a short piece in the director's own voice saying why this film and why now. Usually half a page.
+
+Festivals ask for one. Grant bodies require one. It sits in the EPK and it is read more often than most directors expect.
+
+### Who reads it
+
+Programmers deciding between two comparable films. Grant panels. Journalists looking for an angle. Sales agents working out how to position it.
+
+### What it should do
+
+**Say where the film came from.** The specific thing that started it. A story somebody told you, a place, a question you could not drop. Specific, not general.
+
+**Say why you made these choices.** The approach, the form, the restraint or the lack of it. Not a technical list — the reason behind it.
+
+**Say what you want it to do.** Honestly, and without claiming too much.
+
+### How to write one that does not embarrass you
+
+Write it in your own voice. If it does not sound like you talking, it is wrong.
+
+Be specific. "I have always been fascinated by family" is worth nothing. "My grandmother kept a box of letters she never sent" is worth the whole paragraph.
+
+Keep it short. Half a page. The ones that run to two pages are usually explaining what the film failed to.
+
+Do not claim importance. Let the film carry that. A statement that says the work is urgent and necessary makes a reader suspicious; one that describes a real reason for making it does the opposite.
+
+And do not write it in the third person. It is your statement.`,
+  },
+  {
+    path: "/library/synopsis",
+    title: "Synopsis (Short & Long)",
+    description: "Short and long-form synopsis templates for marketing",
+    content: `### What a synopsis is
+
+A synopsis is the film's story told in prose. You will need it in three lengths, and each is a different job.
+
+### The three lengths
+
+**The logline.** One sentence. Who the protagonist is, what they want, what is in the way. Used in listings, submission forms, and any conversation that starts "what's it about?"
+
+**The short synopsis.** One paragraph, roughly 100 words. Festival programmes, press releases, platform descriptions. This one does the most work.
+
+**The long synopsis.** One page, 400 to 600 words. Sales materials, grant applications, distributor submissions.
+
+### Rules that apply to all three
+
+Present tense. Always.
+
+Capitalise a character's name the first time it appears. It is a convention and its absence reads as inexperience.
+
+Tell what happens. A synopsis is not a trailer and it is not marketing copy — in most contexts, including the long version, you give the ending. The reader is deciding whether to programme, fund or buy the film, not whether to be surprised by it.
+
+Name no more than three or four characters. More than that and the reader loses track.
+
+### What to leave out
+
+Themes. Do not tell the reader what the film is about underneath — show them the story and let them conclude it.
+
+Adjectives about the film itself. "Gripping," "poignant," "unflinching." A reader discounts all of these instantly and they cost you words you need.
+
+Production history. Nobody reading a synopsis cares how hard it was to make.`,
+  },
   { path: "/library/cast-crew-bio", title: "Cast / Crew Bio Template", description: "Bio template for key cast and crew members" },
-  { path: "/library/festival-cover-letter", title: "Festival Cover Letter", description: "Professional cover letter for festival submissions" },
+  {
+    path: "/library/festival-cover-letter",
+    title: "Festival Cover Letter",
+    description: "Professional cover letter for festival submissions",
+    content: `### What a festival cover letter is
+
+A festival cover letter is the short note that accompanies a submission. Who you are, what the film is, why it belongs at this festival, and what has happened with it so far.
+
+Most festivals do not require one. The ones that read them remember the films that sent a good one.
+
+### Who uses it
+
+Directors and producers submitting. Sales agents and festival consultants submitting on a filmmaker's behalf.
+
+### What belongs in it
+
+**One line on the film.** Title, running time, format, country. Then a single sentence of what it is about — not the synopsis, the hook.
+
+**Why this festival.** The part that matters, and the part almost everyone skips. Name a strand, a past title it sits alongside, a reason it belongs there. A programmer can tell in a sentence whether you have watched their festival.
+
+**Status.** World premiere, or where it has already played. Be straight about this. Premiere status is a real currency and misrepresenting it ends relationships.
+
+**Who you are.** Two lines. Previous work if it is relevant, nothing if it is not.
+
+**Contact.** Yours, and whoever handles sales if that is someone else.
+
+### How to write one that gets read
+
+Keep it to one page and nearer half. Programmers work through hundreds of submissions and read quickly.
+
+Do not explain what the film means. If the film needs the letter to be understood, the letter is not the problem.
+
+Do not oversell. "A powerful and moving journey" tells a programmer nothing and marks you as someone who has not done this before. A plain description of an interesting film beats adjectives every time.`,
+  },
   { path: "/library/festival-qa", title: "Festival Q&A Template", description: "Frequently asked festival questions and sample answers" },
 ];
 
