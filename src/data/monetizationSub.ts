@@ -741,7 +741,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "Major Platforms",
     intro: "The mainstream high-volume streamers where the largest audiences live. Most require an aggregator or distributor — but getting on even one can transform your film's reach overnight.",
     stats: [
-      { hi: "22", text: "platforms" },
+      { hi: "14", text: "platforms" },
       { text: "SVOD · TVOD · AVOD · FAST" },
       { text: "Aggregator or distributor access required" },
     ],
@@ -759,8 +759,10 @@ export const monetizationSub: Record<string, SubPage> = {
       { name: "Google TV / Google Play", type: "TVOD — Pay-per-rental/purchase", model: "Aggregator or distributor", desc: "Google's TVOD storefront with strong Android/Chromecast device penetration. Available via most aggregators including Bitmax, Quiver, Kinonation, and Filmhub. Revenue is earned per rental or purchase. One of the top three TVOD stores alongside iTunes and Amazon.", tagsLabel: "Access via", tags: ["Bitmax", "Quiver Digital", "Kinonation", "Filmhub", "Most distributors"] },
       { name: "Peacock", type: "SVOD / AVOD — NBCUniversal", model: "Distributor preferred", desc: "NBCUniversal's streaming platform combining subscription and free ad-supported tiers. Accessible through select distributors and some aggregators (Filmhub pitches here). Not all submissions are accepted — content must meet quality and commercial thresholds. Strong reach among NBCUniversal's existing subscriber base.", tagsLabel: "Access via", tags: ["Filmhub (pitched)", "Gravitas", "Giant Pictures", "Full-service distributors"] },
       { name: "Plex", type: "AVOD / FAST — Free streaming", model: "Aggregator or distributor", desc: "Plex is a free AVOD/FAST platform with a large library and a dedicated user base of tech-savvy streamers. Accessible via Filmhub and Indie Rights. Growing FAST channel network. Revenue is ad-supported and shared per stream. Known for accepting a wide range of indie content.", tagsLabel: "Access via", tags: ["Filmhub", "Indie Rights", "Giant Pictures"] },
-      { name: "Samsung TV Plus", type: "FAST — Free Scheduled Channels", model: "Aggregator or distributor", desc: "Samsung's FAST platform pre-installed on 100M+ Samsung TVs. Content is delivered as FAST channels rather than on-demand titles. Filmhub has direct access to Samsung TV Plus for its catalog. Content gets scheduled channel placement — rotation-based exposure rather than algorithmic discovery.", tagsLabel: "Access via", tags: ["Filmhub", "Cineverse", "Full-service distributors"] },
-      { name: "Vudu", type: "TVOD / AVOD — Walmart-owned", model: "Aggregator or distributor", desc: "Walmart-owned TVOD and AVOD platform with strong penetration in the U.S. Midwest and rural markets. Accessible via Bitmax, Quiver, and most distributors. TVOD rental/purchase revenue plus an AVOD library tier. Somewhat underrated reach for filmmakers targeting mainstream American audiences.", tagsLabel: "Access via", tags: ["Bitmax", "Quiver Digital", "Kinonation", "Most distributors"] },
+      { name: "Fandango", type: "TVOD / AVOD — Walmart-owned", model: "Aggregator or distributor", desc: "Formerly Vudu, then Fandango at Home. Walmart-owned TVOD and AVOD platform with strong penetration in the U.S. Midwest and rural markets. Accessible via Bitmax, Quiver, and most distributors. TVOD rental/purchase revenue plus an AVOD library tier. Somewhat underrated reach for filmmakers targeting mainstream American audiences.", tagsLabel: "Access via", tags: ["Bitmax", "Quiver Digital", "Kinonation", "Most distributors"] },
+      { name: "YouTube", type: "AVOD / TVOD — Free with Ads + Pay-per-title", model: "Direct upload (AVOD) or aggregator (TVOD)", desc: "The largest video platform on earth, and the only major one with no gatekeeper at all on the ad-supported route — you can upload a feature yourself today. The paid side, YouTube Movies, runs through approved partners and aggregators. Revenue per view is low and reach is effectively unlimited. It is also the only platform where your trailer and your finished film can live in the same place.", tagsLabel: "Access via", tags: ["Direct upload (AVOD)", "Aggregator or partner (TVOD)"] },
+      { name: "Max", type: "SVOD — Subscription Streaming", model: "Distributor required", desc: "Warner Bros. Discovery's subscription service. Max does not take films from aggregators. Indie films arrive through a distributor who already holds a Max relationship, and acquisitions skew toward festival titles with a theatrical or awards profile.", tagsLabel: "Access via", tags: ["Distributor with a Max relationship"] },
+      { name: "Paramount+", type: "SVOD — Subscription Streaming", model: "Distributor required", desc: "Paramount's subscription platform, and the sister service to Pluto TV. Like Max, it licenses rather than accepting submissions, so a distributor deal is the realistic route. Worth knowing that a film can reach Pluto TV through an aggregator while Paramount+ itself stays closed.", tagsLabel: "Access via", tags: ["Distributor required"] },
     ],
   },
 
@@ -774,7 +776,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "Arthouse & Prestige",
     intro: "Curated streaming platforms for festival-caliber and critically recognized cinema. Highly selective — distributor relationships are typically required. Getting on these platforms signals credibility.",
     stats: [
-      { hi: "15", text: "platforms" },
+      { hi: "6", text: "platforms" },
       { text: "Curator-selected" },
       { text: "Festival pedigree typically required" },
     ],
@@ -830,7 +832,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "Documentary Platforms",
     intro: "Streaming platforms dedicated to nonfiction storytelling — from global SVOD services with millions of subscribers to niche documentary hubs with festival-grade curation and academic licensing pipelines.",
     stats: [
-      { hi: "9", text: "platforms" },
+      { hi: "7", text: "platforms" },
       { text: "Nonfiction specialists" },
       { text: "Some accept direct submissions" },
     ],
@@ -845,7 +847,6 @@ export const monetizationSub: Record<string, SubPage> = {
       { name: "Tënk", type: "SVOD — Auteur Docs (France-based)", model: "Direct submission or distributor", desc: "Tënk is a French-based curated documentary platform with high editorial standards. Focused on auteur documentary filmmaking — films that push the form as much as the content. Available internationally, with a growing English-language selection. Selective but filmmaker-friendly with transparent rights terms and a passionate audience of documentary enthusiasts.", tagsLabel: "Access via", tags: ["Direct submission", "French/European distributors"] },
       { name: "Waterbear", type: "AVOD — Nature & Environment Docs", model: "Direct submission (free)", desc: "Waterbear is a free streaming platform dedicated to nature, wildlife, and environmental documentary content. Unique business model — for every hour watched, the platform donates to environmental causes. Filmmakers can submit directly, making it highly accessible for docs with environmental themes. Global reach with a mission-driven audience.", tagsLabel: "Access via", tags: ["Direct submission (free to submit)"] },
       { name: "True Real", type: "FAST — Real Crime & True Story Docs", model: "Distributor", desc: "True Real is a FAST channel dedicated to true crime, real events, and investigative documentary content. Growing audience in the highly popular true crime genre. Access is primarily through distributors with true crime documentary content. A good FAST placement for crime and investigative docs looking to ride one of the most-watched genres on streaming.", tagsLabel: "Access via", tags: ["Documentary distributors", "Cineverse"] },
-      { name: "DOCU (Vimeo On Demand)", type: "TVOD / SVOD — Global Doc Distribution", model: "Direct — Vimeo on Demand", desc: "Vimeo's on-demand platform allows documentary filmmakers to sell or rent their films directly to global audiences with no intermediary. Filmmakers keep 90% of revenue. Not a curated platform — discoverability is low without independent promotion — but it's the most flexible and filmmaker-friendly direct TVOD option available with zero rights acquisition.", tagsLabel: "Access via", tags: ["Direct filmmaker upload", "No intermediary required"] },
     ],
   },
 
@@ -859,7 +860,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "LGBTQ+ Platforms",
     intro: "Streaming platforms dedicated to queer stories — from global FAST networks to niche SVODs focused on gay, lesbian, bisexual, trans, and nonbinary narratives. Many accept direct filmmaker submissions.",
     stats: [
-      { hi: "11", text: "platforms" },
+      { hi: "6", text: "platforms" },
       { text: "Many accept direct submissions" },
       { text: "Global LGBTQ+ audiences" },
     ],
@@ -913,7 +914,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "International Platforms",
     intro: "Region-specific and diaspora platforms serving global audiences — from Ukrainian cinema to Cambodian OTT, Bengali SVOD, Southeast Asian streaming, and world cinema discovery platforms. Many accept direct submissions.",
     stats: [
-      { hi: "10", text: "platforms" },
+      { hi: "6", text: "platforms" },
       { text: "Many accept direct submissions" },
       { text: "Global reach · Diaspora audiences" },
     ],
@@ -956,6 +957,36 @@ export const monetizationSub: Record<string, SubPage> = {
       { name: "Vimeo Staff Picks", type: "AVOD / Curator — Short & Indie Film", model: "Direct upload + editorial selection", desc: "Vimeo Staff Picks is the curator's selection on Vimeo — the world's most respected filmmaker video hosting community. Getting a Staff Pick brings immediate visibility to millions of creative industry professionals. Vimeo allows direct filmmaker uploads, but Staff Pick selection is editorial. Essential platform for establishing cinematic credibility and reaching other filmmakers and industry insiders.", tagsLabel: "Access via", tags: ["Direct upload (free)", "Staff Pick selection (editorial)"] },
       { name: "ALTER (Gunpowder & Sky)", type: "YouTube AVOD — Horror & Dark Genre Shorts", model: "Direct submission", desc: "ALTER is one of the largest horror and dark genre short film YouTube channels with 6M+ subscribers. Operated by Gunpowder & Sky, they curate and publish horror, sci-fi, and thriller shorts. High-impact distribution for genre shorts — millions of views are achievable. Revenue from YouTube ad-sharing. Direct submissions to ALTER's curatorial team accepted.", tagsLabel: "Access via", tags: ["Direct submission (Gunpowder & Sky)"] },
       { name: "DUST", type: "YouTube AVOD — Sci-Fi Shorts & Series", model: "Direct submission", desc: "DUST is the leading sci-fi short film YouTube channel and streaming platform with 5M+ YouTube subscribers. Operated by Gunpowder & Sky alongside ALTER. Exclusively science fiction — narrative, conceptual, and speculative sci-fi shorts and series. Filmmakers can submit sci-fi shorts directly. Massive sci-fi fan audience with active community engagement on each release.", tagsLabel: "Access via", tags: ["Direct submission (Gunpowder & Sky)", "DUST.tv"] },
+    ],
+  },
+
+  "vod/fast-channels": {
+    ...VOD,
+    canonical: "https://filmmakergenius.com/academy/vod/fast-channels",
+    groupTitle: "VOD Platforms",
+    groupPath: "/academy/vod",
+    catPill: "VOD · FAST Channels",
+    breadcrumbLabel: "FAST Channels",
+    title: "FAST Channels",
+    intro: "Free Ad-Supported Television. Channels built into the smart TV itself — you press a button on the remote and a channel is already playing. No subscription, no app to download, no search. Your film sits in a programmed schedule rather than a catalogue. Reach is large, revenue per viewer is small, and almost all of it is reachable through an aggregator rather than a distributor.",
+    stats: [
+      { hi: "9", text: "platforms" },
+      { text: "FAST · AVOD" },
+      { text: "Aggregator access in almost every case" },
+    ],
+    variant: "platform",
+    gridCols: 3,
+    itemsLabel: "Platforms in this category",
+    cards: [
+      { name: "Samsung TV Plus", type: "FAST — Free Scheduled Channels", model: "Aggregator or distributor", desc: "Samsung's FAST platform pre-installed on 100M+ Samsung TVs. Content is delivered as FAST channels rather than on-demand titles. Filmhub has direct access to Samsung TV Plus for its catalog. Content gets scheduled channel placement — rotation-based exposure rather than algorithmic discovery.", tagsLabel: "Access via", tags: ["Filmhub", "Cineverse", "Full-service distributors"] },
+      { name: "Xumo Play", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "A joint venture between Comcast and Charter, built into Xumo-powered televisions and set-top boxes and also available as an app. One of the larger US FAST services. Reached through aggregators rather than direct submission.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "LG Channels", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "Pre-installed on LG smart televisions worldwide. There is nothing to download — it is simply there when the television is switched on. Has an international footprint as well as a US one.", tagsLabel: "Access via", tags: ["Aggregator", "Filmhub (direct access)"] },
+      { name: "Vizio WatchFree+", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "Built into Vizio televisions, now owned by Walmart. US-focused. The Walmart acquisition has made it a more serious advertising platform than it was.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "Fawesome", type: "AVOD — Free with Ads", model: "Aggregator", desc: "Run by Future Today, who also operate several themed channels. Accepts a wide range of indie content and is one of the more reachable services for a first-time filmmaker. US and selected markets.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "DistroTV", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "Free channels with a strong international lineup. A lower barrier to entry than the television-manufacturer platforms.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "Local Now", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "Owned by Allen Media. Mixes local news and weather with entertainment channels. US only.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "Sling Freestream", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "DISH's free tier, available without a Sling subscription. US only.", tagsLabel: "Access via", tags: ["Aggregator"] },
+      { name: "TCLtv+", type: "FAST — Free Scheduled Channels", model: "Aggregator", desc: "Built into TCL televisions. US and selected markets. Smaller than the Samsung and LG equivalents, and growing.", tagsLabel: "Access via", tags: ["Aggregator"] },
     ],
   },
 };
