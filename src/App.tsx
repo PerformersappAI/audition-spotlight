@@ -26,6 +26,7 @@ import SceneAnalysis from "./pages/SceneAnalysis";
 import ScriptAnalysis from "./pages/ScriptAnalysis";
 import StoryboardingRoute from "./pages/StoryboardingRoute";
 import CallSheet from "./pages/CallSheet";
+import CallSheetTemplate from "./pages/CallSheetTemplate";
 import ScriptBreakdown from "./pages/ScriptBreakdown";
 import ReceiptsExpenses from "./pages/ReceiptsExpenses";
 import SetTranslator from "./pages/SetTranslator";
@@ -299,6 +300,7 @@ const AppContent = () => (
       <Route path="/storyboarding" element={<><ToolSeo path="/storyboarding" /><ToolGate><StoryboardingRoute /></ToolGate></>} />
       <Route path="/storyboarding/pricing" element={<Navigate to="/membership" replace />} />
       <Route path="/call-sheet" element={<><ToolSeo path="/call-sheet" /><ToolGate><CallSheet /></ToolGate></>} />
+      <Route path="/call-sheet-template" element={<CallSheetTemplate />} />
       <Route path="/script-breakdown" element={<><ToolSeo path="/script-breakdown" /><ToolGate><ScriptBreakdown /></ToolGate></>} />
       <Route path="/receipts-expenses" element={<><ToolSeo path="/receipts-expenses" /><ToolGate><ReceiptsExpenses /></ToolGate></>} />
       <Route path="/set-translator" element={<><ToolSeo path="/set-translator" /><ToolGate><SetTranslator /></ToolGate></>} />

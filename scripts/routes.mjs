@@ -25,6 +25,7 @@ const staticRoutes = [
   "/scene-analysis",
   "/storyboarding",
   "/call-sheet",
+  "/call-sheet-template",
   "/script-breakdown",
   "/receipts-expenses",
   "/set-translator",
