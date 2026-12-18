@@ -4065,6 +4065,87 @@ four-minute answer to the first question, which uses a third of the session.
 And agree one thing in advance: who steps in if somebody is asked something they
 should not answer on a stage.`,
   },
+  {
+    path: "/library/screenplay-title-page",
+    title: "Screenplay Title Page",
+    description: "Format a title page that reads as professional on first glance",
+    content: `### What a title page is
+
+A screenplay's title page is the first thing a reader sees, and the fastest signal of
+whether the script in their hands was written by someone who knows the form.
+
+It carries almost nothing: the title, who wrote it, and how to reach them. Everything
+about it is convention, and every departure from that convention is noticed.
+
+### Who uses it
+
+Screenwriters submitting a spec script. Anyone sending a screenplay to a competition,
+a producer, an agent or a festival.
+
+### What goes on it
+
+**The title.** Centred, in capitals, roughly a third of the way down the page.
+Underlining it is optional and common. Quotation marks around it are not — those read
+as an error.
+
+**The credit line.** Two blank lines below the title, centred: \`written by\`. Then two
+more blank lines, then the writer's name, also centred.
+
+If there are two writers, the convention is \`written by\` followed by both names joined
+with \`and\` on one line. An ampersand instead of the word \`and\` means a formal writing
+team; \`and\` means the writers worked separately. That distinction is real in
+professional credits, so use the one that reflects what happened.
+
+If the screenplay is adapted, the credit becomes \`screenplay by\` with the writer's
+name, and below it \`based on\` with the source and its author.
+
+**Contact details.** Bottom left or bottom right corner, in the same typeface and
+size. Name, phone, email. If you have representation, their details go here instead
+of yours.
+
+**Draft date and registration.** Optional, and usually bottom corner. A WGA
+registration number or copyright notice may be included, though many working writers
+leave both off a spec script because neither strengthens the submission and both take
+up space.
+
+### What does not go on it
+
+No images. No artwork, no mood board, no photograph, no logo.
+
+No tagline, and no synopsis.
+
+No unusual typeface. Twelve-point Courier, the same as the rest of the script.
+
+No draft number on a spec. "Fourth Draft" tells a reader the first three did not work.
+
+No page number. The title page is not numbered, and numbering begins on the first page
+of the script itself.
+
+And \`FADE IN:\` belongs on page one, not here.
+
+### The format underneath
+
+Twelve-point Courier, ten characters to the inch and six lines to the vertical inch,
+on US Letter paper. The left margin runs wider than an inch to allow for hole punches,
+with the script printed single-sided, three-hole punched and bound with two brass
+brads through the top and bottom holes.
+
+Those figures are the stable part of the standard. The title page layout above is
+long-settled industry convention rather than a published rule, so if a competition or
+a production company issues its own submission guidelines, follow theirs over this.
+
+### Why it matters more than it should
+
+A reader with sixty scripts to get through forms an opinion in the first two seconds,
+before a word of the writing.
+
+A title page with a stock photograph on it, or a tagline, or the title in Arial, tells
+that reader something about the writer before they reach page one. It is not fair and
+it is not about talent. It is simply what happens.
+
+Get it plain and get it right, and the page disappears, which is exactly what it is
+supposed to do.`,
+  },
 ];
 
 export const libraryDocPaths: string[] = libraryDocs.map((d) => d.path);

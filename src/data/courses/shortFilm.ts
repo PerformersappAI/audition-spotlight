@@ -641,9 +641,9 @@ export const shortFilm: Course = {
   level: "Beginner",
   chapterCount: "12 Chapters",
   readTime: "~95 min read",
-  pairsWithName: "Document Library",
-  pairsWithUrl: "/library",
-  pairsWithDesc: "Ninety-five blank production documents — fill them in online and download a PDF.",
+  pairsWithName: "Screenplay Title Page",
+  pairsWithUrl: "/library/screenplay-title-page",
+  pairsWithDesc: "The blank Screenplay Title Page from the Document Library — fill it in online and download a PDF.",
   seoTitle: "How to Write a Short Film: A Complete Screenwriting Course (Free) | Filmmaker Genius",
   seoDesc:
     "Learn how to write a short film from idea to final draft — free. A 12-chapter course on short-film ideas, structure, character, budget-smart writing, formatting, and rewriting, taught by a working filmmaker.",

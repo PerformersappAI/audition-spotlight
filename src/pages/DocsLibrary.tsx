@@ -53,6 +53,7 @@ const documentBundles = [
       { id: "7", title: "Rights Assignment Agreement", description: "Transfer intellectual property rights to the production entity", category: "development_rights", format: "PDF + Word", size: "Fillable", premium: true, route: "/library/rights-assignment-agreement" },
       { id: "8", title: "Shopping Agreement", description: "Allow a producer to shop a project to financiers or studios", category: "development_rights", format: "PDF + Word", size: "Fillable", premium: true, route: "/library/shopping-agreement" },
       { id: "9", title: "Non-Disclosure Agreement (NDA)", description: "Protect confidential project information during development", category: "development_rights", format: "PDF + Word", size: "Fillable", premium: true, route: "/library/non-disclosure-agreement" },
+      { id: "95", title: "Screenplay Title Page", description: "Format a title page that reads as professional on first glance", category: "development_rights", format: "PDF", size: "Fillable", premium: true, route: "/library/screenplay-title-page" },
     ]
   },
   {

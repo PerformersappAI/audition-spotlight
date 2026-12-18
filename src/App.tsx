@@ -134,6 +134,7 @@ import OneLineSchedule from "./pages/agreements/OneLineSchedule";
 import ShootingSchedule from "./pages/agreements/ShootingSchedule";
 import DayOutOfDays from "./pages/agreements/DayOutOfDays";
 import ShotList from "./pages/agreements/ShotList";
+import ScreenplayTitlePage from "./pages/agreements/ScreenplayTitlePage";
 import StoryboardTemplate from "./pages/agreements/StoryboardTemplate";
 import BudgetTopSheet from "./pages/agreements/BudgetTopSheet";
 import DetailedBudget from "./pages/agreements/DetailedBudget";
@@ -358,6 +359,7 @@ const AppContent = () => (
           <Route path="/library/shooting-schedule" element={<ShootingSchedule />} />
           <Route path="/library/day-out-of-days" element={<DayOutOfDays />} />
           <Route path="/library/shot-list" element={<ShotList />} />
+          <Route path="/library/screenplay-title-page" element={<ScreenplayTitlePage />} />
           <Route path="/library/storyboard-template" element={<StoryboardTemplate />} />
           <Route path="/library/budget-top-sheet" element={<BudgetTopSheet />} />
           <Route path="/library/detailed-budget" element={<DetailedBudget />} />
