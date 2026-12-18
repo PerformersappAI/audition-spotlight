@@ -2,6 +2,7 @@ import { Link, useParams, useLocation } from "react-router-dom";
 import Seo from "@/components/Seo";
 import { AcademyByline, academyJsonLd } from "@/lib/academyAuthor";
 import { monetizationSub, SubPage, SubCard } from "@/data/monetizationSub";
+import { getMonetizationCardPath } from "@/lib/monetizationLinks";
 
 interface Props {
   group: "aggregators" | "distributors" | "vod";
@@ -13,13 +14,19 @@ const groupHub: Record<string, { title: string; path: string }> = {
   vod: { title: "VOD Platforms", path: "/academy/vod" },
 };
 
-function Card({ card, variant, statLayout }: { card: SubCard; variant: SubPage["variant"]; statLayout?: "grid" | "column" }) {
+function Card({ card, variant, statLayout, currentPageKey }: { card: SubCard; variant: SubPage["variant"]; statLayout?: "grid" | "column"; currentPageKey: string }) {
+  const modelPath = card.model ? getMonetizationCardPath(card.model, currentPageKey) : undefined;
+
   return (
     <div className={variant === "platform" ? "msub-card platform" : "msub-card"}>
       {card.badge && <div className="msub-badge">{card.badge}</div>}
       <h2 className="msub-name">{card.name}</h2>
       <div className="msub-type">{card.type}</div>
-      {card.model && <div className="msub-model">{card.model}</div>}
+      {card.model && (modelPath ? (
+        <Link className="msub-model msub-internal-link" to={modelPath}>{card.model}</Link>
+      ) : (
+        <div className="msub-model">{card.model}</div>
+      ))}
       {card.stats && card.stats.length > 0 && (
         <div className={statLayout === "grid" ? "msub-statrow grid" : "msub-statrow"}>
           {card.stats.map((s, i) => (
@@ -36,9 +43,14 @@ function Card({ card, variant, statLayout }: { card: SubCard; variant: SubPage["
         <>
           {card.tagsLabel && <div className="msub-taglabel">{card.tagsLabel}</div>}
           <div className="msub-tags">
-            {card.tags.map((t, i) => (
-              <span className="msub-tag" key={i}>{t}</span>
-            ))}
+            {card.tags.map((t, i) => {
+              const tagPath = getMonetizationCardPath(t, currentPageKey);
+              return tagPath ? (
+                <Link className="msub-tag msub-internal-link" key={i} to={tagPath}>{t}</Link>
+              ) : (
+                <span className="msub-tag" key={i}>{t}</span>
+              );
+            })}
           </div>
         </>
       )}
@@ -51,7 +63,8 @@ export default function MonetizationSubPage({ group }: Props) {
   const location = useLocation();
   const canonical = `https://filmmakergenius.com${location.pathname.replace(/\/$/, "")}`;
   const hub = groupHub[group];
-  const entry: SubPage | undefined = slug ? monetizationSub[`${group}/${slug}`] : undefined;
+  const pageKey = `${group}/${slug}`;
+  const entry: SubPage | undefined = slug ? monetizationSub[pageKey] : undefined;
 
   if (!entry) {
     return (
@@ -110,6 +123,8 @@ export default function MonetizationSubPage({ group }: Props) {
         .msub-taglabel { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.3); margin-bottom: 8px; }
         .msub-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
         .msub-tag { font-size: 11px; color: rgba(255,255,255,0.45); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 3px 10px; border-radius: 9999px; }
+        .msub-internal-link { color: var(--ac); background: rgba(var(--ar),0.12); border-color: rgba(var(--ar),0.45); text-decoration: none; transition: color .2s, background .2s, border-color .2s; }
+        .msub-internal-link:hover { color: #fff; background: rgba(var(--ar),0.2); border-color: var(--ac); }
         .msub-grid[data-cols="2"] { grid-template-columns: repeat(2,1fr); }
         .msub-grid[data-cols="3"] { grid-template-columns: repeat(3,1fr); }
         .msub-grid[data-cols="4"] { grid-template-columns: repeat(4,1fr); }
@@ -157,7 +172,7 @@ export default function MonetizationSubPage({ group }: Props) {
 
         <div className="msub-grid" data-cols={entry.gridCols}>
           {entry.cards.map((card, i) => (
-            <Card key={i} card={card} variant={entry.variant} statLayout={entry.statLayout} />
+            <Card key={i} card={card} variant={entry.variant} statLayout={entry.statLayout} currentPageKey={pageKey} />
           ))}
         </div>
       </div>
