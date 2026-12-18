@@ -1,6 +1,7 @@
 import { useState } from "react";
 import jsPDF from "jspdf";
 import ToolTopBar from "@/components/ToolTopBar";
+import LibraryDocContent from "@/components/LibraryDocContent";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -249,6 +250,8 @@ const BackgroundExtraRelease = () => {
             Clear a background or extra performer's appearance for use in the production.
           </p>
         </div>
+
+        <LibraryDocContent />
 
         <section className="max-w-3xl mx-auto mb-10">
           <div className="grid md:grid-cols-2 md:divide-x divide-border gap-8 md:gap-0">
