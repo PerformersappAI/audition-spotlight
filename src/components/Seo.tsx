@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { fitDescription } from "@/lib/seoText";
 
 interface SeoProps {
   title: string;
@@ -22,8 +23,6 @@ const BRAND_SUFFIXES = [
   " — Filmmaker Genius",
 ];
 const TITLE_MAX = 60;
-const DESC_MAX = 160;
-const DESC_SOFT = 148;
 
 function normalizeTitle(raw: string): string {
   let t = (raw || "").trim();
@@ -50,15 +49,6 @@ function normalizeTitle(raw: string): string {
   return t;
 }
 
-function clampDescription(raw: string): string {
-  const d = (raw || "").trim();
-  if (d.length <= DESC_MAX) return d;
-  const slice = d.slice(0, DESC_SOFT);
-  const lastSpace = slice.lastIndexOf(" ");
-  const cut = lastSpace > 40 ? slice.slice(0, lastSpace) : slice;
-  return cut.replace(/[\s.,;:!?—-]+$/, "") + "…";
-}
-
 export default function Seo({
   title,
   description,
@@ -69,7 +59,7 @@ export default function Seo({
   schemaType = "WebPage",
 }: SeoProps) {
   const finalTitle = normalizeTitle(title);
-  const finalDesc = clampDescription(description);
+  const finalDesc = fitDescription(description);
   // Every page carries structured data: its own when given, otherwise a plain page node.
   const ldArray = jsonLd
     ? Array.isArray(jsonLd) ? jsonLd : [jsonLd]

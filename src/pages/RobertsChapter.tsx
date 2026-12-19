@@ -38,7 +38,7 @@ const RobertsChapter = () => {
     );
   }
 
-  const { seoTitle, category, number, title, intro, bodyHtml, cta, prev, next } =
+  const { seoTitle, seoDesc, category, number, title, intro, bodyHtml, cta, prev, next } =
     chapter;
 
   return (
@@ -51,7 +51,7 @@ const RobertsChapter = () => {
     >
       <Seo
         title={seoTitle}
-        description={intro.replace(/<[^>]+>/g, "").slice(0, 160)}
+        description={seoDesc ?? intro.replace(/<[^>]+>/g, "")}
         canonical={canonical}
         jsonLd={academyJsonLd({
           type: "Article",

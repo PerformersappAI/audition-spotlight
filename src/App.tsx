@@ -511,7 +511,7 @@ const AppContent = () => (
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/academy" element={<Academy />} />
           <Route path="/academy/education" element={<EducationModules />} />
-          <Route path="/academy/education-modules" element={<EducationModules />} />
+          <Route path="/academy/education-modules" element={<Navigate to="/academy/education" replace />} />
           <Route path="/academy/roberts-filmmaking" element={<RobertsFilmmaking />} />
           <Route path="/academy/roberts-filmmaking/:chapterId" element={<RobertsChapter />} />
           <Route path="/academy/aggregators" element={<MonetizationHub hubKey="aggregators" />} />

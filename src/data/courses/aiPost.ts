@@ -12,7 +12,7 @@ const chapters: CourseChapter[] = [
     kicker: "Foundations",
     dek: `While everyone argues about text-to-video, the real AI revolution has been happening quietly in the edit bay. Here's the post pipeline mapped end to end — where AI genuinely saves you days, and the one place it can't follow you.`,
     seoTitle: "AI Post-Production: What Actually Changes in the Edit | Filmmaker Genius",
-    seoDesc: "AI post-production explained by a working filmmaker — where AI actually saves days in the edit pipeline (transcription, selects, cleanup, first-pass color, captions) and the one thing it never touches: the rhythm of the cut. Chapter 1 of AI in Post-Production.",
+    seoDesc: "AI post-production explained — where AI saves days in the edit, from transcription to captions, and the one thing it never touches: the rhythm of the cut.",
     body: `<p>The loud half of the AI conversation is about generation — footage from prompts, actors who don't exist, the end of cameras. The quiet half is where the actual money is: <strong>post-production</strong>. Nobody makes a keynote out of auto-transcription. But I've never once had a generated clip save my week, and transcription has saved dozens of them. Post is where AI stopped being a demo and started being a coworker.</p>
 
 <p>This course is about that quiet half. And I want to plant the thesis in chapter one, because everything else hangs off it: <strong>AI in post doesn't cut your film — it kills the drudge work around the cut.</strong> The logging, the syncing, the searching, the first-pass grunt labor that used to eat the first two weeks of every edit. The taste — what stays, what goes, how long a shot breathes — stays exactly where it's always been. With you.</p>
@@ -168,7 +168,7 @@ const chapters: CourseChapter[] = [
     kicker: "Foundations",
     dek: `Every AI decision in the edit comes down to one question: is this labor or judgment? Labor gets automated without guilt. Judgment never leaves your chair. Here's the line, drawn as precisely as I can draw it.`,
     seoTitle: "AI Editing vs Human Editing: The Taste Rule | Filmmaker Genius",
-    seoDesc: "Where automation ends and judgment begins in the edit — what to hand to AI (transcription, sync, logging, technical fixes) and what to never hand over (performance, pace, the pause, the ending). Chapter 4 of AI in Post-Production.",
+    seoDesc: "Where automation ends and judgment begins in the edit — what to hand to AI, from transcription to technical fixes, and what never to hand over.",
     body: `<p>Somewhere in the middle of every conversation about AI editing, someone asks the real question: "Okay, but where's the line?" Here's mine, and it's the spine of this entire course. Every task in post is either <strong>labor</strong> or <strong>judgment</strong>. Labor is anything where a correct answer exists: is this clip in sync, what words were spoken, does this shot match that shot's exposure. Judgment is anything where the answer depends on what the film is trying to make someone feel. Labor gets automated the moment a tool can do it. Judgment never gets handed over — not because of principle, but because the tools are genuinely bad at it, and I'll show you why.</p>
 
 <p>The taste rule sounds obvious written down. In practice, the tools blur it constantly — an assembly assist that also trims your pauses, a "smart cut" that decides pacing for you. So let's draw the line item by item.</p>

@@ -565,7 +565,7 @@ export const nonActors: Course = {
   pairsWithUrl: "/library/personal-release",
   pairsWithDesc: "The blank Personal Release from the Document Library — fill it in online and download a PDF.",
   seoTitle: "Directing Non-Actors: Casting & Directing Real People",
-  seoDesc: "A working filmmaker's guide to non-actors — why directors use them, the neorealist tradition, street casting, and how to direct untrained people to a natural, truthful performance. 12 free chapters.",
+  seoDesc: "A filmmaker's guide to non-actors — why directors use them, the neorealist tradition, street casting, and directing untrained people to truthful performances.",
   learn: [
     "Why directors use non-actors, and the neorealist tradition that pioneered it",
     "The honest trade-offs between non-actors and trained professionals — and when to use each",

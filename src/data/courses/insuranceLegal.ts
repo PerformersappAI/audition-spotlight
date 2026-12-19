@@ -876,7 +876,7 @@ export const insuranceLegal: Course = {
       kicker: "Putting It to Work",
       dek: `The finale: the insurance and legal mistakes that quietly sink productions — and how to dodge every one. Almost all of them are cheap to prevent and catastrophic to fix later. Avoid these and your film will be protected, your finances safe, and your worst day survivable.`,
       seoTitle: "Film Insurance & Legal Tips: Mistakes to Avoid | Filmmaker Genius",
-      seoDesc: "Film insurance and legal tips — the mistakes that sink productions (no coverage, no entity, no contracts, misclassified crew, un-cleared content) and how to avoid every one. Chapter 12 of Insurance & Legal Basics.",
+      seoDesc: "Film insurance and legal tips — the mistakes that sink productions, from no coverage to misclassified crew, and how to avoid every one.",
       body: `<p>You've come the whole way — from the three pillars to filing a claim on the worst day. This last chapter gathers the <strong>insurance and legal tips</strong> that keep a production protected, framed as the mistakes to avoid. The theme of the entire course in one line: nearly every one of these is <em>cheap to prevent and ruinously expensive to fix after the fact</em>. Dodge them and your film will be insured, your personal finances shielded, and even a disaster will be survivable.</p>
 
     <h2>The mistakes that sink productions</h2>

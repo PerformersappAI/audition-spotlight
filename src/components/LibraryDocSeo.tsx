@@ -27,10 +27,20 @@ export default function LibraryDocSeo() {
   const doc = libraryDocs.find((d) => d.path === path);
   if (!doc) return null;
 
+  // The fullest wording that fits in 160 characters, so nothing is ever cut off.
+  const name = doc.title.replace(/\s*\(template\)$/i, "");
+  const description =
+    [
+      `${doc.description}. Free fillable ${name} template — edit online and download a professional PDF.`,
+      `${doc.description}. Free fillable ${name} template — edit online and download a PDF.`,
+      `${doc.description}. Free fillable ${name} template with PDF download.`,
+      `${doc.description}. Free fillable template with PDF download.`,
+    ].find((d) => d.length <= 160) ?? doc.description;
+
   return (
     <Seo
       title={`${doc.title} Template | Filmmaker Genius`}
-      description={`${doc.description}. Free fillable ${doc.title} template — edit online and download a professional PDF.`}
+      description={description}
       canonical={`${BASE}${doc.path}`}
       type="article"
       jsonLd={{

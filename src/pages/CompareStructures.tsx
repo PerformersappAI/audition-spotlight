@@ -113,7 +113,7 @@ export default function CompareStructures() {
     <>
       <Seo
         title="Compare All Four | Movie in a Box | Filmmaker Genius"
-        description="The same story through every lens."
+        description="Compare four story structures side by side: three-act, Save the Cat, the Hero's Journey and the Story Circle, each shown through a well-known film."
         canonical="https://filmmakergenius.com/movie-in-a-box/compare"
         type="website"
       />

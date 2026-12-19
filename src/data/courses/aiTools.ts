@@ -202,7 +202,7 @@ export const aiTools: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       seoTitle: "AI Filmmaking Ethics: Copyright, Consent & Disclosure | Filmmaker Genius",
-      seoDesc: "The ethics and rights questions every AI filmmaker has to answer — why purely AI-generated material generally can't be copyrighted, what union consent rules mean for digital replicas and AI voices, and how to handle festival disclosure honestly. Chapter 4 of AI Tools for Filmmakers.",
+      seoDesc: "The ethics and rights questions every AI filmmaker has to answer — copyright in AI-generated work, union consent for digital replicas, and festival disclosure.",
       dek: `Before we touch a single generator, we deal with the part nobody puts in the launch video: who owns what AI makes, whose consent you need, and what you owe your collaborators and your audience. Get this chapter wrong and no tool in the course can save you.`,
       body: `
     <p>This is the chapter I'd teach first if I could only teach one. The tools will change under our feet — half the products in this course will have new names in two years — but the questions in this chapter don't change: who owns it, who consented to it, and who deserves to know. Every AI decision on a film runs through those three, and I want them installed in your head before you generate your first frame.</p>

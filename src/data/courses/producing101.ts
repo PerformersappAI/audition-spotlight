@@ -193,7 +193,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "core",
     kicker: "Core Craft",
     seoTitle: "The Line Producer & UPM: Who Runs the Physical Production | Filmmaker Genius",
-    seoDesc: "The line producer and unit production manager (UPM) explained — the operational bosses who build the budget and schedule and run a film's physical production day to day. Chapter 5 of The Producer's Job on Set.",
+    seoDesc: "The line producer and unit production manager (UPM) explained — the people who build the budget and schedule and run physical production day to day.",
     dek: `If the producer is the captain, the line producer is the chief engineer — the one who actually keeps the ship running. This is the most operational, least glamorous, and arguably most essential producing role. Understand it and you understand how a film's money and machinery are really managed.`,
     body: `
     <p>The lead producer (Chapter 1) sets the vision for how the film gets made and owns the big relationships and the money. But someone has to translate all that into the granular, practical machinery of an actual production — the exact budget, the day-by-day schedule, the crew deals, the equipment orders, the paperwork. That someone is the <strong>line producer</strong>, supported by the <strong>unit production manager (UPM)</strong>. If the producer decides the film <em>gets made</em>, the line producer figures out <em>exactly how</em> and then runs it. On a big film these are distinct senior roles; on your indie short, you are your own line producer, and understanding the job is understanding the actual mechanics of getting a film shot.</p>
@@ -379,7 +379,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "apply",
     kicker: "Putting It to Work",
     seoTitle: "Communication & Leadership on a Film Set | Filmmaker Genius",
-    seoDesc: "Film set leadership for producers — clear communication, setting the tone, leading without a title, and being the calm, trusted center that holds a shoot together. Chapter 9 of The Producer's Job on Set.",
+    seoDesc: "Film set leadership for producers — clear communication, setting the tone, leading without a title, and being the calm center that holds a shoot together.",
     dek: `A producer's authority doesn't come from a title — nobody on set reports to "producer" the way they report to the AD. It comes from how you communicate and how you carry yourself. The producers people follow are the ones who are clear, calm, and trusted. That's leadership, and on a set it's earned, not assigned.`,
     body: `
     <p>Everything the producer does — solving problems, guarding the schedule, managing people — flows through two channels: how you <em>communicate</em> and how you <em>lead</em>. A film set is a temporary organization of dozens of people who often haven't worked together, doing complex, high-pressure work against the clock. Whether that machine runs smoothly or seizes up comes down largely to the clarity of information moving through it and the steadiness of the person at the center. The producer is usually that person, and neither skill requires a loud personality — the quietest producer on set can be its most trusted leader.</p>

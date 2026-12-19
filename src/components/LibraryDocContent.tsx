@@ -1,6 +1,7 @@
 import ReactMarkdown from "react-markdown";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { libraryDocs } from "@/data/libraryDocs";
+import { libraryToolLinks } from "@/data/libraryToolLinks";
 
 export default function LibraryDocContent() {
   const { pathname } = useLocation();
@@ -8,6 +9,7 @@ export default function LibraryDocContent() {
   const doc = libraryDocs.find((entry) => entry.path === path);
 
   if (!doc?.content) return null;
+  const toolLink = libraryToolLinks[path];
 
   return (
     <section className="max-w-3xl mx-auto mb-10">
@@ -27,6 +29,19 @@ export default function LibraryDocContent() {
         >
           {doc.content}
         </ReactMarkdown>
+        {toolLink && (
+          <p className="text-sm text-muted-foreground leading-relaxed pt-4">
+            {toolLink.map((part, i) =>
+              typeof part === "string" ? (
+                part
+              ) : (
+                <Link key={i} to={part.to} className="text-foreground underline underline-offset-4">
+                  {part.label}
+                </Link>
+              ),
+            )}
+          </p>
+        )}
       </div>
     </section>
   );

@@ -151,7 +151,7 @@ export const producingShort: Course = {
       dek: `Your budget's three columns gave you a gap number. This chapter is about closing it — the three honest ways money actually reaches a short film, and why the least glamorous one funds the most films.`,
       seoTitle: "Short Film Grants & Funding: How to Pay for Your Short | Filmmaker Genius",
       seoDesc:
-        "Film grants for short films, crowdfunding, and the honest math on self-funding — how to actually pay for a short film, where the money really comes from, and how to win a grant. Chapter 3 of Producing the Short Film.",
+        "Film grants for short films, crowdfunding, and the honest math on self-funding — how to pay for a short film and how to win a grant.",
       body: `
     <p>Money for a short film comes from exactly three places, and it's worth being blunt about them before you fall in love with the wrong one: <strong>your own pocket, other people's money, and the crowd.</strong> Most first shorts are funded mostly by the first, a little by the third, and — despite what every "how to get film grants" article implies — almost never by the second. That's not a warning to skip grants. It's a warning not to <em>wait</em> on them.</p>
 
@@ -596,7 +596,7 @@ export const producingShort: Course = {
       dek: `A short film is rarely the destination. It's the calling card. Here's what to do after your short film is finished and seen — how to turn one completed project into a reel, relationships, and the momentum that carries you to something bigger.`,
       seoTitle: "What to Do After Your Short Film: The Short as a Career Move | Filmmaker Genius",
       seoDesc:
-        "What to do after your short film — turning a finished short into momentum: your reel and calling card, the relationships you built, and the leap to your next, bigger project. The final chapter of Producing the Short Film.",
+        "What to do after your short film — turning a finished short into momentum: your reel, the relationships you built, and the leap to a bigger project.",
       body: `
     <p>Here's the reframe that this whole course has been building toward: <strong>a short film almost never pays for itself, and that was never the point.</strong> You didn't spend those months to make money on a ten-minute film. You made it to <em>prove you can make one</em> — to yourself and to everyone who might work with you next. A finished, festival-run, publicly-seen short is a piece of evidence, and evidence is what a filmmaking career is built on. So the last skill in producing a short is the one people forget: cashing it in.</p>
 

@@ -224,7 +224,7 @@ export const casting: Course = {
       kicker: "Foundations",
       dek: `You know exactly who you're looking for — now you have to find them. Actors come from more places than most first-time filmmakers realize, and the goal at this stage is simple: cast a wide net, so the right person is somewhere in your pile.`,
       seoTitle: "How to Find Actors for Your Film: Every Source | Filmmaker Genius",
-      seoDesc: "How to find actors for your film — breakdown services, casting sites, agents, drama schools, theater, and social media, plus how to source a wide, strong field for every role. Chapter 4 of The Casting Process.",
+      seoDesc: "How to find actors for your film — breakdown services, casting sites, agents, drama schools, theater and social media, and a strong field for every role.",
       body: `
     <p>With your breakdowns ready, the search begins — and this is where the funnel gets its width. The single biggest predictor of good casting is a <em>deep, strong field</em> to choose from: the right actor can't be picked if they never submitted. So the goal now is reach. Let's map out <strong>how to find actors for your film</strong>, from the industry-standard channels to the scrappy indie routes.</p>
 
@@ -359,7 +359,7 @@ export const casting: Course = {
       kicker: "Core Craft",
       dek: `The audition is the heart of casting — and here's the secret nobody tells first-time directors: it's your job to make the actor good, not to watch them fail. A well-run audition creates the safety and focus that let real talent show up.`,
       seoTitle: "How to Run an Audition That Gets an Actor's Best Work | Filmmaker Genius",
-      seoDesc: "How to run an audition — setting up the room or session, reading with actors, giving direction and an adjustment (redirect), and creating the safe, focused space that reveals real talent. Chapter 6 of The Casting Process.",
+      seoDesc: "How to run an audition — setting up the room, reading with actors, giving direction and an adjustment, and creating a safe, focused space for real talent.",
       body: `
     <p>Now the funnel narrows. The audition is where you see actors actually perform your material — and how well you run it directly determines the quality of what you see. Here's the reframe that changes everything: <strong>the audition isn't a test the actor passes or fails; it's a collaboration you host.</strong> Your job is to create the conditions where an actor can do their best work, then watch closely. Learn <strong>how to run an audition</strong> well and you'll see talent that a badly-run room would have hidden.</p>
 

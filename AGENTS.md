@@ -4,3 +4,5 @@
 - The build pre-renders with `src/AppRoutes.eager.tsx`, a second hand-kept route list: every public route added to `src/App.tsx` must be added there too, or crawlers receive the Not Found page (guarded by `src/lib/prerenderRoutes.test.ts`).
 - Account-only and admin addresses live in `src/lib/privateRoutes.ts`; they prerender as a noindex shell and `scripts/prerender.mjs` leaves any noindex page out of the sitemap — so private pages never serve the homepage HTML or get listed.
 - `npm run site-audit` (`scripts/site-audit.mjs`) measures the prerendered HTML into `audit/`; it builds privately and is not part of `npm run build`.
+- Old addresses that forward elsewhere live in `src/lib/redirects.ts`; `scripts/prerender.mjs` writes a static forwarding page for each (noindex, canonical on the destination, not in the sitemap) and `src/App.tsx` keeps the matching `<Navigate>` — the host cannot send server redirects.
+- Meta descriptions pass through `fitDescription` in `src/lib/seoText.ts` (sentence, then list-item, then word boundary); never append "…" or slice description text by character count.

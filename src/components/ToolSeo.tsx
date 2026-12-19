@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Seo from "@/components/Seo";
 import { toolSeo } from "@/data/toolSeo";
 
@@ -24,6 +25,19 @@ export function ToolLead({ path }: { path: string }) {
   return (
     <div className="mx-auto w-full max-w-3xl px-6 pt-6">
       <p className="text-sm leading-relaxed text-muted-foreground">{entry.lead}</p>
+      {entry.related && (
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          {entry.related.map((part, i) =>
+            typeof part === "string" ? (
+              part
+            ) : (
+              <Link key={i} to={part.to} className="text-foreground underline underline-offset-4">
+                {part.label}
+              </Link>
+            ),
+          )}
+        </p>
+      )}
     </div>
   );
 }

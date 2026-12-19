@@ -12,6 +12,8 @@ export interface ChapterCTA {
 
 export interface RobertsChapter {
   seoTitle: string;
+  /** Written search description (70–160 characters). Falls back to the intro when absent. */
+  seoDesc?: string;
   canonical: string;
   category: string;
   number: number;
@@ -31,6 +33,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-develop-a-film-idea",
     category: "Development",
     number: 1,
+    seoDesc: "Almost nobody has the right idea — the one worth two years of your life. How to develop a film idea, test it, and know the difference.",
     title: "The Idea",
     intro: `Everybody has ideas. Almost nobody has the <em>right</em> idea — the one worth two years of your life and every dollar you can scrape together. This chapter is about how to develop a film idea, test it, and know the difference.`,
     cta: {
@@ -85,6 +88,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-development-process",
     category: "Development",
     number: 2,
+    seoDesc: "Development is the unglamorous, decisive stretch where a one-line concept becomes a script someone could actually shoot — and where most filmmakers give up.",
     title: "Development",
     intro: `An idea becomes a movie on the page first. Development is the unglamorous, decisive stretch where you turn a one-line concept into a script someone could actually shoot — and where most filmmakers quietly give up.`,
     cta: {
@@ -161,6 +165,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-produce-your-own-film",
     category: "Producing",
     number: 3,
+    seoDesc: "The director makes the movie good. The producer makes the movie happen. On most indie films that's one person, and the second job is harder than anyone says.",
     title: "Producing Your Own Film",
     intro: `The director makes the movie good. The producer makes the movie <em>happen</em>. On most indie films that's the same person — you — and nobody tells you how hard that second job really is.`,
     cta: {
@@ -216,6 +221,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-budget-a-film",
     category: "Producing",
     number: 4,
+    seoDesc: "A budget isn't a wish list or a guess. It's the most honest document in your production — the one that decides whether your movie actually gets finished.",
     title: "Budgeting",
     intro: `A budget isn't a wish list and it isn't a guess. It's the most honest document in your production — the one that decides, line by line, whether your movie actually gets finished.`,
     cta: {
@@ -300,6 +306,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-hire-a-film-crew",
     category: "Pre-Production",
     number: 5,
+    seoDesc: "Movies are made by the teams a director assembles. The crew you build is the film you get, so this decision matters as much as casting your lead.",
     title: "Assembling Your Crew",
     intro: `Movies aren't made by directors. They're made by teams the director assembled. The crew you build <em>is</em> the film you get — so this decision matters as much as casting your lead.`,
     cta: {
@@ -351,7 +358,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       <div class="tool-cta-name">Crew Hire</div>
       <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
     </div>
-    <a href="../FilmmakerGenius_CrewHire.html" class="tool-cta-btn">Open Crew Hire →</a>
+    <a href="https://filmmakergenius.com/crew-hire" target="_blank" class="tool-cta-btn">Open Crew Hire →</a>
   </div>
 </div>`,
   },
@@ -362,6 +369,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-pre-production",
     category: "Pre-Production",
     number: 6,
+    seoDesc: "A problem solved before the camera rolls costs an afternoon. The same problem on set costs a small fortune. Pre-production is where the movie is really won.",
     title: "Pre-Production",
     intro: `Every problem you solve before the camera rolls costs you an afternoon. Every problem you solve on set costs you a small fortune. Pre-production is where the movie is really won.`,
     cta: {
@@ -427,6 +435,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-direct-a-film",
     category: "Production",
     number: 7,
+    seoDesc: "Directing isn't yelling \"action\". It's holding a clear vision in your head and making a thousand small decisions that keep everyone moving toward it.",
     title: "Directing",
     intro: `Directing isn't yelling "action" and looking through a monitor. It's holding a clear vision in your head and making a thousand small decisions that keep everyone moving toward it.`,
     cta: {
@@ -475,6 +484,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/working-with-actors",
     category: "Production",
     number: 8,
+    seoDesc: "From the actor's side of the camera: what actors actually need from a director. Great performances aren't pulled out of actors. They're set free.",
     title: "Working With Actors",
     intro: `I've spent my career on the actor's side of the camera. So let me let you in on what we actually need from a director — because great performances aren't pulled out of actors. They're set free.`,
     cta: {
@@ -539,6 +549,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/camera-shots-in-filmmaking",
     category: "Production",
     number: 9,
+    seoDesc: "The camera doesn't just record your story — it tells it. Light, lens, frame, and movement are a language that makes a small movie look like a big one.",
     title: "Cinematography & Visual Language",
     intro: `The camera doesn't just record your story — it tells it. Light, lens, frame, and movement are a language, and learning to speak it is how a small movie looks like a big one.`,
     cta: {
@@ -603,6 +614,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-production-process",
     category: "Production",
     number: 10,
+    seoDesc: "The shoot is where months of planning collide with reality. The films that get finished are run by people who stay calm and make their day.",
     title: "Production",
     intro: `This is the shoot — where months of planning collide with reality, the clock never stops, and the films that get finished are the ones run by people who stay calm and make their day.`,
     cta: {
@@ -715,7 +727,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       <div class="tool-cta-name">Recut</div>
       <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
     </div>
-    <a href="../FilmmakerGenius_Recut.html" class="tool-cta-btn">Open Recut →</a>
+    <a href="https://filmmakergenius.com/recut" target="_blank" class="tool-cta-btn">Open Recut →</a>
   </div>
 </div>`,
   },
@@ -726,6 +738,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-submit-to-film-festivals",
     category: "Distribution",
     number: 12,
+    seoDesc: "Festivals are where indie films find their first audiences, press, and buyers. But the circuit eats money, so you go in with a strategy, not a credit card.",
     title: "Film Festivals",
     intro: `Festivals are where indie films find their first audiences, their press, their buyers, and sometimes their whole future. But the circuit eats money — so you go in with a strategy, not a credit card.`,
     cta: {
@@ -786,6 +799,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-aggregators",
     category: "Distribution",
     number: 13,
+    seoDesc: "Two doors stand between your finished film and the platforms where audiences watch. Pick the wrong one and you can lose control of your movie for fifteen years.",
     title: "Aggregators & Distributors",
     intro: `There are exactly two doors between your finished film and the platforms where audiences watch. Walk through the wrong one and you can lose control of your movie for fifteen years. Here's how to choose.`,
     cta: {
@@ -858,6 +872,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/vod-distribution",
     category: "Distribution",
     number: 14,
+    seoDesc: "Netflix, Tubi, Apple TV, Pluto, Amazon — they make money in completely different ways. Knowing the difference decides where your film belongs and how it earns.",
     title: "VOD & Streaming",
     intro: `Netflix, Tubi, Apple TV, Pluto, Amazon — they all sound like one thing, but they make money in completely different ways. Understanding the difference is how you decide where your film belongs and how it earns.`,
     cta: {
@@ -923,6 +938,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-market-your-movie",
     category: "Marketing",
     number: 15,
+    seoDesc: "A film nobody knows about is a film nobody watches. The best movie in the world fails if it stays a secret, and on an indie film, marketing it is your job.",
     title: "Marketing Your Film",
     intro: `A film nobody knows about is a film nobody watches. The best movie in the world fails if it stays a secret — and on an indie film, making sure it doesn't is your job.`,
     cta: {
@@ -973,6 +989,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-build-a-filmmaking-career",
     category: "The Business",
     number: 16,
+    seoDesc: "One film makes you someone who made a film. A career is built on what you do next, who you build it with, and the staying power to keep going.",
     title: "Building a Career",
     intro: `One film makes you someone who made a film. A <em>career</em> is built on what you do next, who you build it with, and whether you have the staying power to keep going when most people quit.`,
     cta: {
@@ -1018,6 +1035,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
       "https://filmmakergenius.com/academy/how-to-make-a-movie/sustaining-a-filmmaking-career",
     category: "The Business",
     number: 17,
+    seoDesc: "Most people who start don't last, and not for lack of talent. Staying in the game for decades is its own skill, and this final chapter is about it.",
     title: "The Long Game",
     intro: `Most people who start don't last — not because they lacked talent, but because they ran out of money, momentum, or hope. Staying in the game for decades is its own skill, and it's the one this final chapter is about.`,
     cta: {

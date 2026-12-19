@@ -11,7 +11,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "foundations",
     kicker: "Foundations",
     seoTitle: "What Delivery Actually Means: How to Make a DCP | Filmmaker Genius",
-    seoDesc: "How to make a DCP and deliver a film starts with understanding what 'delivery' means — handing your finished film over in the exact format the destination demands, or getting rejected. A working filmmaker's guide. Chapter 1 of DCP & Delivery.",
+    seoDesc: "How to make a DCP starts with what 'delivery' means — handing your finished film over in the exact format the destination demands, or getting rejected.",
     dek: `You spent months finishing your film. Now comes a step nobody warns you about: handing it over in the precise technical format the festival, platform, or distributor demands. Get it wrong and your masterpiece bounces at the door. Delivery is the unglamorous last mile that decides whether your film is ever seen.`,
     body: `
     <p>Every guide to making a film ends when the film is done. But "done" isn't the finish line — <strong>delivery is</strong>, and it's the step that quietly kills more indie films' chances than any creative problem. Here's the reality: a festival, a streaming platform, a broadcaster, or a distributor doesn't want "your film." They want your film in an <em>exact</em> technical package — a specific format, resolution, frame rate, codec, audio configuration, with specific accompanying files — and if you hand them anything else, they reject it, or at best send it back with a list of fixes while your deadline burns. This isn't bureaucracy for its own sake; their playback systems and pipelines physically require these formats to work. So the mindset shift for this whole course is that <strong>delivery is a technical translation problem, not a creative one</strong>: your job is to take your beautiful finished film and repackage it into whatever precise shape each destination requires. It's unglamorous, it's fiddly, and it's absolutely essential — because a film nobody can play is a film nobody sees.</p>
@@ -236,7 +236,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "core",
     kicker: "Core Craft",
     seoTitle: "Making a DCP on a Budget: How to Create a DCP | Filmmaker Genius",
-    seoDesc: "How to create a DCP for free — a step-by-step guide to turning your master into a cinema-ready Digital Cinema Package with DCP-o-matic, without paying a post house. A working filmmaker's guide. Chapter 6 of DCP & Delivery.",
+    seoDesc: "How to create a DCP for free — a step-by-step guide to turning your master into a cinema-ready Digital Cinema Package with DCP-o-matic.",
     dek: `Post houses charge hundreds or thousands to make a DCP. You can make one yourself, for free, on your own laptop. This chapter walks through the process with the tool the indie world relies on — so the next time a cinema festival asks for a DCP, you just make it.`,
     body: `
     <p>For years, "you need a DCP" was code for "you need to pay a post facility," and the cost — often several hundred to a couple thousand dollars per version — put cinema and festival screenings out of reach for a lot of indies. That barrier is gone. Free, open-source software now lets you convert your master into a fully valid, cinema-playable DCP on your own computer, and the standard tool the indie world uses is <strong>DCP-o-matic</strong> — free, cross-platform, actively maintained, and genuinely capable of producing DCPs that play in real cinemas. Making a DCP with it isn't difficult; it's mostly a matter of feeding it your correct master and setting a handful of parameters properly, then letting it churn. This chapter walks the process at a level that demystifies it. (It's not a click-by-click manual — the software changes and has good documentation — but a map of what you're doing and the choices that matter, so you approach it with confidence instead of dread.)</p>
@@ -372,7 +372,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "apply",
     kicker: "Putting It to Work",
     seoTitle: "Festival Delivery: What Film Festivals Actually Want | Filmmaker Genius",
-    seoDesc: "Film festival delivery explained — screeners for selection, DCPs for screening, deadlines, and the deliverables festivals actually ask for, so your acceptance doesn't fall apart at the finish. A working filmmaker's guide. Chapter 9 of DCP & Delivery.",
+    seoDesc: "Film festival delivery explained — screeners for selection, DCPs for screening, deadlines, and the deliverables festivals actually ask for.",
     dek: `Festivals are where most indie films start their public life, and they have a two-stage delivery flow: a screener to get selected, then a screening copy (often a DCP) once you're in. Understand both stages and their strict deadlines, and an acceptance won't turn into a scramble.`,
     body: `
     <p>Festival delivery happens in two distinct stages, and confusing them is a common source of stress. Stage one is <strong>the screener</strong>: the file the festival's programmers watch to decide whether to accept your film. This is usually a compressed streaming link (Vimeo, a festival platform, or a submission site's player) or occasionally a downloadable file — it just needs to look and sound good enough to judge the film, not be broadcast-perfect. Stage two, which only happens if you're <em>selected</em>, is <strong>the screening copy</strong>: the actual file that plays for the audience at the festival, which for cinema-based festivals is very often a DCP, and for others might be a high-quality file (ProRes) or Blu-ray. The key insight is that these are different deliverables with different specs and timelines — the screener is for selection and is forgiving; the screening copy is for the audience and is strict — and each festival tells you exactly what it wants at each stage. Get organized around this two-stage flow and festival delivery becomes predictable instead of panicky.</p>
@@ -561,7 +561,7 @@ export const dcpDelivery: Course = {
   pairsWithUrl: "/library/deliverables-checklist",
   pairsWithDesc: "The blank Deliverables Checklist from the Document Library — fill it in online and download a PDF.",
   seoTitle: "DCP & Delivery Formats — Filmmaker Genius Academy",
-  seoDesc: "How to make a DCP and deliver your finished film — a working filmmaker's 12-chapter course on masters, codecs, DCPs, subtitles, and festival, streaming, and broadcast deliverables. Get your film accepted, not rejected.",
+  seoDesc: "How to make a DCP and deliver your finished film — a 12-chapter course on masters, codecs, DCPs, subtitles, and festival, streaming and broadcast deliverables.",
   learn: [
     "Understand masters, codecs, and containers so you export the right file every time",
     "Make and test a DCP for cinema and festival screenings on a budget",

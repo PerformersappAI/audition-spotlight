@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { pathToFileURL } from "node:url";
-import { routes } from "./routes.mjs";
+import { routes, redirects } from "./routes.mjs";
 
 const DIST = resolve("dist");
 const SERVER = resolve("dist-server");
@@ -79,6 +79,32 @@ for (const route of allRoutes) {
     failed.push(route);
   }
 }
+
+// Old addresses: a static page that forwards straight to the destination. It is noindex,
+// its canonical is the destination, and it is never listed in the sitemap.
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+for (const { from, to } of redirects) {
+  const dest = `${BASE_URL}${to}`;
+  writeRouteFile(
+    from,
+    `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Page moved | Filmmaker Genius</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="${esc(dest)}" />
+    <meta http-equiv="refresh" content="0; url=${esc(to)}" />
+    <script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
+  </head>
+  <body>
+    <p>This page has moved to <a href="${esc(to)}">${esc(dest)}</a>.</p>
+  </body>
+</html>
+`
+  );
+}
+console.log(`[prerender] forwarding pages: ${redirects.length}`);
 
 // sitemap
 const urls = allRoutes

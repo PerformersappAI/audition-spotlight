@@ -791,7 +791,7 @@ export const productionDesign: Course = {
       kicker: "Putting It to Work",
       dek: `The finale: the design mistakes that make a low-budget film look cheap — and how to dodge every one. Almost all of them are free to fix, and you've already learned the fix for each. Avoid these and your film will look like it cost far more than it did.`,
       seoTitle: "Production Design Tips: Low-Budget Mistakes to Avoid | Filmmaker Genius",
-      seoDesc: "Production design tips for low-budget film — the classic mistakes that make an indie film look cheap (bare rooms, no palette, ignoring texture, spreading budget thin) and how to avoid every one. Chapter 12 of Production Design on a Budget.",
+      seoDesc: "Production design tips for low-budget film — the classic mistakes that make an indie film look cheap, and how to avoid every one.",
       body: `
     <p>You've come the whole way — from what production design is to striking the set clean. This last chapter gathers the <strong>production design tips</strong> that keep a low-budget film from <em>looking</em> low-budget, framed as the mistakes to avoid. Here's the encouraging truth: nearly every one of these is <em>free</em> to fix — they're failures of thought and effort, not money. Dodge them and your film will punch far above its budget.</p>
 

@@ -5,6 +5,8 @@ export interface ToolSeoEntry {
   description: string;
   /** Answer-first lead: 2-3 sentences that directly answer the page's core filmmaker question. */
   lead: string;
+  /** One follow-on sentence under the lead that points to the tools used alongside this one. Strings are text, objects are links. */
+  related?: (string | { to: string; label: string })[];
 }
 
 /**
@@ -53,6 +55,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "Post a paid crew call or find work on indie productions — camera, sound, grip, electric, art, and production roles, with rates and dates stated up front.",
     lead:
       "Hiring crew for an indie shoot works best when the post states role, dates, rate and location up front — vague calls get vague applicants. Post a crew call here and it goes out to camera, sound, grip, electric, art and production people looking for paid indie work. If you are crew, browse open calls and apply directly to the production.",
+    related: ["Once people are booked, keep their details in the ", { to: "/contact-cast-crew", label: "Cast & Crew List" }, "."],
   },
   "/marketing": {
     title: "Film Marketing in a Box: Trailer, Poster, Kit | Filmmaker Genius",
@@ -74,6 +77,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "Paste one scene and get a working shot list: coverage plan, camera angles, character beats, and per-shot durations you can hand to your crew on the day.",
     lead:
       "A shot list is built scene by scene: read the scene for its dramatic turn, decide the coverage that reveals that turn, then order the shots for the day. Paste a single scene here and you get a numbered shot list with angles, characters in frame, key visual elements and estimated durations. Edit any shot, then export the list as a PDF your AD and DP can shoot from.",
+    related: ["Working from the full script? ", { to: "/script-analysis", label: "Script Analysis" }, " gives you coverage on the whole story, and ", { to: "/script-breakdown", label: "Script Breakdown" }, " pulls the props, wardrobe and locations for each scene."],
   },
   "/storyboarding": {
     title: "AI Storyboard Generator for Filmmakers | Filmmaker Genius",
@@ -81,6 +85,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "Turn a scene into a storyboard: automatic shot breakdown, consistent character and style references, frame-by-frame images, and PDF or animatic export.",
     lead:
       "Storyboarding starts with a shot breakdown, not with drawing — decide the shots, then visualize them. This tool splits your scene into shots, holds your characters and art style consistent across every frame, and generates each panel so the boards read as one film. Export the finished boards as a PDF or play them back as a timed animatic.",
+    related: ["Before you board a scene, a ", { to: "/script-breakdown", label: "Script Breakdown" }, " lists the props, wardrobe and locations each shot has to show."],
   },
   "/call-sheet": {
     title: "How to Make a Film Call Sheet | Filmmaker Genius",
@@ -88,6 +93,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "A call sheet lists date, crew call, shooting call, scenes, cast times, locations, weather and hospital. Build one here, or upload last one to auto-fill.",
     lead:
       "A call sheet is the one-page contract for a shoot day: production and date, general crew call and shooting call, the scenes and pages to be shot, per-person cast and crew times, locations with parking, meal breaks, weather, and the nearest hospital. Fill in the fields below and export a professional PDF, or upload an existing call sheet and let the parser pre-fill it for you. Send it the night before, and put the day's advance schedule at the bottom.",
+    related: ["Not sure what belongs on one? Read ", { to: "/call-sheet-template", label: "what goes on a call sheet" }, ". On the day, log changes in ", { to: "/production-notes", label: "Production Notes" }, " and send them in every language your crew speaks with the ", { to: "/set-translator", label: "Set Translator" }, "."],
   },
   "/receipts-expenses": {
     title: "Film Production Expense Tracker — Receipts & Invoices | Filmmaker Genius",
@@ -145,6 +151,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "Check whether your film is deliverable-ready: masters, closed captions, M&E stems, E&O insurance, chain of title, artwork and platform-specific specs.",
     lead:
       "A distributor cannot release a film without its deliverables: a spec-compliant master, closed captions and subtitles, M&E and stems, chain of title, E&O insurance, artwork and metadata. This ten-step assessment walks each requirement, scores your readiness and hard-stops on the items that will block a release outright. Export the report as a PDF checklist for your post supervisor and sales agent.",
+    related: ["Already released? ", { to: "/recut", label: "Recut" }, " turns the finished film into vertical shorts for a second audience."],
   },
   "/table-read": {
     title: "AI Table Read for Your Screenplay | Filmmaker Genius",
@@ -152,6 +159,7 @@ export const toolSeo: Record<string, ToolSeoEntry> = {
       "Hear your script performed: upload a screenplay, cast a distinct voice per character, and generate a scene-by-scene table read you can share as audio.",
     lead:
       "A table read exists to catch what silent reading hides — unsayable lines, scenes that run long, characters who all sound the same. Upload your screenplay, assign a distinct voice to each character, and this tool performs the script scene by scene as sharable audio. Listen for the places you skip ahead; those are the cuts.",
+    related: ["For written notes on structure and pacing, run ", { to: "/script-analysis", label: "Script Analysis" }, " on the same draft."],
   },
 };
 

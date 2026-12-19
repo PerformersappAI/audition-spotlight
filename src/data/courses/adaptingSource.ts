@@ -317,7 +317,7 @@ export const adaptingSource: Course = {
       dek: `A novel can follow ten characters across twenty years. A film needs one dramatic through-line to hang everything on. Finding that spine is the move that turns a book into a movie.`,
       seoTitle: "Adapting a Novel into a Screenplay: Finding the Spine | Filmmaker Genius",
       seoDesc:
-        "How to adapt a novel into a screenplay by finding its spine — the single dramatic through-line that turns a sprawling book into a two-hour film with one protagonist, one want, one arc. Chapter 6 of Adapting Source Material for the Screen.",
+        "How to adapt a novel into a screenplay by finding its spine — the one dramatic through-line that turns a sprawling book into a two-hour film.",
       body: `
     <p>In the last chapter you cut. Now you build — and everything you build hangs on one thing: the <strong>spine</strong>. When you're <em>adapting a novel into a screenplay</em>, the spine is the single dramatic through-line that carries the audience from FADE IN to FADE OUT: one protagonist, one central want, one escalating obstacle. A book can afford to wander because a reader can put it down and pick it up. A film cannot; it holds an audience captive in the dark for two hours, and the spine is the taut wire that keeps them leaning forward.</p>
 

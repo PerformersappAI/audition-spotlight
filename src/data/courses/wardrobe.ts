@@ -935,7 +935,7 @@ export const wardrobe: Course = {
       kicker: "Putting It to Work",
       dek: `The finale: the costume mistakes that make a low-budget film look cheap — and how to dodge every one. Almost all of them are free to fix, and you've already learned the fix for each. Avoid these and your film will look like it had a wardrobe department twice its size.`,
       seoTitle: "Costume Design Tips: Low-Budget Mistakes to Avoid | Filmmaker Genius",
-      seoDesc: "Costume design tips for low-budget film — the mistakes that make an indie movie look cheap (box-fresh clothes, no palette, skipped fittings, broken continuity, evenly-spread budget) and how to avoid every one. Chapter 12 of Wardrobe & Costume Design.",
+      seoDesc: "Costume design tips for low-budget film — the mistakes that make an indie movie look cheap, from box-fresh clothes to broken continuity, and how to avoid them.",
       body: `<p>You've come the whole way — from what costume design is to striking the set clean at wrap. This last chapter gathers the <strong>costume design tips</strong> that keep a low-budget film from <em>looking</em> low-budget, framed as the mistakes to avoid. Here's the encouraging truth again: nearly every one of these is <em>free</em> to fix. They're failures of thought, preparation, and effort — not money. Dodge them and your film will punch far above its budget.</p>
 
 <h2>The mistakes that make a film look cheap</h2>

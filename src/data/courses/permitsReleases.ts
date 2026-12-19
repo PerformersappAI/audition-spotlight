@@ -47,7 +47,7 @@ export const permitsReleases: Course = {
       dek: `This is the least glamorous part of filmmaking and one of the most important. Get the paperwork right and nobody ever notices. Get it wrong and your finished film can be un-releasable, un-insurable, or the target of a lawsuit. Here's the whole landscape in one chapter.`,
       seoTitle: "Film Permits, Releases & Clearances Explained | Filmmaker Genius",
       seoDesc:
-        "Permits, releases, and clearances explained — the three kinds of film paperwork, what each protects you from, and why they decide whether your film can ever be distributed. Chapter 1 of Permits, Releases & Clearances.",
+        "Permits, releases, and clearances explained — the three kinds of film paperwork, what each protects you from, and why they decide if your film can be released.",
       body: `
     <p>Early in my career I made a short I was proud of, submitted it to festivals, and got into a good one — then got an email asking for my "clearances and releases." I had none. I'd never gotten the actors to sign anything, never cleared the song playing in the café scene, filmed on a street with no permit and a recognizable storefront in frame. The festival couldn't screen it without exposing themselves to liability. My finished film was, legally, a landmine. That's the day I learned that the movie isn't done when you lock picture — it's done when the paperwork clears.</p>
 
@@ -927,7 +927,7 @@ export const permitsReleases: Course = {
       kicker: "Putting It to Work",
       dek: `The finale: the permit, release, and clearance mistakes that get indie films sued, blocked, or quietly shelved — and how to dodge every one. Almost all of them are free to prevent and expensive or impossible to fix later. Avoid these and your film will be clean, insurable, and free to travel the world.`,
       seoTitle: "Film Clearance Tips: Paperwork Mistakes to Avoid | Filmmaker Genius",
-      seoDesc: "Film clearance tips — the permit, release, and clearance mistakes that get indie films sued or shelved (no releases, un-cleared music, missing chain of title) and how to avoid every one. Chapter 12 of Permits, Releases & Clearances.",
+      seoDesc: "Film clearance tips — the permit, release, and clearance mistakes that get indie films sued or shelved, and how to avoid every one.",
       body: `
     <p>You've come the whole way — from the three-bucket overview to the delivery package that closes a deal. This last chapter gathers the <strong>film clearance tips</strong> that keep a finished film out of legal trouble, framed as the mistakes to avoid. Here's the theme of the entire course in one line: nearly every one of these is <em>free</em> to prevent on the day and expensive or impossible to fix in hindsight. Dodge them and your film will be clean, insurable, and able to travel anywhere.</p>
 

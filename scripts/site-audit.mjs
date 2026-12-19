@@ -278,7 +278,7 @@ for (const p of [...rowPaths].sort()) {
     schema_types: "", notes: "", word_count_main: "", internal_links_in_content: (linksInContent.get(p)?.size ?? 0),
   };
   if (route?.path === "*") notes.push("no route matches this address: the app shows its Not Found page");
-  if (route?.redirect) notes.push(`redirects in the browser to ${route.redirect}`);
+  if (route?.redirect && !pg) notes.push(`redirects in the browser to ${route.redirect}`);
   if (discovered.has(p)) notes.push("found only through links on other pages");
   if (!pg) {
     notes.push("not prerendered: the host answers with the homepage HTML (homepage title, description and canonical), so the rendered columns are left blank");
@@ -328,8 +328,11 @@ for (const p of [...rowPaths].sort()) {
     if (pg.h1s.length && !row.h1) notes.push("first h1 is empty");
     if (!pg.hasMain) notes.push("no <main> element, so word_count_main only leaves out header/nav/footer");
     if (!row.in_sitemap && !row.noindex) notes.push("prerendered but not in sitemap");
+    const refresh = pg.metas.find((m) => (m["http-equiv"] || "").toLowerCase() === "refresh");
+    if (refresh) notes.push(`forwarding page: sends the visitor straight to ${(refresh.content || "").replace(/^.*url=/i, "")}; noindex, canonical on the destination`);
     if (privatePaths.has(p)) notes.push("account-only address: prerendered as an empty noindex shell, real page loads in the browser");
-    if (!eagerRoute || eagerRoute.path === "*") notes.push("no matching route in the prerender route file (AppRoutes.eager.tsx)");
+    if (refresh) { /* a forwarding page is written by the prerender script, not rendered from a route */ }
+    else if (!eagerRoute || eagerRoute.path === "*") notes.push("no matching route in the prerender route file (AppRoutes.eager.tsx)");
     else if (route && eagerRoute.component !== route.component && !privatePaths.has(p)) notes.push(`prerender route file renders "${eagerRoute.component}" here`);
   }
   row.notes = notes.join("; ");

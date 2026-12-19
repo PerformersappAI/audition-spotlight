@@ -501,7 +501,7 @@ const chapters: CourseChapter[] = [
     kicker: "Putting It to Work",
     dek: `We finish where a lot of filmmakers would rather not look: the paperwork. Done right, safety documentation isn't bureaucracy — it's the tool that forces you to think ahead and the record that protects you afterward. Here's the lightweight paper trail worth keeping, and a frank list of the mistakes that get people hurt.`,
     seoTitle: "Film Set Safety Checklist, Paperwork & Mistakes to Avoid | Filmmaker Genius",
-    seoDesc: "A film set safety checklist — the paperwork that protects you (risk assessment, safety sign-offs, incident reports) and the common mistakes that get people hurt. The final chapter of On-Set Safety Protocols.",
+    seoDesc: "A film set safety checklist — the paperwork that protects you and the common mistakes that get people hurt.",
     body: `<p>"Paperwork" is a dirty word on a scrappy set, so let me reframe it. Safety documentation does two things that have nothing to do with box-ticking. First, the act of writing a plan <em>forces you to think the hazard through</em> before the day — you can't fill in a risk assessment for the car gag without confronting how the car gag will actually be made safe. Second, if something ever does go wrong, the difference between a defensible production and a negligent one is often whether you can show you identified the risk and took reasonable steps. The paperwork is thinking and protection, not admin.</p>
 
 <h2>The lightweight paper trail worth keeping</h2>

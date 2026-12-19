@@ -286,7 +286,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "core",
     kicker: "Core Craft",
     seoTitle: "Pitch Deck Examples & What Good Looks Like: Movie Pitch Deck Examples | Filmmaker Genius",
-    seoDesc: "Movie pitch deck examples and what good looks like — how to study strong film pitch decks and learn the principles that separate great decks from forgettable ones. A working filmmaker's guide. Chapter 7 of Pitching to Streaming Platforms.",
+    seoDesc: "Movie pitch deck examples and what good looks like — how to study strong film pitch decks and learn what separates great decks from forgettable ones.",
     dek: `The fastest way to level up your deck is to study strong movie pitch deck examples — and to learn the principles that separate a deck that gets a "yes, tell me more" from one that gets a polite pass. Here's how to learn from examples without copying, and what "good" actually is.`,
     body: `
 <p>You now know what goes in a deck — but knowing the ingredients and knowing what a <em>great</em> deck feels like are different things. The fastest way to close that gap is to <strong>study strong pitch deck examples,</strong> analytically, to internalize what separates a deck that makes a buyer say "yes, tell me more" from one that earns a polite pass. Real film and TV pitch decks circulate online, and looking at them — the good and the bad — teaches you more than any list of rules, <em>if</em> you study them the right way: not to copy, but to extract the principles that make them work. This chapter is about learning from examples well, and about naming what "good" actually is, so you have a clear standard to hold your own deck against. Same discipline as the "learn from great websites" idea: steal principles, not designs.</p>

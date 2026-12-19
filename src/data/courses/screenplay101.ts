@@ -77,7 +77,7 @@ const chapters: CourseChapter[] = [
     kicker: "The Foundation",
     dek: "Margins, sluglines, action, and dialogue — the exact rules that make your script look professional, and why the software should carry most of the load.",
     seoTitle: "Screenplay Format: Industry Standards Explained | Filmmaker Genius",
-    seoDesc: "Margins, sluglines, action lines, and character cues — the exact screenplay formatting standards the industry expects, and how screenwriting software handles most of it for you. Chapter 2 of Screenplay Writing 101.",
+    seoDesc: "Margins, sluglines, action lines, and character cues — the screenplay formatting standards the industry expects, and how software handles most of it for you.",
     body: `<p>Here's a secret the software companies would rather you didn't fully realize: screenplay formatting is about 90% automated. Load up a proper screenwriting program, and it handles the margins, the capitalization, the spacing, the page breaks. Your job isn't to <em>memorize</em> the rules — it's to recognize them, so you know when something's off and you can talk to other professionals in their language.</p>
 
 <p>So this chapter isn't a rulebook to cram. It's a tour. Learn to see the shape of a page, and the format becomes invisible — which is exactly the point.</p>

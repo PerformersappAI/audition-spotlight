@@ -144,6 +144,8 @@ import FestivalQA from "./pages/agreements/FestivalQA";
 import { ToolSeo } from "@/components/ToolSeo";
 import CallSheetTemplate from "./pages/CallSheetTemplate";
 import ScreenplayTitlePage from "./pages/agreements/ScreenplayTitlePage";
+import CompareStructures from "./pages/CompareStructures";
+import EngineRoom from "./pages/EngineRoom";
 import { PrivatePagePlaceholder } from "@/components/PrivateRouteSeo";
 import { privatePagePaths } from "@/lib/privateRoutes";
 
@@ -166,7 +168,6 @@ export const AppRoutes = () => (
       <Route path="/blog/:slug" element={<BlogPost />} />
       <Route path="/academy" element={<Academy />} />
       <Route path="/academy/education" element={<EducationModules />} />
-      <Route path="/academy/education-modules" element={<EducationModules />} />
       <Route path="/academy/roberts-filmmaking" element={<RobertsFilmmaking />} />
       <Route path="/academy/roberts-filmmaking/:chapterId" element={<RobertsChapter />} />
       <Route path="/academy/aggregators" element={<MonetizationHub hubKey="aggregators" />} />
@@ -184,6 +185,8 @@ export const AppRoutes = () => (
       <Route path="/academy/:courseSlug/:chapterSlug" element={<CourseChapter />} />
       <Route path="/launch" element={<><ToolSeo path="/launch" /><Launch /></>} />
       <Route path="/movie-in-a-box" element={<MovieInABox />} />
+      <Route path="/movie-in-a-box/compare" element={<CompareStructures />} />
+      <Route path="/movie-in-a-box/engine-room" element={<EngineRoom />} />
       <Route path="/script-analysis" element={<><ToolSeo path="/script-analysis" /><ToolGate><ScriptAnalysis /></ToolGate></>} />
       <Route path="/scene-analysis" element={<><ToolSeo path="/scene-analysis" /><ToolGate><SceneAnalysis /></ToolGate></>} />
       <Route path="/storyboarding" element={<><ToolSeo path="/storyboarding" /><ToolGate><StoryboardingRoute /></ToolGate></>} />

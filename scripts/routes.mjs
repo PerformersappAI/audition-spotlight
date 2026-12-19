@@ -22,6 +22,8 @@ const staticRoutes = [
   "/crew-hire",
   "/contact-cast-crew",
   "/movie-in-a-box",
+  "/movie-in-a-box/compare",
+  "/movie-in-a-box/engine-room",
   "/script-analysis",
   "/scene-analysis",
   "/storyboarding",
@@ -77,3 +79,6 @@ set.add("/library");
 privatePagePaths.forEach((r) => set.add(r));
 
 export const routes = [...set];
+
+// Old addresses that forward elsewhere; prerender.mjs writes a static forwarding page for each.
+export { redirects } from "../src/lib/redirects.ts";

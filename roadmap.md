@@ -2,7 +2,9 @@
 
 No open tasks.
 
-Raised with the owner, not started:
-- 829 descriptions end in an automatic "…" cut (Seo.tsx clampDescription); Roberts chapter descriptions are cut mid-sentence at 160.
-- 22 public addresses are still not prerendered (toolbox phases, movie-in-a-box compare/engine-room, redirects, /actor, /festivals, /social, /welcome, /academy/education-modules).
-- 9 tool pages have no rendered inbound link.
+Waiting on the owner's decision (not started):
+- `/toolbox/pre-production`, `/production`, `/post-production`, `/film-release`, `/distribution`: older, thin, unlinked toolbox pages — redirect to `/toolbox`, or keep and prerender?
+- `/actor`, `/festivals`, `/social`, `/welcome`: public in code but each questionable; see last report.
+- Movie in a Box inner pages (structure, movie, beat, shot, scene pages) are not prerendered.
+- `/marketing` has no inbound link; the only natural source is the Launch tile, which must open Membership.
+- Placeholder "Lorem ipsum" text in the tool call-out cards of 10 Will Roberts chapters.
