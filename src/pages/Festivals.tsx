@@ -10,6 +10,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { Plus, Search, MapPin, Calendar, DollarSign, ExternalLink, Star, TrendingUp, Target, Sparkles } from "lucide-react";
 import { toast } from "sonner";
 import { Link } from "react-router-dom";
+import { isCallOpen } from "@/lib/festivals";
 
 interface Festival {
   id: string;
@@ -89,7 +90,8 @@ export default function Festivals() {
         }
       }));
 
-      setFestivals(formattedFestivals);
+      // Display filter only: festivals whose call has closed stay in the database but are not listed.
+      setFestivals(formattedFestivals.filter(f => isCallOpen(f.submission_deadline)));
     } catch (error) {
       console.error('Error fetching festivals:', error);
       toast.error('Failed to load festivals');
@@ -111,8 +113,7 @@ export default function Festivals() {
   };
 
   const isSubmissionOpen = (deadlineString?: string) => {
-    if (!deadlineString) return false;
-    return new Date(deadlineString) > new Date();
+    return isCallOpen(deadlineString);
   };
 
   const getTierColor = (tier: string) => {
@@ -203,7 +204,7 @@ export default function Festivals() {
             </h1>
           </div>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-6">
-            Discover 2,000+ film festivals worldwide with AI-powered matching and direct submission links
+            Compare festival deadlines, entry fees and tiers, then submit direct.
           </p>
           
           {user?.user_metadata?.role === 'film_festival' && (
@@ -463,9 +464,13 @@ export default function Festivals() {
           <Card className="text-center py-12">
             <CardContent>
               <Search className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
-              <h3 className="text-lg font-semibold mb-2">No Festivals Found</h3>
+              <h3 className="text-lg font-semibold mb-2">
+                {festivals.length === 0 ? "No open festival calls are listed right now." : "No Festivals Found"}
+              </h3>
               <p className="text-muted-foreground">
-                Try adjusting your filters or search terms to find more festivals.
+                {festivals.length === 0
+                  ? "Festivals appear here while their submission window is open."
+                  : "Try adjusting your filters or search terms to find more festivals."}
               </p>
             </CardContent>
           </Card>

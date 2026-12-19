@@ -148,7 +148,7 @@ export default function MyLearning() {
                       return (
                         <Link
                           key={progress.id}
-                          to={`/training/${course.id}`}
+                          to="/academy"
                           className="block group"
                         >
                           <div className="flex gap-4 p-4 rounded-lg border hover:bg-accent transition-colors">
@@ -198,7 +198,7 @@ export default function MyLearning() {
                       </div>
                       {certStats && certStats.totalCertifications > 0 && (
                         <Button variant="outline" size="sm" asChild>
-                          <Link to="/training/certifications">View Certificates</Link>
+                          <Link to="/academy">Browse the Academy</Link>
                         </Button>
                       )}
                     </CardTitle>
@@ -211,7 +211,7 @@ export default function MyLearning() {
                       return (
                         <Link
                           key={progress.id}
-                          to={`/training/${course.id}`}
+                          to="/academy"
                           className="block group"
                         >
                           <div className="flex items-center gap-4 p-3 rounded-lg border hover:bg-accent transition-colors">
@@ -263,7 +263,7 @@ export default function MyLearning() {
                       </div>
                     </div>
                     <Button asChild className="w-full" size="sm">
-                      <Link to="/training/certifications">View All Certificates</Link>
+                      <Link to="/academy">Browse the Academy</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -282,7 +282,7 @@ export default function MyLearning() {
                     {recommendedCourses.map((course) => (
                       <Link
                         key={course.id}
-                        to={`/training/${course.id}`}
+                        to="/academy"
                         className="block group"
                       >
                         <div className="p-3 rounded-lg border hover:bg-accent transition-colors">
@@ -298,7 +298,7 @@ export default function MyLearning() {
                       </Link>
                     ))}
                     <Button asChild variant="outline" size="sm" className="w-full">
-                      <Link to="/training">Browse All Courses</Link>
+                      <Link to="/academy">Browse the Academy</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -317,7 +317,7 @@ export default function MyLearning() {
               professional certifications.
             </p>
             <Button asChild size="lg">
-              <Link to="/training">Browse Courses</Link>
+              <Link to="/academy">Browse the Academy</Link>
             </Button>
           </CardContent>
         </Card>

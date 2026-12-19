@@ -60,7 +60,7 @@ export function ToolPageRecommendations({
         {displayCourses.map((course) => (
           <Link
             key={course.id}
-            to={`/training/${course.id}`}
+            to="/academy"
             className="block group"
           >
             <div className="flex gap-3 p-3 rounded-lg border bg-background hover:bg-accent transition-colors">
@@ -100,8 +100,8 @@ export function ToolPageRecommendations({
         ))}
         
         <Button asChild variant="outline" className="w-full" size="sm">
-          <Link to="/training">
-            Browse All Courses
+          <Link to="/academy">
+            Browse the Academy
             <ArrowRight className="h-4 w-4 ml-2" />
           </Link>
         </Button>

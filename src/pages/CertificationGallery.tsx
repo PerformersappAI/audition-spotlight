@@ -198,7 +198,7 @@ export default function CertificationGallery() {
                 Explore more courses to expand your skillset and earn additional certifications
               </p>
               <Button asChild>
-                <Link to="/training">Browse Courses</Link>
+                <Link to="/academy">Browse the Academy</Link>
               </Button>
             </CardContent>
           </Card>
@@ -214,7 +214,7 @@ export default function CertificationGallery() {
               Start learning today!
             </p>
             <Button asChild size="lg">
-              <Link to="/training">Browse Courses</Link>
+              <Link to="/academy">Browse the Academy</Link>
             </Button>
           </CardContent>
         </Card>

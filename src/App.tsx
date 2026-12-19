@@ -9,7 +9,6 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "@/hooks/useAuth";
 import { GlobalLayout } from "@/components/GlobalLayout";
-import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -73,9 +72,7 @@ import PublicCastCrewForm from "./pages/PublicCastCrewForm";
 import Membership from "./pages/Membership";
 import TrainingHub from "./pages/TrainingHub";
 import CourseDetail from "./pages/CourseDetail";
-import CertificationGallery from "./pages/CertificationGallery";
 import VerifyCertificate from "./pages/VerifyCertificate";
-import MyLearning from "./pages/MyLearning";
 import ContractAssistant from "./pages/ContractAssistant";
 import FundingStrategy from "./pages/FundingStrategy";
 import ContractFiller from "./pages/ContractFiller";
@@ -283,7 +280,7 @@ const AppContent = () => (
   <GlobalLayout>
     <Routes>
           <Route path="/" element={<HomeMarketing />} />
-          <Route path="/welcome" element={<Index />} />
+          <Route path="/welcome" element={<Navigate to="/" replace />} />
       <Route path="/auth" element={<Auth />} />
       <Route path="/dashboard" element={<Dashboard />} />
       <Route path="/actor" element={<ActorHub />} />

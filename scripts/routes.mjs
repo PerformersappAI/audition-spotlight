@@ -6,6 +6,7 @@ import { monetizationSub } from "../src/data/monetizationSub.ts";
 import { allCourses } from "../src/data/courses/index.ts";
 import { libraryDocPaths } from "../src/data/libraryDocs.ts";
 import { privatePagePaths } from "../src/lib/privateRoutes.ts";
+import { unlistedPagePaths } from "../src/lib/unlistedRoutes.ts";
 
 const set = new Set();
 
@@ -77,6 +78,8 @@ set.add("/library");
 
 // Account-only and admin addresses render a noindex shell; prerender.mjs keeps noindex pages out of the sitemap.
 privatePagePaths.forEach((r) => set.add(r));
+// Public pages held back from search engines render "noindex, follow", so they stay out of the sitemap too.
+unlistedPagePaths.forEach((r) => set.add(r));
 
 export const routes = [...set];
 

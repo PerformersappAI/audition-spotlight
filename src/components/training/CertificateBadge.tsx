@@ -18,7 +18,7 @@ export function CertificateBadge({ userId, variant = 'compact' }: CertificateBad
 
   if (variant === 'compact') {
     return (
-      <Link to="/training/certifications">
+      <Link to="/academy">
         <Badge variant="secondary" className="gap-1 hover:bg-secondary/80 transition-colors">
           <Award className="h-3 w-3" />
           {stats.totalCertifications} {stats.totalCertifications === 1 ? 'Certification' : 'Certifications'}
@@ -29,7 +29,7 @@ export function CertificateBadge({ userId, variant = 'compact' }: CertificateBad
 
   if (variant === 'inline') {
     return (
-      <Link to="/training/certifications" className="inline-flex items-center gap-1 text-sm text-primary hover:underline">
+      <Link to="/academy" className="inline-flex items-center gap-1 text-sm text-primary hover:underline">
         <Award className="h-4 w-4" />
         <span>{stats.totalCertifications} certifications earned</span>
       </Link>
@@ -38,7 +38,7 @@ export function CertificateBadge({ userId, variant = 'compact' }: CertificateBad
 
   // Detailed variant
   return (
-    <Link to="/training/certifications">
+    <Link to="/academy">
       <Card className="hover:bg-accent/50 transition-colors cursor-pointer">
         <CardContent className="pt-6">
           <div className="flex items-start gap-4">

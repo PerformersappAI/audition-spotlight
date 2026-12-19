@@ -148,6 +148,14 @@ import CompareStructures from "./pages/CompareStructures";
 import EngineRoom from "./pages/EngineRoom";
 import { PrivatePagePlaceholder } from "@/components/PrivateRouteSeo";
 import { privatePagePaths } from "@/lib/privateRoutes";
+import Festivals from "./pages/Festivals";
+import Social from "./pages/Social";
+import ActorHub from "./pages/ActorHub";
+import PreProductionPhase from "./pages/PreProductionPhase";
+import ProductionPhase from "./pages/ProductionPhase";
+import PostProductionPhase from "./pages/PostProductionPhase";
+import FilmReleasePhase from "./pages/FilmReleasePhase";
+import DistributionPhase from "./pages/DistributionPhase";
 
 
 export const AppRoutes = () => (
@@ -302,6 +310,15 @@ export const AppRoutes = () => (
       <Route path="/library/festival-cover-letter" element={<FestivalCoverLetter />} />
       <Route path="/library/festival-qa" element={<FestivalQA />} />
       {/* Account-only and admin addresses: a noindex shell, never the real page. */}
+      {/* Public but noindex for now: see src/lib/unlistedRoutes.ts */}
+      <Route path="/festivals" element={<Festivals />} />
+      <Route path="/social" element={<Social />} />
+      <Route path="/actor" element={<ActorHub />} />
+      <Route path="/toolbox/pre-production" element={<PreProductionPhase />} />
+      <Route path="/toolbox/production" element={<ProductionPhase />} />
+      <Route path="/toolbox/post-production" element={<PostProductionPhase />} />
+      <Route path="/toolbox/film-release" element={<FilmReleasePhase />} />
+      <Route path="/toolbox/distribution" element={<DistributionPhase />} />
       {privatePagePaths.map((p) => (
         <Route key={p} path={p} element={<PrivatePagePlaceholder />} />
       ))}

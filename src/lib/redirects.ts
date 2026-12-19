@@ -8,6 +8,7 @@ export const redirects: { from: string; to: string }[] = [
   { from: "/pricing", to: "/membership" },
   { from: "/storyboarding/pricing", to: "/membership" },
   { from: "/consulting", to: "/" },
+  { from: "/welcome", to: "/" },
   { from: "/training", to: "/" },
   { from: "/training/certifications", to: "/" },
   { from: "/training/my-learning", to: "/" },

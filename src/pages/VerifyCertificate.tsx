@@ -133,7 +133,7 @@ export default function VerifyCertificate() {
             Want to earn your own certification?
           </p>
           <Button asChild>
-            <Link to="/training">Browse Courses</Link>
+            <Link to="/academy">Browse the Academy</Link>
           </Button>
         </div>
       </div>

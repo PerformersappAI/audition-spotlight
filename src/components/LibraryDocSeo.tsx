@@ -39,7 +39,7 @@ export default function LibraryDocSeo() {
 
   return (
     <Seo
-      title={`${doc.title} Template | Filmmaker Genius`}
+      title={`${name} Template | Filmmaker Genius`}
       description={description}
       canonical={`${BASE}${doc.path}`}
       type="article"

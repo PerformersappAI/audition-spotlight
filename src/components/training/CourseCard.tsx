@@ -67,9 +67,9 @@ export function CourseCard({ course }: CourseCardProps) {
           )}
         </div>
 
-        <Link to={`/training/${course.id}`} className="w-full">
+        <Link to="/academy" className="w-full">
           <Button className="w-full group">
-            View Course
+            Browse the Academy
             <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
           </Button>
         </Link>

@@ -111,7 +111,7 @@ export default function CourseDetail() {
         <div className="text-center">
           <p className="text-xl text-muted-foreground mb-4">Course not found</p>
           <Button asChild>
-            <Link to="/training">Back to Training Hub</Link>
+            <Link to="/academy">Back to the Academy</Link>
           </Button>
         </div>
       </div>
@@ -123,9 +123,9 @@ export default function CourseDetail() {
       <div className="container mx-auto px-4 py-8">
         {/* Back Button */}
         <Button variant="ghost" asChild className="mb-6">
-          <Link to="/training">
+          <Link to="/academy">
             <ArrowLeft className="mr-2 h-4 w-4" />
-            Back to Training Hub
+            Back to the Academy
           </Link>
         </Button>
 
