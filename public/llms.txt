@@ -9,7 +9,7 @@ Filmmaker Genius is a production OS for independent filmmakers. It combines a su
 - [Toolbox](https://filmmakergenius.com/toolbox): All filmmaking tools by phase
 - [Scene Analysis](https://filmmakergenius.com/scene-analysis): Break down any scene instantly
 - [Script Analysis](https://filmmakergenius.com/script-analysis): Full screenplay coverage and notes
-- [Storyboard Generator](https://filmmakergenius.com/storyboard): Visualize scenes shot by shot
+- [Storyboard Generator](https://filmmakergenius.com/storyboarding): Visualize scenes shot by shot
 - [Table Read](https://filmmakergenius.com/table-read): AI-voiced screenplay table reads
 - [Pitch Deck Maker](https://filmmakergenius.com/pitch-deck): Investor-ready film pitch decks
 - [Call Sheet Generator](https://filmmakergenius.com/call-sheet): Professional daily call sheets
@@ -22,7 +22,7 @@ Filmmaker Genius is a production OS for independent filmmakers. It combines a su
 ## Academy
 
 - [Academy](https://filmmakergenius.com/academy): 60+ filmmaking courses across every phase
-- [The Roberts Filmmaking Method](https://filmmakergenius.com/academy/how-to-make-a-movie): End-to-end indie feature framework
+- [The Roberts Filmmaking Method](https://filmmakergenius.com/academy/roberts-filmmaking): End-to-end indie feature framework
 
 - [Screenplay Writing 101](https://filmmakergenius.com/academy/how-to-write-a-screenplay)
 - [Story Structure & the Three-Act Format](https://filmmakergenius.com/academy/screenplay-act-structure)
