@@ -152,7 +152,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Scene Analysis</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Paste one scene and get a numbered shot list — angles, who is in frame, and how long each shot runs.</div>
     </div>
     <a href="https://filmmakergenius.com/scene-analysis" target="_blank" class="tool-cta-btn">Open Scene Analysis →</a>
   </div>
@@ -356,7 +356,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Crew Hire</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Post a crew call with the role, dates, rate and location stated up front, and reach camera, sound, grip, electric and art people looking for paid indie work.</div>
     </div>
     <a href="https://filmmakergenius.com/crew-hire" target="_blank" class="tool-cta-btn">Open Crew Hire →</a>
   </div>
@@ -422,7 +422,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Calendar</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Keep every audition, deadline, festival date and meeting on one production calendar.</div>
     </div>
     <a href="https://filmmakergenius.com/calendar" target="_blank" class="tool-cta-btn">Open Calendar →</a>
   </div>
@@ -536,7 +536,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Auditions</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Upload audition tapes for a project and mark each one reviewed, shortlisted or passed as you work through them.</div>
     </div>
     <a href="https://filmmakergenius.com/upload-auditions" target="_blank" class="tool-cta-btn">Open Auditions →</a>
   </div>
@@ -601,7 +601,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Storyboard Generator</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Break a scene into shots and generate every frame, with your characters and art style held consistent across the boards.</div>
     </div>
     <a href="https://filmmakergenius.com/storyboarding" target="_blank" class="tool-cta-btn">Open Storyboard Generator →</a>
   </div>
@@ -660,7 +660,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Call Sheet Generator</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Build the day's call sheet — crew call, scenes, cast times, locations, weather and nearest hospital — and export it as a PDF.</div>
     </div>
     <a href="https://filmmakergenius.com/call-sheet" target="_blank" class="tool-cta-btn">Open Call Sheet Generator →</a>
   </div>
@@ -725,7 +725,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Recut</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Reframe your finished cut to 9:16 and break it into short vertical episodes, approving every cut before it publishes.</div>
     </div>
     <a href="https://filmmakergenius.com/recut" target="_blank" class="tool-cta-btn">Open Recut →</a>
   </div>
@@ -786,7 +786,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Distribution Readiness</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Before you submit anywhere, check what you still owe — master, captions, stems, chain of title, E&O and artwork.</div>
     </div>
     <a href="https://filmmakergenius.com/distribution-readiness" target="_blank" class="tool-cta-btn">Open Distribution Readiness →</a>
   </div>
@@ -859,7 +859,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Distribution Readiness</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Aggregators reject on deliverables, not on taste. Score your film against the full checklist before you apply.</div>
     </div>
     <a href="https://filmmakergenius.com/distribution-readiness" target="_blank" class="tool-cta-btn">Open Distribution Readiness →</a>
   </div>
@@ -925,7 +925,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
     <div class="tool-cta-info">
       <div class="tool-cta-label">Practice with this tool</div>
       <div class="tool-cta-name">Distribution Readiness</div>
-      <div class="tool-cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</div>
+      <div class="tool-cta-desc">Every platform has its own specs. Check your master, captions and metadata against them before you deliver.</div>
     </div>
     <a href="https://filmmakergenius.com/distribution-readiness" target="_blank" class="tool-cta-btn">Open Distribution Readiness →</a>
   </div>
