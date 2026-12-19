@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "indexnow": "tsx scripts/indexnow.mjs",
+    "site-audit": "node scripts/site-audit.mjs",
     "test": "tsx --test src/**/*.test.ts"
   },
   "dependencies": {
