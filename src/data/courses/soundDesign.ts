@@ -91,7 +91,7 @@ export const soundDesign: Course = {
       time: "8 min",
       moduleKey: "foundations",
       kicker: "Foundations",
-      seoTitle: "The Layers of a Soundtrack: Dialogue, Effects, Ambience & Music | Filmmaker Genius",
+      seoTitle: "Film Sound Layers: Dialogue, Effects, Ambience & Music",
       seoDesc:
         "The layers of a film soundtrack — dialogue, sound effects, ambience, and music — how the four stems work together, and why understanding them is the foundation of sound design. A working filmmaker's guide. Chapter 2 of Sound Design & Mixing.",
       dek: `A film soundtrack isn't one thing — it's four layers stacked together: dialogue, sound effects, ambience, and music. Understanding these layers is the foundation of everything in sound design, because you build, edit, and mix each one separately, then blend them into a single seamless whole.`,
@@ -180,7 +180,7 @@ export const soundDesign: Course = {
       slug: "sound-spotting-session",
       num: 4,
       roman: "IV",
-      title: "The Spotting Session",
+      title: "The Sound Spotting Session",
       desc: "The spotting session — planning every sound the film needs before you build it.",
       time: "8 min",
       moduleKey: "foundations",
@@ -324,7 +324,7 @@ export const soundDesign: Course = {
       time: "8 min",
       moduleKey: "core",
       kicker: "Core Craft",
-      seoTitle: "Atmospheres & Ambience: The Invisible Layer That Builds a World | Filmmaker Genius",
+      seoTitle: "Ambient Sound Design: Atmospheres That Build a World",
       seoDesc: "Ambient sound design — room tone, backgrounds, and atmospheres that make a location feel alive. The invisible layer of a film soundtrack and why silence on the track feels dead. A working filmmaker's guide. Chapter 7 of Sound Design & Mixing.",
       dek: `Every place has a sound, even a "quiet" one. Ambience — room tone, backgrounds, the continuous atmosphere of a location — is the invisible layer that makes a scene feel like a real place. It's the easiest layer to forget and one of the most important, because true silence on the track feels dead and wrong.`,
       body: `
@@ -370,7 +370,7 @@ export const soundDesign: Course = {
       time: "8 min",
       moduleKey: "core",
       kicker: "Core Craft",
-      seoTitle: "Designed Signature Sounds: The Creative Heart of Sound Design | Filmmaker Genius",
+      seoTitle: "Creative Sound Design: Designing Signature Sounds",
       seoDesc: "Creative sound design — building signature and impossible sounds, from creatures and sci-fi tech to emotional textures, by layering and manipulating raw recordings. Where sound design becomes art. A working filmmaker's guide. Chapter 8 of Sound Design & Mixing.",
       dek: `This is where sound design becomes art. Beyond recreating reality, you get to invent sounds that never existed — a creature's roar, a sci-fi weapon, a signature texture for your film. The secret isn't fancy gear; it's imagination, layering, and the willingness to make a sound out of anything.`,
       body: `
@@ -462,7 +462,7 @@ export const soundDesign: Course = {
       time: "8 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "Music in the Mix: Sitting Score & Songs Without Burying Dialogue | Filmmaker Genius",
+      seoTitle: "Mixing Music in Film: Score & Songs Under Dialogue",
       seoDesc: "Mixing music in film — how to sit score and songs into the soundtrack with ducking, EQ, and space so music supports emotion without ever burying the dialogue. A working filmmaker's guide. Chapter 10 of Sound Design & Mixing.",
       dek: `Music is the most powerful emotional tool in your soundtrack — and the one most likely to wreck a mix if you're not careful. This chapter is about sitting score and songs into the film so they lift the emotion without ever burying the words, using ducking, EQ, and restraint.`,
       body: `
@@ -508,7 +508,7 @@ export const soundDesign: Course = {
       time: "8 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "Deliverables & Loudness: Passing Spec So Your Film Plays Everywhere | Filmmaker Genius",
+      seoTitle: "Audio Mixing Standards: Deliverables & Loudness Specs",
       seoDesc: "Audio mixing standards for film — loudness specs (LUFS), stems, and deliverables so your soundtrack passes technical spec and plays correctly on festivals, broadcast, and streaming. A working filmmaker's guide. Chapter 11 of Sound Design & Mixing.",
       dek: `A great mix that fails technical spec is a great mix that gets rejected. This chapter is the unglamorous, essential final step: hitting the loudness standard, exporting the right formats, and delivering stems — so your soundtrack plays correctly on festivals, broadcast, and streaming, and nobody has to touch a volume knob.`,
       body: `
@@ -554,7 +554,7 @@ export const soundDesign: Course = {
       time: "7 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "Sound on a Micro-Budget: Pro Results With Free Tools & a Closet | Filmmaker Genius",
+      seoTitle: "Low-Budget Sound Design: Pro Results With Free Tools",
       seoDesc: "Low-budget sound design — how to get professional film sound with free DAWs, DIY Foley, a closet vocal booth, free libraries, and time instead of money. A working filmmaker's guide. Chapter 12 of Sound Design & Mixing.",
       dek: `Everything in this course is achievable with almost no money. Free DAWs, DIY Foley in your kitchen, a closet as a vocal booth, free sound libraries, and your own ears — plus the one currency that actually matters in sound: time and care. Here's how to get professional sound on a shoestring.`,
       body: `

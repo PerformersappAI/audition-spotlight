@@ -101,7 +101,7 @@ const chapters: CourseChapter[] = [
     time: "9 min",
     moduleKey: "foundations",
     kicker: "Foundations",
-    seoTitle: "Neorealism & Non-Actors: The Tradition of Real People on Film | Filmmaker Genius",
+    seoTitle: "Neorealism & Non-Actors: Real People on Film",
     seoDesc: "Italian Neorealism built its aesthetic on non-actors. A working filmmaker on the neorealist tradition, why it used real people, and the lineage of directors who cast the untrained ever since. Chapter 3 of Directing Non-Actors.",
     dek: `Using non-actors isn't a modern indie hack — it's a cornerstone of one of the most influential movements in film history. Italian Neorealism, born in the rubble of post-war Italy, built its entire aesthetic on real people, real places, and real life. Understanding this tradition doesn't just give you permission to use non-actors; it gives you a century of proof that it works, and a lineage to learn from.`,
     body: `
@@ -564,7 +564,7 @@ export const nonActors: Course = {
   pairsWithName: "Personal Release",
   pairsWithUrl: "/library/personal-release",
   pairsWithDesc: "The blank Personal Release from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "Directing Non-Actors: Casting & Directing Real People on Film | Filmmaker Genius",
+  seoTitle: "Directing Non-Actors: Casting & Directing Real People",
   seoDesc: "A working filmmaker's guide to non-actors — why directors use them, the neorealist tradition, street casting, and how to direct untrained people to a natural, truthful performance. 12 free chapters.",
   learn: [
     "Why directors use non-actors, and the neorealist tradition that pioneered it",

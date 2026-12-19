@@ -5,7 +5,7 @@ const chapters: CourseChapter[] = [
     slug: "streaming-revenue-models",
     num: 1,
     roman: "I",
-    title: "Understanding Streaming Revenue Models",
+    title: "Why Streaming Revenue Models Matter",
     desc: "Why understanding revenue models changes how you distribute",
     time: "8 min",
     moduleKey: "foundations",
@@ -229,7 +229,7 @@ const chapters: CourseChapter[] = [
     time: "9 min",
     moduleKey: "core",
     kicker: "Core Craft",
-    seoTitle: "What Streamers Actually Pay: How Much Do Streaming Services Pay for Movies | Filmmaker Genius",
+    seoTitle: "How Much Do Streaming Services Pay for Movies?",
     seoDesc: "How much do streaming services pay for movies — what streamers actually pay filmmakers under each model, and how to set realistic expectations. A working filmmaker's guide. Chapter 6 of Understanding Streaming Revenue Models.",
     dek: `"How much do streaming services pay for movies?" is the question every filmmaker really wants answered. The honest answer is: it depends heavily on the model, and for most indie films, less than you hope. Understanding the real numbers is how you replace fantasy with a plan you can live with.`,
     body: `<p>Here's the question that brought most people to this course: <strong>how much do streaming services actually pay for movies?</strong> Everyone wants a number. The honest answer is that there's no single number — it depends heavily on the model, the platform, the film, and the deal — but there <em>is</em> a clear-eyed picture, and it's important to face it: for most independent films, streaming pays <em>less than filmmakers hope,</em> often much less. That's not cynicism; it's the reality the earlier chapters have been building toward, and understanding it is genuinely valuable, because it replaces a fantasy (streaming as a jackpot) with a realistic expectation you can actually plan around. This chapter gives you the honest shape of what streamers pay under each model — not exact figures (which shift and vary), but the realistic <em>orders of magnitude</em> and what drives them — so you go into distribution with clear eyes instead of false hope.</p>

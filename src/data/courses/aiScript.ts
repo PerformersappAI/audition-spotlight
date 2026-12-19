@@ -278,7 +278,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "core",
     kicker: "Core Craft",
     dek: `Nobody reads your script first. They read the paperwork — one sentence, one page, then maybe ten. AI is genuinely good at compressing your story into all three lengths. It's genuinely dangerous at the part that makes them sell.`,
-    seoTitle: "Screenplay Treatments with AI: Loglines, Synopses & Treatment Drafts | Filmmaker Genius",
+    seoTitle: "AI Screenplay Treatments: Loglines, Synopses & Drafts",
     seoDesc: "The paperwork trilogy — logline, synopsis, treatment — with a worked screenplay treatment example, target lengths for each, and how to use AI to compress your outline without sanding your voice off the documents that sell it. Chapter 6 of AI-Assisted Script Development.",
     body: `<p>Here's a truth that took me too long to accept: your screenplay's first three readers never read the screenplay. They read a sentence, and if the sentence works, a page, and if the page works, maybe ten pages of prose. Only then does anyone open the script. I call this the <strong>paperwork trilogy</strong> — logline, synopsis, treatment — and it's the most compression-heavy, least glamorous writing in the business. It's also the development job where AI assistance pays off fastest, because compression is a mechanical skill and machines are good at mechanics. The catch comes at the end, and it's a big one. Hold that thought.</p>
 
@@ -491,7 +491,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "apply",
     kicker: "Putting It to Work",
     dek: `Coverage tells you how the script feels. Analysis tells you what the script is — scene by scene, page by page, in numbers that don't care about your feelings. Here's the quantitative read, and the one rule that keeps it from flattening your movie.`,
-    seoTitle: "AI Screenplay Analysis: Beats, Pacing & Structure by the Numbers | Filmmaker Genius",
+    seoTitle: "AI Screenplay Analysis: Beats, Pacing & Structure",
     seoDesc: "AI screenplay analysis for working writers — the quantitative read: scene lengths, dialogue-to-action ratio, character page-presence, and where your acts actually break. Analysis tells you where; craft tells you what. Chapter 10 of AI-Assisted Script Development.",
     body: `<p>Every writer carries a mental map of their script, and every writer's map is wrong. You think your first act is lean because you remember it as lean. You think your lead is on every page because she's on every page of your imagination. The draft itself — the actual pages — tells a different story, and until AI came along, seeing that story meant a weekend with index cards and a highlighter. Now you can paste a script into ChatGPT or Claude and get the honest map in minutes. That's AI screenplay analysis: not opinions, measurements.</p>
 
@@ -647,7 +647,7 @@ export const aiScript: Course = {
   pairsWithName: "Writer Agreement (Work-for-Hire)",
   pairsWithUrl: "/library/writer-agreement-work-for-hire",
   pairsWithDesc: "The blank Writer Agreement (Work-for-Hire) from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "AI Script Writing: Develop Your Screenplay with AI (Free Course) | Filmmaker Genius",
+  seoTitle: "AI Script Writing: Develop Your Screenplay (Free Course)",
   seoDesc: "AI script writing done right — a working filmmaker's 12-chapter course on using AI for story development, treatments, coverage, and script analysis without flattening your voice. ChatGPT workflows, generators, and the rules that keep the pages yours.",
   learn: [
     "Use AI for brainstorming, treatments, and outlines — without losing your voice",

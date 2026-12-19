@@ -17,6 +17,7 @@ export default function EducationModules() {
         title="Education Modules — Filmmaker Genius Academy"
         description="Browse 60+ free education modules for indie filmmakers: screenwriting, directing, producing, cinematography, editing, sound, distribution, and marketing."
         canonical="https://filmmakergenius.com/academy/education"
+        schemaType="CollectionPage"
       />
 
       <style>{`

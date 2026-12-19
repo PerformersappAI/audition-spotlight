@@ -187,7 +187,7 @@ export const directingActors: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       dek: `You've analyzed the scene and you know what you want. Now comes the moment that separates directors actors love from directors they dread: how you actually say it. The same intention, phrased two ways, either unlocks a performance or freezes it. This is the language of playable direction.`,
-      seoTitle: "The Language of Direction: How to Give Actors Notes They Can Play | Filmmaker Genius",
+      seoTitle: "How to Give Actors Direction: Notes They Can Play",
       seoDesc:
         "How to give actors direction they can actually use — playable, active notes instead of vague result direction. The language of directing actors, with examples. Chapter 4 of Directing Actors.",
       body: `
@@ -553,7 +553,7 @@ export const directingActors: Course = {
       slug: "directing-actors-mistakes",
       num: 12,
       roman: "XII",
-      title: "On-Set Workflow & Mistakes",
+      title: "Directing Actors on Set: Workflow & Mistakes",
       desc: "On-set workflow with actors and the mistakes that kill performances",
       time: "7 min",
       moduleKey: "apply",

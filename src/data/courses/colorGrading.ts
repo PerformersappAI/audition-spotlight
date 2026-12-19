@@ -415,7 +415,7 @@ export const colorGrading: Course = {
       slug: "film-color-grading-look",
       num: 9,
       roman: "IX",
-      title: "Building a Look",
+      title: "Building a Look in the Grade",
       desc: "The creative grade — turning corrected footage into a mood and a style.",
       time: "9 min",
       moduleKey: "apply",

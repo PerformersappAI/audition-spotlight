@@ -46,15 +46,26 @@ const Blog = () => {
   return (
     <>
       <Helmet>
-        <title>Filmmaker Genius Blog — Indie Filmmaking Tips, Guides & Industry News</title>
+        <title>Indie Filmmaking Tips, Guides & News | Filmmaker Genius Blog</title>
         <meta
           name="description"
           content="Practical guides, playbooks, and industry news for independent filmmakers — from development and production to funding and distribution."
         />
         <link rel="canonical" href="https://filmmakergenius.com/blog" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            name: "Filmmaker Genius Blog",
+            description:
+              "Practical guides, playbooks, and industry news for independent filmmakers — from development and production to funding and distribution.",
+            url: "https://filmmakergenius.com/blog",
+            publisher: { "@type": "Organization", name: "Filmmaker Genius", url: "https://filmmakergenius.com" },
+          })}
+        </script>
         <meta
           property="og:title"
-          content="Filmmaker Genius Blog — Indie Filmmaking Tips, Guides & Industry News"
+          content="Indie Filmmaking Tips, Guides & News | Filmmaker Genius Blog"
         />
         <meta
           property="og:description"

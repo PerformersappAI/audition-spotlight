@@ -220,7 +220,7 @@ export const productionDesign: Course = {
       slug: "film-mood-board",
       num: 4,
       roman: "IV",
-      title: "Developing the Look",
+      title: "Developing the Production Design Look",
       desc: "Develop the look with mood boards, references, and a visual concept",
       time: "9 min",
       moduleKey: "foundations",
@@ -589,7 +589,7 @@ export const productionDesign: Course = {
       moduleKey: "apply",
       kicker: "Putting It to Work",
       dek: `This is the chapter that turns all the design theory into a real, filled set — for almost no money. Sourcing is the indie art department's core survival skill: getting the right furniture, props, and dressing through cleverness and hustle instead of a budget you don't have.`,
-      seoTitle: "Low-Budget Set Design: Sourcing Props & Dressing on a Shoestring | Filmmaker Genius",
+      seoTitle: "Low-Budget Set Design: Sourcing Props & Set Dressing",
       seoDesc: "Low-budget set design sourcing — how to get props, furniture, and set dressing for almost nothing: borrow, thrift, rent, build, and marketplace tricks, plus how to return it all clean. Chapter 9 of Production Design on a Budget.",
       body: `
     <p>All the design in the world means nothing if you can't actually <em>get the stuff.</em> Sourcing — acquiring the furniture, props, and dressing to fill your sets — is the beating heart of <strong>low-budget set design,</strong> and it's a skill of hustle and resourcefulness more than money. The whole game is a simple mindset: <strong>buying should be your last resort, not your first.</strong> There's almost always a cheaper way to get what you need, and the great indie designers are masters of finding it.</p>

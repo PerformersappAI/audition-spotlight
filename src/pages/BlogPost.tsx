@@ -6,6 +6,7 @@ import remarkGfm from "remark-gfm";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { getPrerenderBlogPost } from "@/lib/blogPrerender";
+import { blogSeoDescription, blogSeoTitle } from "@/data/blogSeo";
 
 interface BlogPost {
   id: string;
@@ -61,7 +62,8 @@ const BlogPost = () => {
   }
 
   const canonical = `https://filmmakergenius.com/blog/${post.slug}`;
-  const description = post.excerpt ?? post.title;
+  const description = blogSeoDescription(post);
+  const seoTitle = blogSeoTitle(post);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -76,11 +78,11 @@ const BlogPost = () => {
   return (
     <>
       <Helmet>
-        <title>{`${post.title} — FilmmakerGenius`}</title>
+        <title>{seoTitle}</title>
         <meta name="description" content={description} />
         <link rel="canonical" href={canonical} />
         <meta property="og:type" content="article" />
-        <meta property="og:title" content={`${post.title} — FilmmakerGenius`} />
+        <meta property="og:title" content={seoTitle} />
         <meta property="og:description" content={description} />
         <meta property="og:url" content={canonical} />
         {post.cover_image && <meta property="og:image" content={post.cover_image} />}
@@ -140,7 +142,13 @@ const BlogPost = () => {
             prose-img:rounded-xl prose-img:my-8
             prose-code:text-[#00d4aa] prose-pre:bg-card prose-pre:border prose-pre:border-border
             prose-table:my-8 prose-th:text-foreground prose-td:text-foreground/90 prose-td:border-border">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.body}</ReactMarkdown>
+            <ReactMarkdown
+              remarkPlugins={[remarkGfm]}
+              // The post title above is the page's only h1; a top-level heading in the body becomes an h2.
+              components={{ h1: ({ node: _node, ...props }) => <h2 {...props} /> }}
+            >
+              {post.body}
+            </ReactMarkdown>
           </div>
 
           <div className="mt-16 p-8 rounded-xl border border-[#00d4aa]/30 bg-[#00d4aa]/5 text-center">

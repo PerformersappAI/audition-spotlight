@@ -6,7 +6,8 @@ import Storyboarding from "./Storyboarding";
 export default function StoryboardingRoute() {
   const { loading } = useAuth();
 
-  if (loading) {
+  // The build pre-renders the page itself (heading included); only the browser waits for sign-in state.
+  if (loading && typeof window !== "undefined") {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
         <div className="h-8 w-8 animate-spin rounded-full border-2 border-primary border-t-transparent" />

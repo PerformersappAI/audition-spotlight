@@ -538,7 +538,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "apply",
     kicker: "Putting It to Work",
     dek: `Some of the biggest films of the last two decades started as tiny shorts made to prove one thing: "this works — now give us the money to make the whole thing." That's the proof of concept.`,
-    seoTitle: "The Proof-of-Concept Short: Writing a Short That Sells Your Feature | Filmmaker Genius",
+    seoTitle: "Proof-of-Concept Short Film: A Short That Sells a Feature",
     seoDesc: "How to write a proof-of-concept short that sells a feature — showing the world, tone, and hook to attract financing. How it differs from a standalone short. Chapter 11 of Writing the Short Film.",
     body: `
     <p>Not every short exists to stand alone at a festival. A whole category of shorts is made as a <strong>proof of concept</strong> — a calling card built to convince financiers, producers, or studios to fund a feature version. It's one of the smartest strategic uses of the short form, and it's how countless filmmakers have leapt from "unknown with a script" to "director with a deal." If you have a feature you can't yet afford, a proof-of-concept short might be your fastest route to making it.</p>
@@ -644,7 +644,7 @@ export const shortFilm: Course = {
   pairsWithName: "Screenplay Title Page",
   pairsWithUrl: "/library/screenplay-title-page",
   pairsWithDesc: "The blank Screenplay Title Page from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "How to Write a Short Film: A Complete Screenwriting Course (Free) | Filmmaker Genius",
+  seoTitle: "How to Write a Short Film: Free Screenwriting Course",
   seoDesc:
     "Learn how to write a short film from idea to final draft — free. A 12-chapter course on short-film ideas, structure, character, budget-smart writing, formatting, and rewriting, taught by a working filmmaker.",
   learn: [

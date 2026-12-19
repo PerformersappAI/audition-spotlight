@@ -733,7 +733,7 @@ export const locationScouting: Course = {
       time: "8 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "Filming Location Fees: What Locations Cost & How to Negotiate | Filmmaker Genius",
+      seoTitle: "Filming Location Fees: Costs & How to Negotiate",
       seoDesc: "What filming locations cost and how to negotiate the fee — what drives location rates, the hidden costs beyond the day rate, and how to negotiate fairly without overpaying. Chapter 10 of Location Scouting & Management.",
       dek: `"How much does a location cost?" has no fixed answer — from free to five figures a day. What matters is understanding what drives the fee, spotting the hidden costs beyond it, and negotiating a deal that's fair to both sides without torching your budget.`,
       body: `

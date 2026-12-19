@@ -535,7 +535,7 @@ export const indieCareer: Course = {
       slug: "indie-filmmaker-career-strategy",
       num: 12,
       roman: "XII",
-      title: "The Long Game",
+      title: "The Long Game: Career Strategy",
       desc: "The long game — building a filmmaking life that lasts",
       time: "9 min",
       moduleKey: "apply",

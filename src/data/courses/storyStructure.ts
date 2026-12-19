@@ -14,7 +14,7 @@ export const storyStructure: Course = {
   pairsWithDesc:
     "Structure is easiest to learn by taking films apart. Use Scene Analysis to map the act breaks, midpoint, and beats of movies you admire — then reverse-engineer the pattern into your own outline.",
   seoTitle:
-    "Screenplay Act Structure: The Complete Story Structure Course (Free) | Filmmaker Genius",
+    "Screenplay Act Structure: Free Story Structure Course",
   seoDesc:
     "A deep-dive screenwriting course on story structure — the three-act format, the Save the Cat beat sheet, the hero's journey, the sequence method, non-linear structure, and structuring by genre. 12 free chapters.",
   learn: [
@@ -656,7 +656,7 @@ export const storyStructure: Course = {
       moduleKey: "apply",
       kicker: "Putting It to Work",
       dek: `Everything in this course leads here: turning structure from something you understand into an outline you can build a script on — and stress-testing it before you waste a single month writing the wrong story.`,
-      seoTitle: "How to Outline a Story: Building & Pressure-Testing Your Structure | Filmmaker Genius",
+      seoTitle: "How to Outline a Story & Pressure-Test Your Structure",
       seoDesc:
         "Turn structure theory into a working outline — index cards, the beat board, and the one-line outline — then pressure-test it to catch problems before you write a scene. Chapter 12 of the Story Structure course.",
       body: `<p>Here's the payoff of the whole course. Structure is worthless as trivia — it only matters if you can use it to <em>build.</em> The outline is where you do that: it's the blueprint you draw before you pour the concrete, and the place where fixing a broken story costs an afternoon instead of three months. Every experienced writer I know spends more time here than beginners think they should, because they've all learned the same lesson the hard way: a great outline makes the draft possible, and a bad one makes it doomed.</p>

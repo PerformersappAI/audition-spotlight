@@ -43,7 +43,7 @@ export const casting: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       dek: `Ask experienced directors what most determines whether a film works, and a surprising number say the same thing: casting. Get the actors right and everything downstream gets easier. Get them wrong and no amount of craft can fully save it.`,
-      seoTitle: "What Is Casting in Film? Why It's the Director's Biggest Decision | Filmmaker Genius",
+      seoTitle: "What Is Casting in Film? The Director's Biggest Decision",
       seoDesc: "What is casting in film? A clear guide to what casting is, why it's the highest-leverage decision a director makes, and how the casting process flows from script to signed actor. Chapter 1 of The Casting Process.",
       body: `
     <p>Let's start simple. <strong>Casting is the process of choosing the actors who will play the roles in your film.</strong> It runs from the moment you break the script into characters, through finding and auditioning performers, to the signed offer that locks your cast. It sounds obvious — "find people to play the parts" — but it's one of the most consequential and skill-dependent things a filmmaker does, and this course is about doing it well.</p>

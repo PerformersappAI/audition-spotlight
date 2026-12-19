@@ -1,3 +1,6 @@
 # Project rules
 
 - Academy video slots use the exact-path allowlist in `src/lib/academyVideoVisibility.ts` and conditional rendering in the three Academy page templates; keep slot markup and written content intact so videos can return one page at a time without changing routes or rebuilding layouts.- Published blog posts are loaded from the database during prerender (`loadBlogPosts` in `src/entry-server.tsx`, cache in `src/lib/blogPrerender.ts`) and added to the prerendered pages and sitemap; static routes stay in `scripts/routes.mjs` — so crawlers get each post's own head and text without hand-maintained slugs.
+- The build pre-renders with `src/AppRoutes.eager.tsx`, a second hand-kept route list: every public route added to `src/App.tsx` must be added there too, or crawlers receive the Not Found page (guarded by `src/lib/prerenderRoutes.test.ts`).
+- Account-only and admin addresses live in `src/lib/privateRoutes.ts`; they prerender as a noindex shell and `scripts/prerender.mjs` leaves any noindex page out of the sitemap — so private pages never serve the homepage HTML or get listed.
+- `npm run site-audit` (`scripts/site-audit.mjs`) measures the prerendered HTML into `audit/`; it builds privately and is not part of `npm run build`.

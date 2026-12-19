@@ -623,7 +623,7 @@ export const aiTools: Course = {
       time: "8 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "AI Film Festivals: Where Generated Films Screen & What's Next | Filmmaker Genius",
+      seoTitle: "AI Film Festivals: Where Generated Films Screen",
       seoDesc: "AI film festivals explained — where AI-made and AI-assisted films actually screen, how disclosure works on the circuit, and where the tools are heading. The final chapter of AI Tools for Filmmakers.",
       dek: `There's now a festival circuit that didn't exist a few years ago — and a set of disclosure questions on the circuit that did. Where AI-assisted films screen, how to answer honestly, and where this is all heading.`,
       body: `

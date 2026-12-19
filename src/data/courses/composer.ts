@@ -221,7 +221,7 @@ export const composer: Course = {
       slug: "music-spotting-session",
       num: 5,
       roman: "V",
-      title: "The Spotting Session",
+      title: "The Music Spotting Session",
       desc: "Watching the film together to decide where music lives — and where it doesn't.",
       time: "8 min",
       moduleKey: "core",
@@ -548,7 +548,7 @@ export const composer: Course = {
       time: "8 min",
       moduleKey: "apply",
       kicker: "Putting It to Work",
-      seoTitle: "Building the Relationship: Film Scoring Tips for a Lasting Partnership | Filmmaker Genius",
+      seoTitle: "Film Scoring Tips: Building a Composer Partnership",
       seoDesc: "Film scoring tips for a lasting composer relationship — treating composers well, crediting and paying fairly, and building a creative partnership that grows across films. A working filmmaker's guide. Chapter 12 of Working with a Composer.",
       dek: `The best thing you can get from a composer isn't a single score — it's a creative partner who grows with you across films. Treat them well, credit and pay them fairly, and champion their work, and you'll build a relationship that gets better every project. Here are the film-scoring tips that turn one collaboration into a lasting one.`,
       body: `

@@ -508,7 +508,7 @@ export const scriptBreakdown: Course = {
       moduleKey: "core",
       kicker: "Core Craft",
       dek: `The physical world of the film — every object, costume, car, and effect — has to be caught, categorized, and often distinguished from its lookalikes. The lines between these categories are where breakdowns get sloppy.`,
-      seoTitle: "Script Breakdown Elements: Props, Wardrobe & Special Elements | Filmmaker Genius",
+      seoTitle: "Script Breakdown Elements: Props & Wardrobe Explained",
       seoDesc: "How to break down props, wardrobe, vehicles, and special elements — the difference between a prop and set dressing, wardrobe continuity, and flagging effects and special equipment early. Chapter 8 of Script Breakdown Fundamentals.",
       body: `
     <p>After the people come the <em>things.</em> Props, wardrobe, vehicles, effects, and special equipment make up the physical world of every scene, and each has its own department waiting to receive your lists. The trick with these categories isn't finding the obvious items — it's drawing the right lines <em>between</em> categories and catching the elements the script only implies. Get the categories confused and departments end up double-covering or missing things; get them clean and every department knows exactly what's theirs.</p>

@@ -12,7 +12,7 @@ export const producingShort: Course = {
   pairsWithName: "Shooting Schedule",
   pairsWithUrl: "/library/shooting-schedule",
   pairsWithDesc: "The blank Shooting Schedule from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "How to Produce a Short Film: Budget, Crew & Festivals (Free Course) | Filmmaker Genius",
+  seoTitle: "How to Produce a Short Film: Budget, Crew & Festivals",
   seoDesc:
     "Learn how to produce a short film from budget to festival run — free. A 12-chapter course on budgeting, grants and funding, building a crew, casting, permits, running the set, and getting your short seen, taught by a working filmmaker.",
   learn: [

@@ -73,6 +73,7 @@ export default function Contact() {
         title="Contact Filmmaker Genius — Support, Sales & Feedback"
         description="Get in touch with the Filmmaker Genius team for product support, partnership questions, feature requests, and press inquiries."
         canonical="https://filmmakergenius.com/contact"
+        schemaType="ContactPage"
       />
       <style>{`
         .contact-h1 { font-size: 52px; }

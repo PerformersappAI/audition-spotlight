@@ -142,6 +142,10 @@ import CastCrewBio from "./pages/agreements/CastCrewBio";
 import FestivalCoverLetter from "./pages/agreements/FestivalCoverLetter";
 import FestivalQA from "./pages/agreements/FestivalQA";
 import { ToolSeo } from "@/components/ToolSeo";
+import CallSheetTemplate from "./pages/CallSheetTemplate";
+import ScreenplayTitlePage from "./pages/agreements/ScreenplayTitlePage";
+import { PrivatePagePlaceholder } from "@/components/PrivateRouteSeo";
+import { privatePagePaths } from "@/lib/privateRoutes";
 
 
 export const AppRoutes = () => (
@@ -183,6 +187,7 @@ export const AppRoutes = () => (
       <Route path="/script-analysis" element={<><ToolSeo path="/script-analysis" /><ToolGate><ScriptAnalysis /></ToolGate></>} />
       <Route path="/scene-analysis" element={<><ToolSeo path="/scene-analysis" /><ToolGate><SceneAnalysis /></ToolGate></>} />
       <Route path="/storyboarding" element={<><ToolSeo path="/storyboarding" /><ToolGate><StoryboardingRoute /></ToolGate></>} />
+      <Route path="/call-sheet-template" element={<CallSheetTemplate />} />
       <Route path="/call-sheet" element={<><ToolSeo path="/call-sheet" /><ToolGate><CallSheet /></ToolGate></>} />
       <Route path="/script-breakdown" element={<><ToolSeo path="/script-breakdown" /><ToolGate><ScriptBreakdown /></ToolGate></>} />
       <Route path="/receipts-expenses" element={<><ToolSeo path="/receipts-expenses" /><ToolGate><ReceiptsExpenses /></ToolGate></>} />
@@ -220,6 +225,7 @@ export const AppRoutes = () => (
       <Route path="/library/shooting-schedule" element={<ShootingSchedule />} />
       <Route path="/library/day-out-of-days" element={<DayOutOfDays />} />
       <Route path="/library/shot-list" element={<ShotList />} />
+      <Route path="/library/screenplay-title-page" element={<ScreenplayTitlePage />} />
       <Route path="/library/storyboard-template" element={<StoryboardTemplate />} />
       <Route path="/library/budget-top-sheet" element={<BudgetTopSheet />} />
       <Route path="/library/detailed-budget" element={<DetailedBudget />} />
@@ -292,6 +298,10 @@ export const AppRoutes = () => (
       <Route path="/library/cast-crew-bio" element={<CastCrewBio />} />
       <Route path="/library/festival-cover-letter" element={<FestivalCoverLetter />} />
       <Route path="/library/festival-qa" element={<FestivalQA />} />
+      {/* Account-only and admin addresses: a noindex shell, never the real page. */}
+      {privatePagePaths.map((p) => (
+        <Route key={p} path={p} element={<PrivatePagePlaceholder />} />
+      ))}
       <Route path="*" element={<NotFound />} />
 
     </Routes>

@@ -611,7 +611,7 @@ export const virtualProduction: Course = {
   pairsWithName: "Tech Scout / Location Survey",
   pairsWithUrl: "/library/tech-scout-survey",
   pairsWithDesc: "The blank Tech Scout / Location Survey from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "Virtual Production & LED Walls for Indie Filmmakers (Free Course) | Filmmaker Genius",
+  seoTitle: "Virtual Production & LED Walls for Indie Film (Free Course)",
   seoDesc:
     "Virtual production explained for indie filmmakers — LED volumes, Unreal Engine, camera tracking, in-camera VFX, real costs, and the at-home version. A free 12-chapter course by a working filmmaker.",
   learn: [

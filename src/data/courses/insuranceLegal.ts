@@ -711,7 +711,7 @@ export const insuranceLegal: Course = {
       moduleKey: "apply",
       kicker: "Putting It to Work",
       dek: `When someone gets hurt on your set, one question decides everything: who's legally responsible? This chapter is about that question — how liability works, how your three pillars stack up to absorb a claim, and why the safest set is also the best legal defense.`,
-      seoTitle: "Liability & Risk on Set: Who's Responsible When Things Go Wrong | Filmmaker Genius",
+      seoTitle: "Film Production Liability: Who's Responsible on Set",
       seoDesc: "Liability and risk on a film set — who's legally responsible when something goes wrong, how insurance, your entity, and paperwork absorb a claim, negligence basics, and why a safe set is also a legal defense. Chapter 10 of Insurance & Legal Basics.",
       body: `<p>A film set is a workplace full of heavy objects, electricity, height, movement, and tired people — and things go wrong on the best-run productions. <strong>Liability</strong> is the legal question of who has to pay when they do. The good news is that everything you've learned in this course was building toward this moment: insurance, your entity, and your paperwork are precisely the layers that catch a claim before it reaches your personal life. This chapter shows how they stack, and how a genuinely safe set is your strongest legal protection of all. (For the how-to of running a safe set, see the dedicated <em>On-Set Safety</em> course — here we focus on the <em>liability</em> side.)</p>
 

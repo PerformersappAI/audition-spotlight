@@ -11,7 +11,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "foundations",
     kicker: "Foundations",
     dek: `Before any button or light, cinematography is a way of thinking. The camera and the lighting aren't there to record what happened — they're there to <em>tell</em> the audience how to feel about it. Get that idea first, and every technical skill in this course has a purpose to serve.`,
-    seoTitle: "Cinematography Fundamentals: What Camera & Light Do for Story | Filmmaker Genius",
+    seoTitle: "Cinematography Fundamentals: Camera, Light & Story",
     seoDesc: "Cinematography basics for filmmakers — what the camera and lighting actually do for a story, and the mindset that turns a recorded scene into a told one. Chapter 1 of Camera & Lighting Fundamentals.",
     body: `<p>New filmmakers tend to treat the camera as a fancy recording device: point it at the scene, get it in focus, press record. But there's a reason two people can shoot the same actors in the same room and one clip looks flat and amateur while the other looks like cinema. The difference isn't the price of the camera — it's that the second person made a hundred small <em>choices</em> about where to put the lens, how close to be, and how to light the moment, and every one of those choices was in service of the story. Cinematography is the craft of those choices. This chapter is about the mindset behind them, before we get into the tools that execute them.</p>
 
@@ -470,7 +470,7 @@ const chapters: CourseChapter[] = [
     slug: "cinematography-style",
     num: 11,
     roman: "XI",
-    title: "Building a Look",
+    title: "Building a Cinematography Look",
     desc: "Putting camera and light together into a deliberate visual style",
     time: "8 min",
     moduleKey: "apply",
@@ -515,7 +515,7 @@ const chapters: CourseChapter[] = [
     slug: "cinematography-tips",
     num: 12,
     roman: "XII",
-    title: "On-Set Workflow & Mistakes",
+    title: "On-Set Camera Workflow & Mistakes",
     desc: "On-set camera and lighting workflow and the mistakes that look amateur",
     time: "7 min",
     moduleKey: "apply",

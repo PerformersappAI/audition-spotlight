@@ -328,7 +328,7 @@ export const monetizationSub: Record<string, SubPage> = {
     groupPath: "/academy/distributors",
     catPill: "Distributors · Arthouse & Prestige",
     breadcrumbLabel: "Arthouse & Prestige",
-    title: "Arthouse & Prestige",
+    title: "Arthouse & Prestige Distributors",
     intro: "Curated distributors focused on festival-caliber, critically driven, and internationally recognized cinema. Offer awards positioning, limited theatrical campaigns, and access to academic and institutional markets that commercial distributors don't serve.",
     stats: [
       { hi: "7", text: "companies" },
@@ -516,7 +516,7 @@ export const monetizationSub: Record<string, SubPage> = {
     groupPath: "/academy/distributors",
     catPill: "Distributors · Documentary",
     breadcrumbLabel: "Documentary",
-    title: "Documentary",
+    title: "Documentary Distributors",
     intro: "Distributors specializing in nonfiction storytelling — with broadcaster relationships at BBC, PBS, Al Jazeera, and NHK, plus festival pipelines, educational licensing, and nonfiction SVOD/AVOD placement.",
     stats: [
       { hi: "4", text: "companies" },

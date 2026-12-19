@@ -7,6 +7,8 @@ interface SeoProps {
   image?: string;
   type?: string;
   jsonLd?: object | object[];
+  /** schema.org type for the default page node, used only when no jsonLd is passed. */
+  schemaType?: "WebPage" | "CollectionPage" | "ContactPage" | "AboutPage";
 }
 
 const DEFAULT_IMAGE = "https://filmmakergenius.com/og-image.jpg";
@@ -64,10 +66,21 @@ export default function Seo({
   image = DEFAULT_IMAGE,
   type = "article",
   jsonLd,
+  schemaType = "WebPage",
 }: SeoProps) {
-  const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
   const finalTitle = normalizeTitle(title);
   const finalDesc = clampDescription(description);
+  // Every page carries structured data: its own when given, otherwise a plain page node.
+  const ldArray = jsonLd
+    ? Array.isArray(jsonLd) ? jsonLd : [jsonLd]
+    : [{
+        "@context": "https://schema.org",
+        "@type": schemaType,
+        name: finalTitle,
+        description: finalDesc,
+        url: canonical,
+        isPartOf: { "@type": "WebSite", name: SITE_NAME, url: "https://filmmakergenius.com" },
+      }];
   return (
     <Helmet>
       <title>{finalTitle}</title>

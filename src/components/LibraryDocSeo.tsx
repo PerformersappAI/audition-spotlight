@@ -19,6 +19,7 @@ export default function LibraryDocSeo() {
         description="Free fillable film production templates and agreements: deal memos, releases, call sheets, budgets, festival and delivery paperwork."
         canonical={`${BASE}/library`}
         type="website"
+        schemaType="CollectionPage"
       />
     );
   }

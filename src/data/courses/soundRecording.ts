@@ -486,7 +486,7 @@ const chapters: CourseChapter[] = [
     slug: "production-sound-tips",
     num: 12,
     roman: "XII",
-    title: "On-Set Workflow & Mistakes",
+    title: "On-Set Sound Workflow & Mistakes",
     desc: "On-set sound workflow and the mistakes that leave you with unusable audio",
     time: "7 min",
     moduleKey: "apply",
@@ -541,7 +541,7 @@ export const soundRecording: Course = {
   pairsWithName: "Sound Report",
   pairsWithUrl: "/library/sound-report",
   pairsWithDesc: "The blank Sound Report from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "Production Sound Recording: A Filmmaker's Guide to On-Set Audio | Filmmaker Genius",
+  seoTitle: "Production Sound Recording: A Guide to On-Set Audio",
   seoDesc:
     "Production sound recording for filmmakers — microphones, booming, lavaliers, recording clean dialogue, controlling noise, room tone, and handing off to post. A 12-chapter guide to capturing great location sound on any budget.",
   learn: [

@@ -312,7 +312,6 @@ const AppContent = () => (
       <Route path="/applications" element={<Applications />} />
       <Route path="/festivals" element={<Festivals />} />
       <Route path="/calendar" element={<ToolGate><CalendarPage /></ToolGate>} />
-      <Route path="/calendar" element={<ToolGate><CalendarPage /></ToolGate>} />
       <Route path="/filmmaker" element={<FilmmakerDashboard />} />
       <Route path="/admin-login" element={<AdminLogin />} />
       <Route path="/admin" element={<AdminDashboard />} />

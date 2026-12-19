@@ -45,7 +45,7 @@ export const docWriting: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       dek: `"Wait — documentaries have scripts?" It's the first question everyone asks, and the answer reveals what makes documentary writing so different from anything you've done before.`,
-      seoTitle: "How to Write a Documentary: What Documentary Writing Really Is | Filmmaker Genius",
+      seoTitle: "How to Write a Documentary: What the Writing Really Is",
       seoDesc:
         "How to write a documentary — do documentaries have scripts, when the writing happens, and why documentary writing spans research, treatment, interviews, narration, and the edit. Chapter 1 of Writing for Documentary.",
       body: `<p>Let's clear up the biggest misconception first: documentaries are absolutely <em>written</em> — they're just not written the way a fiction film is. You can't sit down and write "and then the subject breaks down in tears at minute 43," because you don't control what happens. Real life won't take your notes. So <strong>writing a documentary</strong> isn't about inventing dialogue and scenes; it's about shaping reality into story — deciding what to film, how to structure what you capture, and what to say about it. It happens in three waves: before, during, and after the shoot. Understanding those three waves is the foundation of everything in this course.</p>

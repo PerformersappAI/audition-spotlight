@@ -270,7 +270,7 @@ const chapters: CourseChapter[] = [
     time: "9 min",
     moduleKey: "core",
     kicker: "Core Craft",
-    seoTitle: "Platform by Platform: Marketing in Film Across Social Platforms | Filmmaker Genius",
+    seoTitle: "Marketing in Film: Social Media Platform by Platform",
     seoDesc: "Marketing in film across social platforms — how Instagram, TikTok, YouTube, and the rest differ, and where to focus your film marketing effort. A working filmmaker's guide. Chapter 7 of Social Media Marketing for Films.",
     dek: `Marketing in film means meeting your audience where they are — and each platform is a different room with a different crowd, a different vibe, and different content rules. You don't need to master all of them; you need to know enough to choose the right one or two and use them well.`,
     body: `<p>Every social platform is its own world — a different audience, a different culture, a different kind of content that works there. Marketing in film effectively means understanding those differences enough to choose the right platforms for your film and adapt your content to each, rather than blasting the same post everywhere or trying to be present on all of them at once. I want to give you a working sense of the main platforms without pretending any specific tactic will stay current — platforms change constantly, so I'll focus on their <em>enduring character</em> and how to think about them, which outlasts any particular trick. The goal isn't to master every platform; it's to pick your one or two deliberately and use them well, which beats a thin presence spread across all of them. Let me walk the landscape.</p>
@@ -356,7 +356,7 @@ const chapters: CourseChapter[] = [
     time: "9 min",
     moduleKey: "apply",
     kicker: "Putting It to Work",
-    seoTitle: "Marketing an Indie Film: How to Market an Indie Film with No Budget | Filmmaker Genius",
+    seoTitle: "How to Market an Indie Film with No Budget",
     seoDesc: "How to market an indie film with no budget — the realistic playbook for promoting a low-budget film using effort, authenticity, and community instead of money. A working filmmaker's guide. Chapter 9 of Social Media Marketing for Films.",
     dek: `Marketing a film with no budget isn't a watered-down version of studio marketing — it's a different game with different rules, where your advantages are effort, authenticity, and community rather than money. Play to those, and a tiny film can punch far above its weight.`,
     body: `

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import ToolTopBar from "@/components/ToolTopBar";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -375,7 +375,7 @@ export default function DocsLibrary() {
           </TabsContent>
 
           {documentBundles.map((bundle) => (
-            <TabsContent key={bundle.id} value={bundle.id}>
+            <TabsContent key={bundle.id} value={bundle.id} forceMount className="data-[state=inactive]:hidden">
               <div className="space-y-4">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-3 bg-primary/10 rounded-lg">
@@ -394,7 +394,7 @@ export default function DocsLibrary() {
                         <div className="flex items-center gap-4">
                           <FileText className="h-8 w-8 text-muted-foreground" />
                           <div>
-                            <h3 className="font-semibold">{doc.title}</h3>
+                            <h3 className="font-semibold">{doc.route ? <Link to={doc.route} onClick={(e) => e.stopPropagation()}>{doc.title}</Link> : doc.title}</h3>
                             <p className="text-sm text-muted-foreground">{doc.description}</p>
                             <div className="flex items-center gap-2 mt-1">
                               <Badge variant="outline">{doc.format}</Badge>
@@ -431,7 +431,7 @@ export default function DocsLibrary() {
                       <div className="flex items-center gap-4">
                         <FileText className="h-8 w-8 text-muted-foreground" />
                         <div>
-                          <h3 className="font-semibold">{doc.title}</h3>
+                          <h3 className="font-semibold">{doc.route ? <Link to={doc.route} onClick={(e) => e.stopPropagation()}>{doc.title}</Link> : doc.title}</h3>
                           <p className="text-sm text-muted-foreground">{doc.description}</p>
                           <div className="flex items-center gap-2 mt-1">
                             <Badge variant="outline">{doc.format}</Badge>

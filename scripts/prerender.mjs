@@ -51,6 +51,8 @@ function writeRouteFile(route, html) {
   writeFileSync(outPath, html);
 }
 
+// Pages that render a robots noindex tag are pre-rendered but never listed in the sitemap.
+const noindexRoutes = new Set();
 let ok = 0;
 let fallback = 0;
 const failed = [];
@@ -59,6 +61,7 @@ for (const route of allRoutes) {
   try {
     const { html, helmet } = await render(route);
     const headExtra = helmetToHead(helmet);
+    if (/<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(headExtra)) noindexRoutes.add(route);
     const helmetHasTitle = !!(helmet && helmet.title?.toString().includes("<title"));
     let out = template;
     if (helmetHasTitle) out = stripTemplateHead(out);
@@ -79,6 +82,7 @@ for (const route of allRoutes) {
 
 // sitemap
 const urls = allRoutes
+  .filter((r) => !noindexRoutes.has(r))
   .map(
     (r) =>
       `  <url>\n    <loc>${BASE_URL}${r}</loc>\n  </url>`
@@ -87,5 +91,5 @@ const urls = allRoutes
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 writeFileSync(resolve(DIST, "sitemap.xml"), sitemap);
 
-console.log(`[prerender] done: ${ok} ok, ${fallback} fallback, ${allRoutes.length} total`);
+console.log(`[prerender] done: ${ok} ok, ${fallback} fallback, ${allRoutes.length} total, ${noindexRoutes.size} noindex left out of sitemap`);
 if (failed.length) console.log("[prerender] fallback routes:", failed);

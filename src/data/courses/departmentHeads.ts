@@ -43,7 +43,7 @@ export const departmentHeads: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       dek: `A film crew isn't a flat list of people — it's a set of departments, each led by an expert. Those leaders are your department heads, and hiring them well is arguably the most important thing you do after casting. First, understand exactly what they are.`,
-      seoTitle: "What Is a Department Head in Film? The Crew Hierarchy Explained | Filmmaker Genius",
+      seoTitle: "What Is a Department Head in Film? Crew Hierarchy Explained",
       seoDesc: "What is a department head in film? A clear guide to what department heads (HODs) are, why they matter, and how the film crew hierarchy works — so you know exactly who you're hiring. Chapter 1 of Hiring Department Heads.",
       body: `
     <p>A film set can look like organized chaos — dozens of people, each doing something specific. The structure underneath it is simple: the crew is divided into <strong>departments</strong> (camera, lighting, sound, art, and so on), and each department is run by an expert called a <strong>department head</strong> (or "HOD" — head of department). When you hire crew, you're really hiring these leaders first. Understanding <strong>what a department head is</strong> — and how the crew hierarchy works — is the foundation of hiring one well.</p>
@@ -409,7 +409,7 @@ export const departmentHeads: Course = {
       moduleKey: "core",
       kicker: "Core Craft",
       dek: `This is the step almost everyone skips and almost no one regrets doing. A reel and a great meeting show you the polished version. A quick call to the people who've actually worked with a head shows you the real one — before you're stuck with them for the shoot.`,
-      seoTitle: "Checking Film Crew References: The Step That Prevents Disasters | Filmmaker Genius",
+      seoTitle: "Checking Film Crew References Before You Hire",
       seoDesc: "How to check film crew references — who to call, the questions that get honest answers, reading between the lines, and why reference checks catch the problems an interview hides. Chapter 6 of Hiring Department Heads.",
       body: `
     <p>You've seen the reel and had the meeting. There's one step left before you commit, and it's the one that prevents disasters: <strong>checking references.</strong> A reel is curated and a meeting is a performance — both show you someone's best face. A reference call shows you what they're actually like across a whole shoot, from people who lived it. Almost every "this hire was a nightmare" story ends with the same admission: <em>"I never called anyone."</em> Don't be that story. <strong>Checking film crew references</strong> is fifteen minutes that can save your whole production.</p>

@@ -262,7 +262,7 @@ export const wardrobe: Course = {
       slug: "costume-design-research",
       num: 4,
       roman: "IV",
-      title: "Developing the Look",
+      title: "Developing the Costume Look",
       desc: "Research, references, mood boards, and sketches — turning a script into a concrete costume look",
       time: "9 min",
       moduleKey: "foundations",

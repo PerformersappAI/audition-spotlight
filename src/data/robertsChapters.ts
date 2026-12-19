@@ -156,7 +156,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch3: {
     seoTitle:
-      "How to Produce Your Own Film: Production Company, Financing & Contracts | Filmmaking by Will Roberts",
+      "How to Produce Your Own Film: Financing & Contracts",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-produce-your-own-film",
     category: "Producing",
@@ -357,7 +357,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch6: {
     seoTitle:
-      "Film Pre-Production: Script Breakdown, Scheduling, Shot Lists & Call Sheets | Filmmaking by Will Roberts",
+      "Film Pre-Production: Breakdown, Schedule & Call Sheets",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-pre-production",
     category: "Pre-Production",
@@ -422,7 +422,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch7: {
     seoTitle:
-      "Film Directing for Beginners: The Director's Job, Vision & Working on Set | Filmmaking by Will Roberts",
+      "Film Directing for Beginners: The Director's Job & Vision",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-direct-a-film",
     category: "Production",
@@ -470,7 +470,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch8: {
     seoTitle:
-      "Directing Actors: Casting, Rehearsal & Getting Great Performances | Filmmaking by Will Roberts",
+      "Directing Actors: Casting, Rehearsal & Performance",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/working-with-actors",
     category: "Production",
@@ -598,7 +598,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch10: {
     seoTitle:
-      "Film Production: Running the Shoot, Set Protocol & Making Your Day | Filmmaking by Will Roberts",
+      "Film Production: Running the Shoot & Making Your Day",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-production-process",
     category: "Production",
@@ -656,7 +656,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch11: {
     seoTitle:
-      "Film Post-Production: Editing, Color, Sound, Music & Delivery | Filmmaking by Will Roberts",
+      "Film Post-Production: Editing, Color, Sound & Delivery",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/film-post-production",
     category: "Post-Production",
@@ -853,7 +853,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch14: {
     seoTitle:
-      "VOD & Streaming Explained: SVOD, TVOD, AVOD, FAST & DIY for Indie Films | Filmmaking by Will Roberts",
+      "VOD & Streaming Explained: SVOD, TVOD, AVOD & FAST",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/vod-distribution",
     category: "Distribution",
@@ -918,7 +918,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch15: {
     seoTitle:
-      "How to Market an Indie Film: Audience-Building, Posters, Trailers & a Marketing Plan | Filmmaking by Will Roberts",
+      "How to Market an Indie Film: Posters, Trailers & a Plan",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-market-your-movie",
     category: "Marketing",
@@ -968,7 +968,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch16: {
     seoTitle:
-      "Building a Filmmaking Career: From One Film to a Body of Work | Filmmaking by Will Roberts",
+      "Building a Filmmaking Career: One Film to a Body of Work",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/how-to-build-a-filmmaking-career",
     category: "The Business",
@@ -1013,7 +1013,7 @@ export const robertsChapters: Record<string, RobertsChapter> = {
   },
   ch17: {
     seoTitle:
-      "The Long Game: Sustaining a Filmmaking Life Without Burning Out | Filmmaking by Will Roberts",
+      "The Long Game: Sustaining a Filmmaking Life",
     canonical:
       "https://filmmakergenius.com/academy/how-to-make-a-movie/sustaining-a-filmmaking-career",
     category: "The Business",

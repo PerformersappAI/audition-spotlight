@@ -5,6 +5,7 @@ import { monetizationHubs } from "../src/data/monetizationHubs.ts";
 import { monetizationSub } from "../src/data/monetizationSub.ts";
 import { allCourses } from "../src/data/courses/index.ts";
 import { libraryDocPaths } from "../src/data/libraryDocs.ts";
+import { privatePagePaths } from "../src/lib/privateRoutes.ts";
 
 const set = new Set();
 
@@ -71,5 +72,8 @@ for (const course of allCourses) {
 
 libraryDocPaths.forEach((r) => set.add(r));
 set.add("/library");
+
+// Account-only and admin addresses render a noindex shell; prerender.mjs keeps noindex pages out of the sitemap.
+privatePagePaths.forEach((r) => set.add(r));
 
 export const routes = [...set];

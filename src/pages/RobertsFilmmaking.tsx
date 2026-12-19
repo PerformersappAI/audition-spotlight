@@ -71,13 +71,13 @@ export default function RobertsFilmmaking() {
   return (
     <div style={{ background: BG, color: "#fff", minHeight: "100vh", fontFamily: "'Inter Tight', sans-serif" }}>
       <Seo
-        title="Filmmaking by Will Roberts: The Complete Indie Filmmaker's Guide"
+        title="Filmmaking by Will Roberts: A Complete Indie Film Guide"
         description="A free 17-chapter guide to making an independent film — from idea and script through crew, production, editing, distribution, and release. By Will Roberts."
         canonical="https://filmmakergenius.com/academy/roberts-filmmaking"
         jsonLd={[
           academyJsonLd({
             type: "Course",
-            headline: "Filmmaking by Will Roberts: The Complete Indie Filmmaker's Guide",
+            headline: "Filmmaking by Will Roberts: A Complete Indie Film Guide",
             description:
               "A free 17-chapter guide to making an independent film — from idea and script through crew, production, editing, distribution, and release.",
             url: "https://filmmakergenius.com/academy/roberts-filmmaking",

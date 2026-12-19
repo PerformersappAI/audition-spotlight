@@ -94,6 +94,16 @@ export default function CallSheetTemplate() {
         title="Call Sheet Template — What Goes On One and How to Use It"
         description="What a call sheet is, who gets it, when it goes out, and every section that belongs on one. Written for working film crews."
         canonical="https://filmmakergenius.com/call-sheet-template"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: "Call Sheet Template",
+          description:
+            "What a call sheet is, who gets it, when it goes out, and every section that belongs on one. Written for working film crews.",
+          url: "https://filmmakergenius.com/call-sheet-template",
+          mainEntityOfPage: "https://filmmakergenius.com/call-sheet-template",
+          publisher: { "@type": "Organization", name: "Filmmaker Genius", url: "https://filmmakergenius.com" },
+        }}
       />
       <div className="container mx-auto px-6 py-8">
         <div className="text-center mb-6">

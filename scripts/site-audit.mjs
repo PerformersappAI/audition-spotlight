@@ -85,6 +85,10 @@ function readRoutes(file) {
 }
 const app = readRoutes("src/App.tsx");
 const eager = readRoutes("src/AppRoutes.eager.tsx");
+// Account-only addresses are added to the prerender route file from a list, not written out one by one.
+const privateSrc = fs.existsSync(path.join(ROOT, "src/lib/privateRoutes.ts")) ? fs.readFileSync(path.join(ROOT, "src/lib/privateRoutes.ts"), "utf8") : "";
+const privatePaths = new Set([...privateSrc.matchAll(/\{\s*path:\s*"([^"]+)"/g)].map((m) => m[1]));
+for (const p of privatePaths) eager.routes.unshift({ path: p, component: "PrivatePagePlaceholder", redirect: null });
 const dedupe = (list) => { const seen = new Set(); return list.filter((r) => !seen.has(r.path) && seen.add(r.path)); };
 const appObjs = dedupe(app.routes).map((r) => ({ path: r.path, handle: r }));
 const eagerObjs = dedupe(eager.routes).map((r) => ({ path: r.path, handle: r }));
@@ -323,9 +327,10 @@ for (const p of [...rowPaths].sort()) {
     if (robots.length) notes.push(`robots meta: ${robots.join(" | ")}`);
     if (pg.h1s.length && !row.h1) notes.push("first h1 is empty");
     if (!pg.hasMain) notes.push("no <main> element, so word_count_main only leaves out header/nav/footer");
-    if (!row.in_sitemap) notes.push("prerendered but not in sitemap");
+    if (!row.in_sitemap && !row.noindex) notes.push("prerendered but not in sitemap");
+    if (privatePaths.has(p)) notes.push("account-only address: prerendered as an empty noindex shell, real page loads in the browser");
     if (!eagerRoute || eagerRoute.path === "*") notes.push("no matching route in the prerender route file (AppRoutes.eager.tsx)");
-    else if (route && eagerRoute.component !== route.component) notes.push(`prerender route file renders "${eagerRoute.component}" here`);
+    else if (route && eagerRoute.component !== route.component && !privatePaths.has(p)) notes.push(`prerender route file renders "${eagerRoute.component}" here`);
   }
   row.notes = notes.join("; ");
   rows.push(row);
@@ -337,7 +342,9 @@ const cell = (v) => { const s = String(v ?? ""); return /[",\n\r]/.test(s) ? `"$
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "site-audit.csv"), [COLS.join(","), ...rows.map((r) => COLS.map((c) => cell(r[c])).join(","))].join("\n") + "\n");
 
-const pre = rows.filter((r) => r.prerendered);
+const allPre = rows.filter((r) => r.prerendered);
+// Quality counts cover pages a search engine may index: prerendered and not noindex.
+const pre = allPre.filter((r) => r.noindex !== true);
 function dupes(field) {
   const g = new Map();
   for (const r of pre) { if (!r[field]) continue; if (!g.has(r[field])) g.set(r[field], []); g.get(r[field]).push(r.path); }
@@ -362,11 +369,12 @@ const unusedPatterns = appObjs.map((r) => r.path).filter((p) => /[:]/.test(p) &&
 let commit = ""; try { commit = spawnSync("git", ["rev-parse", "--short", "HEAD"], { encoding: "utf8" }).stdout.trim(); } catch {}
 const fallbacks = (prerenderLog.match(/\[prerender\] FAIL [^\n]+/g) || []);
 const dupTable = (d, max) => d.length ? `| Pages | Text |\n|---|---|\n` + d.slice(0, max).map(([v, ps]) => `| ${ps.length} | ${md(v)} |`).join("\n") + (d.length > max ? `\n\n…and ${d.length - max} more groups in \`site-audit-duplicates.csv\`.` : "") : "None.";
-const softNotFound = pre.filter((r) => r.notes.includes("no matching route in the prerender route file"));
-const noindexInMap = pre.filter((r) => r.noindex === true && r.in_sitemap);
+const softNotFound = allPre.filter((r) => r.notes.includes("no matching route in the prerender route file"));
+const noindexInMap = allPre.filter((r) => r.noindex === true && r.in_sitemap);
 const metrics = [
   ["Total routes (rows)", rows.length, "Every prerendered page file in the build, every address in the built sitemap, every fixed address in `src/App.tsx`, and any address another page links to that the app has a route for"],
-  ["Prerendered", pre.length, "An `index.html` exists for the address in the built site"],
+  ["Prerendered", allPre.length, "An `index.html` exists for the address in the built site"],
+  ["Prerendered and indexable", pre.length, "Prerendered and not carrying noindex — every count below this line except the noindex ones covers these pages"],
   ["In sitemap", rows.filter((r) => r.in_sitemap).length, `Address appears in the built ${sitemapFiles.map((f) => "`" + path.basename(f) + "`").join(", ")} — the file itself, no exclusion list and no filtering by noindex`],
   ["Titles over 60 characters", n((r) => r.title_len > 60), "Characters in the first rendered `<title>`, entities decoded"],
   ["Titles under 30 characters", n((r) => r.title && r.title_len < 30), "Same"],
@@ -378,7 +386,7 @@ const metrics = [
   ["More than one h1", n((r) => r.h1_count > 1), "Same"],
   ["Under 300 words (whole page)", n((r) => r.word_count < 300), "`word_count`: all rendered text in the body, site header and footer included"],
   ["Under 300 words (page content only)", n((r) => r.word_count_main < 300), "`word_count_main`: the same text without the site-wide header, navigation and footer"],
-  ["Carrying noindex", n((r) => r.noindex === true), "Rendered `robots` or `googlebot` meta containing noindex"],
+  ["Carrying noindex", allPre.filter((r) => r.noindex === true).length, "Rendered `robots` or `googlebot` meta containing noindex"],
   ["Canonical not pointing at itself", n((r) => r.canonical_matches_self === false), `Rendered canonical compared exactly with \`${SITE}\` + the address (includes pages with no canonical: ${n((r) => !r.canonical)})`],
   ["In sitemap and noindex", noindexInMap.length, "Both of the above true — should be zero"],
   ["No internal links pointing at them", n((r) => r.internal_links_in === 0), "Rendered `<a href>` links on other prerendered pages; counts distinct linking pages"],
@@ -395,7 +403,7 @@ Generated ${new Date().toISOString()}${commit ? ` from commit \`${commit}\`` : "
 
 Source of truth: the prerendered HTML from a fresh build of the site, read file by file. Nothing here is inferred from components, except the \`component\` column, which comes from the route table in \`src/App.tsx\`.
 
-Unless a line says otherwise, counts cover the **${pre.length} prerendered pages**. The ${rows.length - pre.length} routes that are not prerendered have blank rendered columns (see "Could not be measured").
+Unless a line says otherwise, counts cover the **${pre.length} prerendered, indexable pages** (${allPre.length} prerendered, less ${allPre.length - pre.length} that carry noindex). The ${rows.length - allPre.length} routes that are not prerendered have blank rendered columns (see "Could not be measured").
 
 ## Headline counts
 
@@ -431,7 +439,7 @@ Every group, with the addresses in it, is in \`site-audit-duplicates.csv\`.
 ${list(noindexInMap.map((r) => `\`${r.path}\``))}
 
 **Carrying noindex**
-${list(paths((r) => r.noindex === true))}
+${list(allPre.filter((r) => r.noindex === true).map((r) => `\`${r.path}\``), 60)}
 
 **Canonical not pointing at itself**
 ${list(pre.filter((r) => r.canonical_matches_self === false).map((r) => `\`${r.path}\` → ${r.canonical || "(no canonical)"}`))}
@@ -457,6 +465,8 @@ ${list(paths((r) => !r.schema_types))}
 **Prerendered but not in the sitemap**
 ${list(pre.filter((r) => !r.in_sitemap).map((r) => `\`${r.path}\``))}
 
+(Indexable pages only; noindex pages are meant to be absent from the sitemap.)
+
 **In the sitemap but not prerendered**
 ${list(rows.filter((r) => r.in_sitemap && !r.prerendered).map((r) => `\`${r.path}\``))}
 
@@ -474,7 +484,7 @@ ${list(softNotFound.map((r) => `\`${r.path}\``), 40)}
 
 ## Could not be measured, and what the numbers mean
 
-- **Routes that are not prerendered (${rows.length - pre.length}).** Title, description, h1, word count, noindex, canonical, social tags and JSON-LD are blank for these. There is no rendered file for them: the host answers with the homepage's HTML, so a crawler that does not run scripts sees the homepage title ("${homeTitle}") and a canonical pointing at \`${homeCanonical}\`. What a crawler sees after running scripts was not measured.
+- **Routes that are not prerendered (${rows.length - allPre.length}).** Title, description, h1, word count, noindex, canonical, social tags and JSON-LD are blank for these. There is no rendered file for them: the host answers with the homepage's HTML, so a crawler that does not run scripts sees the homepage title ("${homeTitle}") and a canonical pointing at \`${homeCanonical}\`. What a crawler sees after running scripts was not measured.
 - **Addresses with a variable part and no known value (${unusedPatterns.length} route patterns).** They have no row because the audit cannot know which addresses exist: ${unusedPatterns.map((p) => "`" + p + "`").join(", ") || "none"}.
 - **\`internal_links_in\`** counts real rendered links (\`<a href>\`) found in the prerendered HTML of other pages — distinct linking pages, the page's own links to itself excluded. It is not a source-code scan. It cannot see links that only appear after scripts run (for example inside menus that open on click, or content loaded after sign-in), nor links on pages that are not prerendered.
 - **Word counts** cover text in the rendered HTML. Styling is not evaluated, so text hidden by a style class is still counted; scripts, styles, icons and elements marked \`hidden\` are left out. Text that appears only after scripts run (gated tools, data loaded in the browser) is not counted.
@@ -484,5 +494,5 @@ ${list(softNotFound.map((r) => `\`${r.path}\``), 40)}
 `;
 fs.writeFileSync(path.join(OUT, "site-audit-summary.md"), summary);
 
-console.log(`[site-audit] ${rows.length} routes, ${pre.length} prerendered, ${rows.filter((r) => r.in_sitemap).length} in sitemap`);
+console.log(`[site-audit] ${rows.length} routes, ${allPre.length} prerendered, ${rows.filter((r) => r.in_sitemap).length} in sitemap`);
 console.log(`[site-audit] wrote audit/site-audit.csv, audit/site-audit-duplicates.csv, audit/site-audit-summary.md`);

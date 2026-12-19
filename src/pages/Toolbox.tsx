@@ -216,6 +216,7 @@ export default function Toolbox() {
         title="Indie Film Production Tools | Filmmaker Genius"
         description="Every indie film tool in one place: script analysis, storyboards, shot lists, call sheets, pitch decks, funding briefs and distribution prep, grouped by phase."
         canonical="https://filmmakergenius.com/toolbox"
+        schemaType="CollectionPage"
       />
       <style>{`
         @keyframes recutPulse {

@@ -8,6 +8,7 @@ import {
 import { Menu, X, Zap, Shield, LogOut, Wallet } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import LibraryDocSeo from '@/components/LibraryDocSeo';
+import PrivateRouteSeo from '@/components/PrivateRouteSeo';
 import { useAuth } from '@/hooks/useAuth';
 import { useAdminAuth } from '@/hooks/useAdminAuth';
 import { useCredits } from '@/hooks/useCredits';
@@ -40,7 +41,7 @@ export const GlobalLayout = ({ children }: GlobalLayoutProps) => {
     location.pathname === '/admin-login';
 
   if (hideLayout) {
-    return <>{children}</>;
+    return <><PrivateRouteSeo />{children}</>;
   }
 
   const navLinkClass =
@@ -49,6 +50,7 @@ export const GlobalLayout = ({ children }: GlobalLayoutProps) => {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <LibraryDocSeo />
+      <PrivateRouteSeo />
       {/* Header */}
       <header
         className="sticky top-0 backdrop-blur-[12px] border-b"

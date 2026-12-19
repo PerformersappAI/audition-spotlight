@@ -538,7 +538,7 @@ export const childActors: Course = {
   pairsWithName: "Parental / Guardian Consent (Minor)",
   pairsWithUrl: "/library/parental-guardian-consent-minor",
   pairsWithDesc: "The blank Parental / Guardian Consent (Minor) from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "Working with Child Actors: Law, Welfare & Directing Kids on Set | Filmmaker Genius",
+  seoTitle: "Working with Child Actors: Law, Welfare & Directing Kids",
   seoDesc: "A working filmmaker's guide to child actors — Coogan Law, work permits and hours, set teachers, on-set welfare and safety, directing kids, and handling stage parents. 12 free chapters for filmmakers.",
   learn: [
     "Coogan Law, trust accounts, and how a child performer's earnings are legally protected",

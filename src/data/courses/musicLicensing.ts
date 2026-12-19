@@ -154,7 +154,7 @@ const chapters: CourseChapter[] = [
     time: "8 min",
     moduleKey: "foundations",
     kicker: "Foundations",
-    seoTitle: "Your Music Options: Licensed Songs, Production, Royalty-Free & Score | Filmmaker Genius",
+    seoTitle: "Film Music Options: Songs, Production Music & Score",
     seoDesc: "Your film music options — licensed commercial songs, production/library music, royalty-free subscription music, and original score. The full menu, with the cost and effort of each. A working filmmaker's guide. Chapter 4 of Music Licensing for Filmmakers.",
     dek: `You have four ways to get music into your film legally: license a commercial song, use pre-cleared production music, subscribe to a royalty-free library, or commission an original score. Each has a very different cost, effort, and payoff. Knowing the whole menu lets you choose the right one for your budget and your film.`,
     body: `

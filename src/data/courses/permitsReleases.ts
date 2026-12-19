@@ -300,7 +300,7 @@ export const permitsReleases: Course = {
       moduleKey: "foundations",
       kicker: "Foundations",
       dek: `A permit gets you onto public property. A <em>location agreement</em> gets you onto private property — the café, the apartment, the warehouse. It's a contract with the owner, and it's one of the most important pieces of paper a location-heavy film will ever sign.`,
-      seoTitle: "Film Location Agreement: Permission to Film on Private Property | Filmmaker Genius",
+      seoTitle: "Film Location Agreement: Filming on Private Property",
       seoDesc:
         "The film location agreement — how to get written permission to film on private property, what the contract should cover, and how it differs from a permit. Chapter 4 of Permits, Releases & Clearances.",
       body: `
@@ -602,7 +602,7 @@ export const permitsReleases: Course = {
       moduleKey: "core",
       kicker: "Core Craft",
       dek: `The last release in the family — for the <em>things</em> in your frame. Recognizable objects, artwork, photographs, and pre-existing materials you didn't create can each carry rights. Most props are fine; a few need a signature. Here's how to tell which is which.`,
-      seoTitle: "Property Release Form: Clearing Objects, Art & Materials on Screen | Filmmaker Genius",
+      seoTitle: "Property Release Form: Clearing Objects & Art on Screen",
       seoDesc: "The property and materials release — when objects, artwork, photographs, and pre-existing materials on screen need clearing, what's incidental, and how it differs from trademark clearance. Chapter 8 of Permits, Releases & Clearances.",
       body: `
     <p>You've cleared the people and the places. The last category of release is for the <em>objects and materials</em> that appear in the shot. Most of what's in your frame — a chair, a coffee cup, a generic book on a shelf — needs nothing. But two kinds of things carry rights that can bite: <strong>recognizable personal property</strong> (a specific person's identifiable belonging) and <strong>pre-existing creative works</strong> (artwork, photos, footage someone else made). A <strong>property or materials release</strong> is how you clear those. The good news is that the vast majority of props are free and clear; you just need to spot the few that aren't.</p>

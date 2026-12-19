@@ -115,7 +115,7 @@ const chapters: CourseChapter[] = [
     moduleKey: "foundations",
     kicker: "Foundations",
     dek: `AI tools fail in weird, silent ways — artifacts, hallucinated detail, color that drifts a little more with every pass. The only defense is a workflow where nothing the AI touches is ever the only copy. Here's the iron rule and the folder discipline that enforces it.`,
-    seoTitle: "AI Post Workflow: Non-Destructive Editing & Protecting Your Master | Filmmaker Genius",
+    seoTitle: "AI Post-Production Workflow: Protecting Your Master",
     seoDesc: "The iron rule of AI post-production: process copies, never originals. Folder discipline, version naming, 3-2-1 backups, and why you should think twice before uploading unreleased footage to cloud AI tools. Chapter 3 of AI in Post-Production.",
     body: `<p>This is the least exciting chapter in the course, and it's the one I'd make mandatory if I could. Because here's the thing about AI tools that nobody puts in the demo reel: <strong>they fail weird.</strong> A traditional filter fails loudly — wrong settings, obvious result, undo. AI tools fail quietly. An upscaler invents texture on a face that was never there. A dialogue isolator eats the room tone that made the scene feel real. A color pass drifts your skin tones two clicks warm and you don't notice until the festival screening. The failure shows up late, subtly, and sometimes permanently.</p>
 
@@ -634,7 +634,7 @@ export const aiPost: Course = {
   pairsWithName: "Post Schedule",
   pairsWithUrl: "/library/post-schedule",
   pairsWithDesc: "The blank Post Schedule from the Document Library — fill it in online and download a PDF.",
-  seoTitle: "AI in Post-Production: Edit, Color & Sound with AI (Free Course) | Filmmaker Genius",
+  seoTitle: "AI in Post-Production: Edit, Color & Sound (Free Course)",
   seoDesc:
     "AI in post-production, explained by a working filmmaker — text-based editing, AI rough cuts, color first-passes, audio cleanup, upscaling, and captions. A free 12-chapter course on finishing your film faster without losing the craft.",
   learn: [
