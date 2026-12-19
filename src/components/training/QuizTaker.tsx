@@ -81,7 +81,6 @@ export function QuizTaker({ quiz, userId, onComplete, onCancel }: QuizTakerProps
         userId,
         quizId: quiz.id,
         answers,
-        questions,
         timeStarted,
       });
 

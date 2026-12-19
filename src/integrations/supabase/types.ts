@@ -3170,6 +3170,18 @@ export type Database = {
     }
     Functions: {
       get_available_credits: { Args: { _user_id: string }; Returns: number }
+      get_quiz_questions: {
+        Args: { _quiz_id: string }
+        Returns: {
+          id: string
+          options: Json
+          order_index: number
+          points: number
+          question_text: string
+          question_type: string
+          quiz_id: string
+        }[]
+      }
       get_user_subscription_status: {
         Args: { _user_id: string }
         Returns: {
@@ -3232,6 +3244,10 @@ export type Database = {
           available_credits: number
           success: boolean
         }[]
+      }
+      submit_quiz_attempt: {
+        Args: { _answers: Json; _quiz_id: string; _time_taken_seconds: number }
+        Returns: Json
       }
     }
     Enums: {

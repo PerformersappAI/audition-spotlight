@@ -19,10 +19,15 @@ export interface QuizQuestion {
   question_text: string;
   question_type: string;
   options: string[];
-  correct_answer: string;
-  explanation: string | null;
   points: number;
   order_index: number;
+}
+
+// Returned by the server only after an attempt has been submitted and graded.
+export interface QuizReviewItem {
+  id: string;
+  correct_answer: string;
+  explanation: string | null;
 }
 
 export interface QuizAttempt {
@@ -36,6 +41,7 @@ export interface QuizAttempt {
   time_taken_seconds: number | null;
   attempt_number: number;
   completed_at: string;
+  review?: QuizReviewItem[];
 }
 
 export function useCourseQuizzes(courseId: string) {
@@ -59,14 +65,11 @@ export function useQuizQuestions(quizId: string) {
   return useQuery({
     queryKey: ['quiz-questions', quizId],
     queryFn: async () => {
-      const { data, error } = await supabase
-        .from('quiz_questions')
-        .select('*')
-        .eq('quiz_id', quizId)
-        .order('order_index');
+      // Questions come from the server without the correct answer or the explanation.
+      const { data, error } = await supabase.rpc('get_quiz_questions', { _quiz_id: quizId });
 
       if (error) throw error;
-      return data as QuizQuestion[];
+      return (data ?? []) as unknown as QuizQuestion[];
     },
     enabled: !!quizId,
   });
@@ -95,68 +98,27 @@ export function useSubmitQuizAttempt() {
 
   return useMutation({
     mutationFn: async ({
-      userId,
       quizId,
       answers,
-      questions,
       timeStarted,
     }: {
       userId: string;
       quizId: string;
       answers: Record<string, string>;
-      questions: QuizQuestion[];
       timeStarted: number;
     }) => {
-      // Calculate score
-      let correctAnswers = 0;
-      questions.forEach((q) => {
-        if (answers[q.id] === q.correct_answer) {
-          correctAnswers++;
-        }
+      const timeTaken = Math.round((Date.now() - timeStarted) / 1000);
+
+      // The server checks the answers, works out the score and records the attempt.
+      const { data, error } = await supabase.rpc('submit_quiz_attempt', {
+        _quiz_id: quizId,
+        _answers: answers,
+        _time_taken_seconds: timeTaken,
       });
 
-      const score = Math.round((correctAnswers / questions.length) * 100);
-      const timeEnded = Date.now();
-      const timeTaken = Math.round((timeEnded - timeStarted) / 1000);
-
-      // Get quiz details for passing score
-      const { data: quiz } = await supabase
-        .from('course_quizzes')
-        .select('passing_score, max_attempts')
-        .eq('id', quizId)
-        .single();
-
-      const passed = score >= (quiz?.passing_score || 70);
-
-      // Get attempt number
-      const { data: attempts } = await supabase
-        .from('user_quiz_attempts')
-        .select('attempt_number')
-        .eq('user_id', userId)
-        .eq('quiz_id', quizId)
-        .order('attempt_number', { ascending: false })
-        .limit(1);
-
-      const attemptNumber = (attempts?.[0]?.attempt_number || 0) + 1;
-
-      // Save attempt
-      const { data, error } = await supabase
-        .from('user_quiz_attempts')
-        .insert({
-          user_id: userId,
-          quiz_id: quizId,
-          score,
-          total_questions: questions.length,
-          answers,
-          passed,
-          time_taken_seconds: timeTaken,
-          attempt_number: attemptNumber,
-        })
-        .select()
-        .single();
-
       if (error) throw error;
-      return data as QuizAttempt;
+      const result = data as unknown as { attempt: QuizAttempt; review: QuizReviewItem[] };
+      return { ...result.attempt, review: result.review } as QuizAttempt;
     },
     onSuccess: (_, variables) => {
       queryClient.invalidateQueries({

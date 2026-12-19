@@ -15,6 +15,8 @@ interface QuizResultsProps {
 export function QuizResults({ quiz, attempt, onRetake, onClose }: QuizResultsProps) {
   const { data: questions } = useQuizQuestions(quiz.id);
 
+  const reviewById = new Map((attempt.review ?? []).map((r) => [r.id, r]));
+
   const canRetake = attempt.attempt_number < quiz.max_attempts && !attempt.passed;
   const percentageScore = attempt.score;
 
@@ -108,7 +110,8 @@ export function QuizResults({ quiz, attempt, onRetake, onClose }: QuizResultsPro
           <CardContent className="space-y-4">
             {questions.map((question, index) => {
               const userAnswer = attempt.answers[question.id];
-              const isCorrect = userAnswer === question.correct_answer;
+              const review = reviewById.get(question.id);
+              const isCorrect = !!review && userAnswer === review.correct_answer;
 
               return (
                 <div key={question.id} className="border rounded-lg p-4 space-y-3">
@@ -133,17 +136,17 @@ export function QuizResults({ quiz, attempt, onRetake, onClose }: QuizResultsPro
                       </span>
                     </div>
 
-                    {!isCorrect && (
+                    {!isCorrect && review && (
                       <div>
                         <span className="text-sm font-medium text-muted-foreground">Correct Answer: </span>
-                        <span className="text-green-600">{question.correct_answer}</span>
+                        <span className="text-green-600">{review.correct_answer}</span>
                       </div>
                     )}
 
-                    {question.explanation && (
+                    {review?.explanation && (
                       <div className="bg-muted/50 rounded p-2 text-sm">
                         <span className="font-medium">Explanation: </span>
-                        {question.explanation}
+                        {review.explanation}
                       </div>
                     )}
                   </div>
