@@ -15,7 +15,7 @@ export type SubCard = {
 export type SubPage = {
   accent: string;
   accentRgb: string;
-  canonical: string;
+  canonical?: string;
   groupTitle: string;
   groupPath: string;
   catPill: string;
@@ -733,7 +733,6 @@ export const monetizationSub: Record<string, SubPage> = {
   },
   "vod/major-platforms": {
     ...VOD,
-    canonical: "https://filmmakergenius.com/academy/major-vod-platforms",
     groupTitle: "VOD Platforms",
     groupPath: "/academy/vod",
     catPill: "VOD · Major Platforms",
@@ -811,7 +810,7 @@ export const monetizationSub: Record<string, SubPage> = {
     title: "Genre Platforms",
     intro: "Horror, cult, sci-fi, martial arts, and genre-defining streaming platforms with dedicated fan communities and specialized programming teams who actively seek content that fits their lane.",
     stats: [
-      { hi: "8", text: "platforms" },
+      { hi: "7", text: "platforms" },
       { text: "Horror · Cult · Sci-Fi · Martial Arts" },
       { text: "Some accept direct submissions" },
     ],
@@ -822,7 +821,6 @@ export const monetizationSub: Record<string, SubPage> = {
       { name: "Shudder", type: "SVOD — Horror, Thriller, Supernatural", model: "AMC Networks / distributor", desc: "AMC Networks' dedicated horror and thriller streaming service. The most prestigious genre-specific platform for horror filmmakers. Shudder acquires both original content and licensed films. Access requires distribution deals with Shudder's content partners or a direct Shudder acquisition. Terror Films, Shout! Factory, and Cineverse are key access paths.", tagsLabel: "Access via", tags: ["Terror Films", "Shout! / Scream Factory", "Cineverse", "Direct pitch"] },
       { name: "Screambox", type: "SVOD — Horror", model: "Cineverse / distributor", desc: "Cineverse-operated horror SVOD with a growing catalog. Easier to access than Shudder for indie horror filmmakers — Cineverse operates Screambox and places content on it through their distribution arm. Also reachable via Terror Films. Lower bar than Shudder, broader catalog.", tagsLabel: "Access via", tags: ["Cineverse", "Terror Films"] },
       { name: "Arrow Player", type: "SVOD — Cult & Classic Genre", model: "Arrow Video direct", desc: "Arrow Video's streaming platform for cult cinema, exploitation, and genre classics. UK-based but available in the U.S. Focuses on premium physical media releases with streaming library extension. Arrow's acquisitions team focuses on cult, martial arts, spaghetti westerns, and extreme genre cinema with restoration quality.", tagsLabel: "Access via", tags: ["Arrow Video direct deal"] },
-      { name: "Screambox", type: "SVOD — Indie Horror", model: "Cineverse", desc: "Dedicated indie horror SVOD platform operated by Cineverse with a focus on micro-budget and emerging horror filmmakers. Lower threshold than Shudder — actively seeking original genre content. Cineverse manages content submission and placement.", tagsLabel: "Access via", tags: ["Cineverse", "Terror Films"] },
       { name: "Full Moon Features", type: "SVOD — B-Movie & Cult Horror", model: "Direct (own platform)", desc: "Charles Band's Full Moon Features is a filmmaker-run SVOD platform focused on B-movies, cult horror, and exploitation cinema. Owned content only — Full Moon acquires films or commissions them in-house. A unique distribution option if your film fits the Full Moon aesthetic (low-budget, genre-forward, cult audience).", tagsLabel: "Access via", tags: ["Full Moon direct acquisition"] },
       { name: "Hi-YAH!", type: "SVOD — Martial Arts & Action", model: "Direct submission", desc: "Dedicated streaming platform for martial arts, action, and Asian action cinema. Accepts direct submissions from filmmakers whose content fits the genre. An accessible niche platform for filmmakers working in the martial arts, kung fu, or action thriller space — the global audience for this genre is substantial.", tagsLabel: "Access via", tags: ["Direct submission", "Genre distributors"] },
       { name: "Night Flight Plus", type: "SVOD — Cult, Underground, Psychedelic", model: "Direct submission", desc: "Night Flight Plus streams cult, underground, psychedelic, and avant-garde content. Originally a cult MTV-era program, now a streaming platform accepting submissions from experimental and genre filmmakers. Niche audience but highly passionate. Accepts direct filmmaker submissions for cult-appropriate content.", tagsLabel: "Access via", tags: ["Direct submission", "Terror Films"] },

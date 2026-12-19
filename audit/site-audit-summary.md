@@ -1,6 +1,6 @@
 # Site search audit
 
-Generated 2026-12-19T01:37:04.218Z from commit `546c783` by `node scripts/site-audit.mjs`.
+Generated 2026-12-19T01:40:22.781Z from commit `486c8ed` by `node scripts/site-audit.mjs`.
 
 Source of truth: the prerendered HTML from a fresh build of the site, read file by file. Nothing here is inferred from components, except the `component` column, which comes from the route table in `src/App.tsx`.
 

@@ -13,7 +13,7 @@ export type MonetizationHub = {
   accentRgb: string;
   keyBg: string;
   keyBg2: string;
-  canonical: string;
+  canonical?: string;
   title: string;
   sub: string;
   stats: MonetizationStat[];
@@ -170,7 +170,6 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
     accentRgb: "168,85,247",
     keyBg: "#0f0a1a",
     keyBg2: "#1a0f2d",
-    canonical: "https://filmmakergenius.com/academy/vod-platforms",
     title: "VOD Platforms",
     sub: "The consumer-facing streaming services where audiences find and watch your film. Most require an aggregator or distributor to access — but some accept indie submissions directly.",
     stats: [
@@ -215,7 +214,7 @@ export const monetizationHubs: Record<string, MonetizationHub> = {
         cat: "Category",
         title: "Genre",
         desc: "Horror, cult, sci-fi, martial arts, and genre-defining platforms with dedicated fan communities and niche programming teams.",
-        count: "8 platforms",
+        count: "7 platforms",
         tags: ["Shudder", "Screambox", "Arrow Player", "Full Moon", "Hi-YAH!"],
         to: "/academy/vod/genre",
       },
