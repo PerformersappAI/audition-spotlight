@@ -56,7 +56,7 @@ const RobertsChapter = () => {
         jsonLd={academyJsonLd({
           type: "Article",
           headline: title,
-          description: intro.replace(/<[^>]+>/g, "").slice(0, 300),
+          description: seoDesc ?? intro.replace(/<[^>]+>/g, ""),
           url: canonical,
           isPartOf: {
             name: "Filmmaking by Will Roberts",

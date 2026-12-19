@@ -36,3 +36,13 @@ test("text with no punctuation is cut between words, not inside one", () => {
   assert.match(out, /word\.$/);
   assert.ok(!out.includes("…"));
 });
+
+test("a blog post without a written description never gets a cut-off excerpt", async () => {
+  const { blogSeoDescription } = await import("../data/blogSeo");
+  const excerpt =
+    "There's no check in the mail from Amazon. There are three revenue streams, each with its own math, and the honest total is a launch spike followed by a long, thin tail. Here's the real picture.";
+  const out = blogSeoDescription({ slug: "a-post-with-no-written-description", title: "T", excerpt });
+  assert.ok(out.length <= 160);
+  assert.ok(!out.includes("…"));
+  assert.match(out, /[.!?]$/);
+});

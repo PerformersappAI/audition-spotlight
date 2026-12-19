@@ -1,6 +1,6 @@
 # Site search audit
 
-Generated 2026-12-19T01:34:36.870Z from commit `886f32f` by `node scripts/site-audit.mjs`.
+Generated 2026-12-19T01:37:04.218Z from commit `546c783` by `node scripts/site-audit.mjs`.
 
 Source of truth: the prerendered HTML from a fresh build of the site, read file by file. Nothing here is inferred from components, except the `component` column, which comes from the route table in `src/App.tsx`.
 
@@ -18,6 +18,7 @@ Unless a line says otherwise, counts cover the **1013 prerendered, indexable pag
 | Titles under 30 characters | 0 | Same |
 | Descriptions over 160 characters | 0 | Characters in the first rendered meta description |
 | Descriptions under 70 characters | 0 | Same |
+| Descriptions ending in a truncation mark | 0 | Rendered description ends with … or ... — should be zero |
 | No title at all | 0 | No `<title>` in the rendered page, or an empty one |
 | No description at all | 0 | No meta description in the rendered page, or an empty one |
 | No h1 | 0 | `<h1>` elements in the rendered body |

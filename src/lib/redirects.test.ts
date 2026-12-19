@@ -24,3 +24,10 @@ test("the app sends each old address to the same destination as the static forwa
     );
   }
 });
+
+test("every fixed address the app redirects has a static forward too", () => {
+  const inApp = [...appSource.matchAll(/<Route path="([^":*]+)" element=\{<Navigate to="([^"]+)" replace \/>\} \/>/g)].map(
+    (m) => `${m[1]} -> ${m[2]}`,
+  );
+  assert.deepEqual(inApp.sort(), redirects.map((r) => `${r.from} -> ${r.to}`).sort());
+});

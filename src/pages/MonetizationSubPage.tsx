@@ -154,7 +154,7 @@ export default function MonetizationSubPage({ group }: Props) {
 
   const ac = entry.accent;
   const ar = entry.accentRgb;
-  const generatedDescription = `${entry.groupTitle} for indie film: ${entry.title.toLowerCase()}. ${entry.intro}`.slice(0, 300);
+  const generatedDescription = `${entry.groupTitle} for indie film: ${entry.title.toLowerCase()}. ${entry.intro}`;
   const seoTitle = WRITTEN_SEO[pageKey]?.title ?? `${entry.title} — ${entry.groupTitle} | Filmmaker Genius Academy`;
   const seoDescription = WRITTEN_SEO[pageKey]?.description ?? generatedDescription;
 

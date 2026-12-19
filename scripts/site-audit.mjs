@@ -383,6 +383,7 @@ const metrics = [
   ["Titles under 30 characters", n((r) => r.title && r.title_len < 30), "Same"],
   ["Descriptions over 160 characters", n((r) => r.desc_len > 160), "Characters in the first rendered meta description"],
   ["Descriptions under 70 characters", n((r) => r.description && r.desc_len < 70), "Same"],
+  ["Descriptions ending in a truncation mark", n((r) => /(…|\.\.\.)$/.test(r.description)), "Rendered description ends with … or ... — should be zero"],
   ["No title at all", n((r) => !r.title), "No `<title>` in the rendered page, or an empty one"],
   ["No description at all", n((r) => !r.description), "No meta description in the rendered page, or an empty one"],
   ["No h1", n((r) => r.h1_count === 0), "`<h1>` elements in the rendered body"],

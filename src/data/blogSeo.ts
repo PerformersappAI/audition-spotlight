@@ -1,6 +1,8 @@
 // Search-result title and description for blog posts whose stored title or
 // excerpt does not fit (titles over 60 characters, descriptions outside 70-160).
 // The post itself, its heading and its excerpt on the blog index are unchanged.
+import { fitDescription } from "../lib/seoText";
+
 const BRAND_SUFFIX = " — FilmmakerGenius";
 const TITLE_MAX = 60;
 
@@ -105,5 +107,6 @@ export function blogSeoTitle(post: { slug: string; title: string }): string {
 }
 
 export function blogSeoDescription(post: { slug: string; title: string; excerpt: string | null }): string {
-  return overrides[post.slug]?.description ?? post.excerpt ?? post.title;
+  // A post without a written description uses its excerpt, ended cleanly inside the limit.
+  return overrides[post.slug]?.description ?? fitDescription(post.excerpt ?? post.title);
 }
